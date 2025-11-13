@@ -8,8 +8,11 @@ from datetime import datetime, time as dt_time
 from dotenv import load_dotenv
 from fetch_data import get_market_data, INSTRUMENTS
 
-# --- Load environment configuration ---
-load_dotenv("C:\\Users\\user\\Desktop\\upstox trading bot\\.env", override=True)
+# --- Load environment configuration (using improved config system) ---
+# NOTE: This is the legacy main.py. Use improved_trading_engine.py for production.
+# It provides better configuration, error handling, and monitoring.
+from config_manager import config, ENV_FILE
+load_dotenv(ENV_FILE, override=True)
 
 # --- Global Settings ---
 MODE = os.getenv("TRADING_MODE", "simulation").upper()
