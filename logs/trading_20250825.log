@@ -1,0 +1,113 @@
+2025-08-25 13:37:12 |     INFO | root | Initializing trading system
+2025-08-25 13:37:13 |     INFO | root | Database initialized: C:\Users\user\Desktop\upstox trading bot\data\trading.db
+2025-08-25 13:37:14 |     INFO | root | Connected to Upstox - User: SOURAV ROYCHOWDHURY
+2025-08-25 13:37:15 |     INFO | root | Connected to Upstox - User: SOURAV ROYCHOWDHURY
+2025-08-25 13:37:15 |     INFO | root | Trading system initialized - Mode: PAPER
+2025-08-25 13:37:15 |     INFO | root | Starting trading system
+2025-08-25 13:37:15 |     INFO | root | Starting cycle #1
+2025-08-25 13:37:15 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 13:37:16 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 13:37:16 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 13:37:16 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 13:37:16 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 13:37:16 |     INFO | root | Cycle #1 completed
+2025-08-25 13:38:15 |     INFO | root | Starting cycle #2
+2025-08-25 13:38:16 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 13:38:16 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 13:38:16 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 13:38:17 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 13:38:17 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 13:38:17 |     INFO | root | Cycle #2 completed
+2025-08-25 13:39:15 |     INFO | root | Starting cycle #3
+2025-08-25 13:39:16 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 13:39:16 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 13:39:16 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 13:39:16 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 13:39:16 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 13:39:16 |     INFO | root | Cycle #3 completed
+2025-08-25 13:40:15 |     INFO | root | Starting cycle #4
+2025-08-25 13:40:16 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 13:40:16 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 13:40:16 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 13:40:16 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 13:40:16 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 13:40:16 |     INFO | root | Cycle #4 completed
+2025-08-25 13:41:15 |     INFO | root | Starting cycle #5
+2025-08-25 13:41:16 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 13:41:16 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 13:41:16 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 13:41:16 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 13:41:17 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 13:41:17 |     INFO | root | Cycle #5 completed
+2025-08-25 13:42:15 |     INFO | root | Starting cycle #6
+2025-08-25 13:42:16 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 13:42:16 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 13:42:16 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 13:42:17 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 13:42:17 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 13:42:17 |     INFO | root | Cycle #6 completed
+2025-08-25 13:43:15 |     INFO | root | Starting cycle #7
+2025-08-25 13:43:16 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 13:43:16 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 13:43:16 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 13:43:16 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 13:43:16 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 13:43:16 |     INFO | root | Cycle #7 completed
+2025-08-25 13:44:15 |     INFO | root | Starting cycle #8
+2025-08-25 13:44:16 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 13:44:16 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 13:44:16 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 13:44:17 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 13:44:17 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 13:44:17 |     INFO | root | Cycle #8 completed
+2025-08-25 13:45:15 |     INFO | root | Starting cycle #9
+2025-08-25 13:45:16 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 13:45:16 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 13:45:16 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 13:45:17 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 13:45:17 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 13:45:17 |     INFO | root | Cycle #9 completed
+2025-08-25 13:46:15 |     INFO | root | Starting cycle #10
+2025-08-25 13:46:16 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 13:46:16 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 13:46:16 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 13:46:16 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 13:46:16 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 13:46:16 |     INFO | root | Cycle #10 completed
+2025-08-25 13:47:15 |     INFO | root | Starting cycle #11
+2025-08-25 13:47:16 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 13:47:16 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 13:47:16 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 13:47:17 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 13:47:17 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 13:47:17 |     INFO | root | Cycle #11 completed
+2025-08-25 13:48:15 |     INFO | root | Starting cycle #12
+2025-08-25 13:48:16 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 13:48:16 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 13:48:16 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 13:48:16 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 13:48:17 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 13:48:17 |     INFO | root | Cycle #12 completed
+2025-08-25 13:49:15 |     INFO | root | Starting cycle #13
+2025-08-25 13:49:16 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 13:49:16 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 13:49:17 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 13:49:17 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 13:49:17 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 13:49:17 |     INFO | root | Cycle #13 completed
+2025-08-25 13:50:15 |     INFO | root | Starting cycle #14
+2025-08-25 13:50:16 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 13:50:16 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 13:50:16 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 13:50:17 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 13:50:17 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 13:50:17 |     INFO | root | Cycle #14 completed
+2025-08-25 13:51:15 |     INFO | root | Starting cycle #15
+2025-08-25 13:51:16 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 13:51:16 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 13:51:16 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 13:51:16 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 13:51:17 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 13:51:17 |     INFO | root | Cycle #15 completed
+2025-08-25 13:51:58 |     INFO | root | Received signal 2, shutting down
+2025-08-25 13:51:58 |     INFO | root | Shutting down trading system

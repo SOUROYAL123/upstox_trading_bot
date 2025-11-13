@@ -1,0 +1,10 @@
+# NSE500 Trading System .gitignore
+*.pyc
+__pycache__/
+*.log
+logs/
+*.backup-*
+*.broken_backup_*
+emergency_trading_report_*.json
+paper_trading_report_*.json
+.env

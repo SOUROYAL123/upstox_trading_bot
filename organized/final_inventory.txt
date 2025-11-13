@@ -1,0 +1,46 @@
+FINAL FILE INVENTORY 
+User: SOUROYAL123 
+Cleanup Date: 2025-08-24 12:07:37 UTC 
+======================================= 
+ 
+[ROOT DIRECTORY - ACTIVE FILES] 
+.env
+2023.3
+archive_20250823_092115
+backup_files_20250822_120406
+backup_files_20252208_124448
+file_analysis.txt
+fix_env_file.py
+portfolio_performance.py
+README.md
+square_off_positions.py
+trading_journal
+upstox_enterprise_hybrid_trading_bot.py
+upstox_enterprise_trading_bot.py
+upstox_paper_trading_automation.py
+upstox_ultimate enterprise_hybrid_trading_bot.py
+upstox_ultimate_SOUROYAL123_20250823.db
+ 
+[ORGANIZED\CONFIG] 
+.env
+INSTRUCTIONS.txt
+Morning routine daily.txt
+requirements.txt
+ 
+[ORGANIZED\SCRIPTS]   
+install.bat
+trading_signals.py
+ 
+[ORGANIZED\DATA] 
+config.json
+current_prices.json
+paper_portfolio.json
+portfolio_history.json
+price_history.json
+trading_signals.json
+ 
+[ORGANIZED\LOGS] 
+upstox_errors_20250823.log
+upstox_trades_20250823.log
+upstox_ultimate_20250823.log
+ 

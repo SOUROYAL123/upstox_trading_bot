@@ -1,0 +1,9 @@
+numpy
+requests
+python-dotenv
+sqlite3
+pandas
+matplotlib
+scikit-learn
+upstox-python
+zerodhakite

@@ -1,0 +1,10 @@
+{
+  "api_key": "62691591-0c39-454e-97e0-983d1da36c4a",
+  "api_secret": "eu5zf5du3k",
+  "redirect_uri": "http://127.0.0.1:5000/",
+  "access_token": "6",
+  "api_endpoint": "https://api.upstox.com/v2",
+  "isin_to_symbol_map": {
+    "INE062A01020": "SBIN"
+  }
+}

@@ -1,0 +1,95 @@
+2025-08-24 21:40:21 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:40:21 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 21:40:21 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:40:21 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:40:21 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 21:43:14 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:43:14 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 21:43:14 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:43:14 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:43:14 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 21:49:44 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:49:45 |    ERROR | ULTIMATE | [ERROR] Upstox connection failed (attempt 1/3): UserApi.get_profile() missing 1 required positional argument: 'api_version'
+2025-08-24 21:49:46 |    ERROR | ULTIMATE | [ERROR] Upstox connection failed (attempt 2/3): UserApi.get_profile() missing 1 required positional argument: 'api_version'
+2025-08-24 21:49:48 |    ERROR | ULTIMATE | [ERROR] Upstox connection failed (attempt 3/3): UserApi.get_profile() missing 1 required positional argument: 'api_version'
+2025-08-24 21:49:48 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:49:48 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:49:48 |    ERROR | ULTIMATE | [ERROR] Upstox connection failed (attempt 1/3): UserApi.get_profile() missing 1 required positional argument: 'api_version'
+2025-08-24 21:49:49 |    ERROR | ULTIMATE | [ERROR] Upstox connection failed (attempt 2/3): UserApi.get_profile() missing 1 required positional argument: 'api_version'
+2025-08-24 21:49:51 |    ERROR | ULTIMATE | [ERROR] Upstox connection failed (attempt 3/3): UserApi.get_profile() missing 1 required positional argument: 'api_version'
+2025-08-24 21:53:47 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:53:48 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: module 'upstox_client' has no attribute 'MarketDataApi'
+2025-08-24 21:53:48 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:53:48 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:53:48 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: module 'upstox_client' has no attribute 'MarketDataApi'
+2025-08-24 21:59:03 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:59:04 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 21:59:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:59:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:59:04 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:11:29 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 23:11:29 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 23:11:30 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:11:30 |    ERROR | ULTIMATE | [ERROR] ❌ Connection tests failed
+2025-08-24 23:20:30 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:20:30 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 23:20:30 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:20:30 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:20:30 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 23:21:48 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:21:48 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 23:21:48 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:21:48 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:21:48 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 23:22:26 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:22:26 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 23:22:26 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:22:26 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:22:26 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 23:25:10 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:25:11 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:25:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:25:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:25:11 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:26:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-24 23:26:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-24 23:26:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-24 23:26:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-24 23:26:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-24 23:26:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-24 23:26:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-24 23:26:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-24 23:26:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-24 23:26:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:06 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-24 23:26:06 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT

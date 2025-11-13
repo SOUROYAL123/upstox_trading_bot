@@ -1,0 +1,21 @@
+FILE CATEGORIZATION REPORT 
+User: SOUROYAL123 
+Date: 2025-08-24 12:07:37 UTC 
+================================ 
+ 
+ESSENTIAL FILES (Keep in root): 
+- upstox_ultimate_enterprise_hybrid_trading_bot.py 
+- .env 
+ 
+CONFIG FILES (Move to organized\config): 
+- requirements.txt 
+- INSTRUCTIONS.txt 
+- Morning routine daily.txt 
+ 
+SCRIPTS (Move to organized\scripts): 
+- install.bat 
+- trading_signals.py 
+ 
+DATA FILES (Move to organized\data): 
+- trading_signals.json 
+- portfolio_history.json 

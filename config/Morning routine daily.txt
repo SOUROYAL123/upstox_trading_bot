@@ -1,0 +1,8 @@
+# Morning routine:
+python upstox_paper_trading_automation.py
+
+# Check performance:
+python portfolio_performance.py
+
+# Manage positions:
+python square_off_positions.py

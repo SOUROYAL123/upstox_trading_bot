@@ -1,0 +1,60 @@
+2025-08-26 09:21:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:21:51 |    ERROR | root | Failed to get user profile
+2025-08-26 09:21:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:21:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:21:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:21:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:21:52 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:21:52 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:21:52 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:21:52 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:21:52 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:21:53 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:22:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:22:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:22:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:22:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:22:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:22:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:22:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:22:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:22:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:22:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:23:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:23:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:23:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:23:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:23:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:23:52 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:23:52 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:23:52 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:23:52 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:23:52 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:24:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:24:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:24:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:24:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:24:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:24:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:24:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:24:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:24:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:24:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 10:09:04 |    ERROR | root | API request failed: 400 - {"status":"error","errors":[{"errorCode":"UDAPI1087","message":"One of either symbol or instrument_key is invalid.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI1087","property_path":null,"invalid_value":null}]}
+2025-08-26 10:09:09 |    ERROR | root | API request failed: 400 - {"status":"error","errors":[{"errorCode":"UDAPI1087","message":"One of either symbol or instrument_key is invalid.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI1087","property_path":null,"invalid_value":null}]}
+2025-08-26 10:09:14 |    ERROR | root | API request failed: 400 - {"status":"error","errors":[{"errorCode":"UDAPI1087","message":"One of either symbol or instrument_key is invalid.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI1087","property_path":null,"invalid_value":null}]}
+2025-08-26 10:09:20 |    ERROR | root | API request failed: 404 - {"status":"error","errors":[{"errorCode":"UDAPI100060","message":"Resource not Found.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100060","property_path":null,"invalid_value":null}]}
+2025-08-26 10:09:25 |    ERROR | root | API request failed: 404 - {"status":"error","errors":[{"errorCode":"UDAPI100060","message":"Resource not Found.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100060","property_path":null,"invalid_value":null}]}
+2025-08-26 10:09:30 |    ERROR | root | API request failed: 404 - {"status":"error","errors":[{"errorCode":"UDAPI100060","message":"Resource not Found.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100060","property_path":null,"invalid_value":null}]}
+2025-08-26 10:09:35 |    ERROR | root | API request failed: 400 - {"status":"error","errors":[{"errorCode":"UDAPI1087","message":"One of either symbol or instrument_key is invalid.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI1087","property_path":null,"invalid_value":null}]}
+2025-08-26 10:09:40 |    ERROR | root | API request failed: 400 - {"status":"error","errors":[{"errorCode":"UDAPI1087","message":"One of either symbol or instrument_key is invalid.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI1087","property_path":null,"invalid_value":null}]}
+2025-08-26 10:09:45 |    ERROR | root | API request failed: 400 - {"status":"error","errors":[{"errorCode":"UDAPI1087","message":"One of either symbol or instrument_key is invalid.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI1087","property_path":null,"invalid_value":null}]}
+2025-08-26 10:09:51 |    ERROR | root | API request failed: 404 - {"status":"error","errors":[{"errorCode":"UDAPI100060","message":"Resource not Found.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100060","property_path":null,"invalid_value":null}]}
+2025-08-26 10:09:56 |    ERROR | root | API request failed: 404 - {"status":"error","errors":[{"errorCode":"UDAPI100060","message":"Resource not Found.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100060","property_path":null,"invalid_value":null}]}
+2025-08-26 10:10:01 |    ERROR | root | API request failed: 404 - {"status":"error","errors":[{"errorCode":"UDAPI100060","message":"Resource not Found.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100060","property_path":null,"invalid_value":null}]}
+2025-08-26 10:10:06 |    ERROR | root | API request failed: 400 - {"status":"error","errors":[{"errorCode":"UDAPI1087","message":"One of either symbol or instrument_key is invalid.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI1087","property_path":null,"invalid_value":null}]}
+2025-08-26 10:10:11 |    ERROR | root | API request failed: 400 - {"status":"error","errors":[{"errorCode":"UDAPI1087","message":"One of either symbol or instrument_key is invalid.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI1087","property_path":null,"invalid_value":null}]}
+2025-08-26 10:10:16 |    ERROR | root | API request failed: 400 - {"status":"error","errors":[{"errorCode":"UDAPI1087","message":"One of either symbol or instrument_key is invalid.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI1087","property_path":null,"invalid_value":null}]}
+2025-08-26 10:10:22 |    ERROR | root | API request failed: 404 - {"status":"error","errors":[{"errorCode":"UDAPI100060","message":"Resource not Found.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100060","property_path":null,"invalid_value":null}]}
+2025-08-26 10:10:27 |    ERROR | root | API request failed: 404 - {"status":"error","errors":[{"errorCode":"UDAPI100060","message":"Resource not Found.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100060","property_path":null,"invalid_value":null}]}
+2025-08-26 10:10:32 |    ERROR | root | API request failed: 404 - {"status":"error","errors":[{"errorCode":"UDAPI100060","message":"Resource not Found.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100060","property_path":null,"invalid_value":null}]}

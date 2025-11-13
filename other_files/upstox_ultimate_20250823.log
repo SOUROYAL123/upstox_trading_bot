@@ -1,0 +1,813 @@
+2025-08-24 21:40:20 |     INFO | ULTIMATE | [DEPS] ✅ upstox-client: Available
+2025-08-24 21:40:20 |     INFO | ULTIMATE | [DEPS] ✅ TA-Lib: Advanced indicators available
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [DEPS] ✅ Redis: Available for caching
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [DEPS] 🚀 Core dependencies satisfied - ULTIMATE MODE READY
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [DATABASE] 🗄️ Ultimate database initialized: upstox_ultimate_SOUROYAL123_20250823.db
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [DATA] 🚀 Redis cache available
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [STRATEGY] 🧠 Ultimate strategy engine initialized
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [STRATEGY] 📊 Weights: MA(60.0%), RSI(15.0%), MACD(15.0%), Vol(10.0%)
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [INIT] ✅ Ultimate Super Bot initialized for SOUROYAL123
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:40:21 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:40:21 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 100 records
+2025-08-24 21:40:21 |    DEBUG | ULTIMATE | [INDICATORS] Using TA-Lib for advanced calculations
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [UPSTOX] 🔄 Reconnecting to Upstox...
+2025-08-24 21:40:21 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:40:21 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:40:21 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 10 records
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:40:21 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:40:21 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 20 records
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:40:21 |     INFO | ULTIMATE | [UPSTOX] 🔄 Reconnecting to Upstox...
+2025-08-24 21:40:21 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 21:40:21 |    DEBUG | ULTIMATE | [RISK] Ultimate position sizing for TEST: 15 shares (confidence: 0.80, quality: 0.90, value: Rs.15,000)
+2025-08-24 21:43:13 |     INFO | ULTIMATE | [DEPS] ✅ upstox-client: Available
+2025-08-24 21:43:13 |     INFO | ULTIMATE | [DEPS] ✅ TA-Lib: Advanced indicators available
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [DEPS] ✅ Redis: Available for caching
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [DEPS] 🚀 Core dependencies satisfied - ULTIMATE MODE READY
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [DATABASE] 🗄️ Ultimate database initialized: upstox_ultimate_SOUROYAL123_20250823.db
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [DATA] 🚀 Redis cache available
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [STRATEGY] 🧠 Ultimate strategy engine initialized
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [STRATEGY] 📊 Weights: MA(60.0%), RSI(15.0%), MACD(15.0%), Vol(10.0%)
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [INIT] ✅ Ultimate Super Bot initialized for SOUROYAL123
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:43:14 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:43:14 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 100 records
+2025-08-24 21:43:14 |    DEBUG | ULTIMATE | [INDICATORS] Using TA-Lib for advanced calculations
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [UPSTOX] 🔄 Reconnecting to Upstox...
+2025-08-24 21:43:14 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:43:14 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:43:14 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 10 records
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:43:14 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:43:14 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 20 records
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:43:14 |     INFO | ULTIMATE | [UPSTOX] 🔄 Reconnecting to Upstox...
+2025-08-24 21:43:14 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 21:43:14 |    DEBUG | ULTIMATE | [RISK] Ultimate position sizing for TEST: 15 shares (confidence: 0.80, quality: 0.90, value: Rs.15,000)
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [DEPS] ✅ upstox-client: Available
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [DEPS] ✅ TA-Lib: Advanced indicators available
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [DEPS] ✅ Redis: Available for caching
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [DEPS] 🚀 Core dependencies satisfied - ULTIMATE MODE READY
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [DATABASE] 🗄️ Ultimate database initialized: upstox_ultimate_SOUROYAL123_20250823.db
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [DATA] 🚀 Redis cache available
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [STRATEGY] 🧠 Ultimate strategy engine initialized
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [STRATEGY] 📊 Weights: MA(60.0%), RSI(15.0%), MACD(15.0%), Vol(10.0%)
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [INIT] ✅ Ultimate Super Bot initialized for SOUROYAL123
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:49:44 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:49:44 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 100 records
+2025-08-24 21:49:44 |    DEBUG | ULTIMATE | [INDICATORS] Using TA-Lib for advanced calculations
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:49:44 |     INFO | ULTIMATE | [UPSTOX] 🔄 Reconnecting to Upstox...
+2025-08-24 21:49:45 |    ERROR | ULTIMATE | [ERROR] Upstox connection failed (attempt 1/3): UserApi.get_profile() missing 1 required positional argument: 'api_version'
+2025-08-24 21:49:46 |    ERROR | ULTIMATE | [ERROR] Upstox connection failed (attempt 2/3): UserApi.get_profile() missing 1 required positional argument: 'api_version'
+2025-08-24 21:49:48 |    ERROR | ULTIMATE | [ERROR] Upstox connection failed (attempt 3/3): UserApi.get_profile() missing 1 required positional argument: 'api_version'
+2025-08-24 21:49:48 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:49:48 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:49:48 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:49:48 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:49:48 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:49:48 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:49:48 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 10 records
+2025-08-24 21:49:48 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:49:48 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:49:48 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:49:48 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:49:48 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:49:48 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:49:48 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 20 records
+2025-08-24 21:49:48 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:49:48 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:49:48 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:49:48 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:49:48 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:49:48 |     INFO | ULTIMATE | [UPSTOX] 🔄 Reconnecting to Upstox...
+2025-08-24 21:49:48 |    ERROR | ULTIMATE | [ERROR] Upstox connection failed (attempt 1/3): UserApi.get_profile() missing 1 required positional argument: 'api_version'
+2025-08-24 21:49:49 |    ERROR | ULTIMATE | [ERROR] Upstox connection failed (attempt 2/3): UserApi.get_profile() missing 1 required positional argument: 'api_version'
+2025-08-24 21:49:51 |    ERROR | ULTIMATE | [ERROR] Upstox connection failed (attempt 3/3): UserApi.get_profile() missing 1 required positional argument: 'api_version'
+2025-08-24 21:49:51 |    DEBUG | ULTIMATE | [RISK] Ultimate position sizing for TEST: 15 shares (confidence: 0.80, quality: 0.90, value: Rs.15,000)
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [DEPS] ✅ upstox-client: Available
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [DEPS] ✅ TA-Lib: Advanced indicators available
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [DEPS] ✅ Redis: Available for caching
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [DEPS] 🚀 Core dependencies satisfied - ULTIMATE MODE READY
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [DATABASE] 🗄️ Ultimate database initialized: upstox_ultimate_SOUROYAL123_20250823.db
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [DATA] 🚀 Redis cache available
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [STRATEGY] 🧠 Ultimate strategy engine initialized
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [STRATEGY] 📊 Weights: MA(60.0%), RSI(15.0%), MACD(15.0%), Vol(10.0%)
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [INIT] ✅ Ultimate Super Bot initialized for SOUROYAL123
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:53:47 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:53:47 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 100 records
+2025-08-24 21:53:47 |    DEBUG | ULTIMATE | [INDICATORS] Using TA-Lib for advanced calculations
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:53:47 |     INFO | ULTIMATE | [UPSTOX] 🔄 Reconnecting to Upstox...
+2025-08-24 21:53:48 |     INFO | ULTIMATE | [UPSTOX] 🚀 Connected successfully - User: SOURAV ROYCHOWDHURY
+2025-08-24 21:53:48 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: module 'upstox_client' has no attribute 'MarketDataApi'
+2025-08-24 21:53:48 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:53:48 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:53:48 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:53:48 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:53:48 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:53:48 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:53:48 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 10 records
+2025-08-24 21:53:48 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:53:48 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:53:48 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:53:48 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:53:48 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:53:48 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:53:48 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 20 records
+2025-08-24 21:53:48 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:53:48 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:53:48 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:53:48 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:53:48 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:53:48 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: module 'upstox_client' has no attribute 'MarketDataApi'
+2025-08-24 21:53:48 |    DEBUG | ULTIMATE | [RISK] Ultimate position sizing for TEST: 15 shares (confidence: 0.80, quality: 0.90, value: Rs.15,000)
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [DEPS] ✅ upstox-client: Available
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [DEPS] ✅ TA-Lib: Advanced indicators available
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [DEPS] ✅ Redis: Available for caching
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [DEPS] 🚀 Core dependencies satisfied - ULTIMATE MODE READY
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [DATABASE] 🗄️ Ultimate database initialized: upstox_ultimate_SOUROYAL123_20250823.db
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [DATA] 🚀 Redis cache available
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [STRATEGY] 🧠 Ultimate strategy engine initialized
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [STRATEGY] 📊 Weights: MA(60.0%), RSI(15.0%), MACD(15.0%), Vol(10.0%)
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [INIT] ✅ Ultimate Super Bot initialized for SOUROYAL123
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:59:03 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:59:03 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 100 records
+2025-08-24 21:59:03 |    DEBUG | ULTIMATE | [INDICATORS] Using TA-Lib for advanced calculations
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:59:03 |     INFO | ULTIMATE | [UPSTOX] 🔄 Reconnecting to Upstox...
+2025-08-24 21:59:04 |     INFO | ULTIMATE | [UPSTOX] 🚀 Connected successfully - User: SOURAV ROYCHOWDHURY
+2025-08-24 21:59:04 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 21:59:04 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:59:04 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:59:04 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:59:04 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:59:04 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:59:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:59:04 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 10 records
+2025-08-24 21:59:04 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:59:04 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:59:04 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:59:04 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:59:04 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:59:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 21:59:04 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 20 records
+2025-08-24 21:59:04 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 21:59:04 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 21:59:04 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 21:59:04 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 21:59:04 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 21:59:04 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 21:59:04 |    DEBUG | ULTIMATE | [RISK] Ultimate position sizing for TEST: 15 shares (confidence: 0.80, quality: 0.90, value: Rs.15,000)
+2025-08-24 23:10:54 |     INFO | ULTIMATE | [DEPS] ✅ upstox-client: Available
+2025-08-24 23:10:55 |     INFO | ULTIMATE | [DEPS] ✅ TA-Lib: Advanced indicators available
+2025-08-24 23:10:55 |     INFO | ULTIMATE | [DEPS] ✅ Redis: Available for caching
+2025-08-24 23:10:55 |     INFO | ULTIMATE | [DEPS] 🚀 Core dependencies satisfied - ULTIMATE MODE READY
+2025-08-24 23:10:55 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:10:55 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:10:55 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:10:55 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:10:55 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:10:55 |     INFO | ULTIMATE | [DATABASE] 🗄️ Ultimate database initialized: upstox_ultimate_SOUROYAL123_20250823.db
+2025-08-24 23:10:55 |     INFO | ULTIMATE | [DATA] 🚀 Redis cache available
+2025-08-24 23:10:55 |     INFO | ULTIMATE | [STRATEGY] 🧠 Ultimate strategy engine initialized
+2025-08-24 23:10:55 |     INFO | ULTIMATE | [STRATEGY] 📊 Weights: MA(60.0%), RSI(15.0%), MACD(15.0%), Vol(10.0%)
+2025-08-24 23:10:55 |     INFO | ULTIMATE | [INIT] ✅ Ultimate Super Bot initialized for SOUROYAL123
+2025-08-24 23:10:55 |     INFO | ULTIMATE | [START] 🚀 Starting Ultimate Super Bot for SOUROYAL123
+2025-08-24 23:11:29 |     INFO | ULTIMATE | [UPSTOX] 🔄 Reconnecting to Upstox...
+2025-08-24 23:11:29 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 23:11:29 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:11:29 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:11:29 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:11:29 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:11:29 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:11:29 |     INFO | ULTIMATE | [UPSTOX] 🔄 Reconnecting to Upstox...
+2025-08-24 23:11:29 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 23:11:30 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:11:30 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:11:30 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:11:30 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:11:30 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:11:30 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:11:30 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 10 records
+2025-08-24 23:11:30 |    ERROR | ULTIMATE | [ERROR] ❌ Connection tests failed
+2025-08-24 23:11:30 |     INFO | ULTIMATE | [ULTIMATE] 🚀 Ultimate Super Bot v10.0.0 ready for SOUROYAL123
+2025-08-24 23:20:29 |     INFO | ULTIMATE | [DEPS] ✅ upstox-client: Available
+2025-08-24 23:20:29 |     INFO | ULTIMATE | [DEPS] ✅ TA-Lib: Advanced indicators available
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [DEPS] ✅ Redis: Available for caching
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [DEPS] 🚀 Core dependencies satisfied - ULTIMATE MODE READY
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [DATABASE] 🗄️ Ultimate database initialized: upstox_ultimate_SOUROYAL123_20250823.db
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [DATA] 🚀 Redis cache available
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [STRATEGY] 🧠 Ultimate strategy engine initialized
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [STRATEGY] 📊 Weights: MA(60.0%), RSI(15.0%), MACD(15.0%), Vol(10.0%)
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [INIT] ✅ Ultimate Super Bot initialized for SOUROYAL123
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:20:30 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:20:30 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 100 records
+2025-08-24 23:20:30 |    DEBUG | ULTIMATE | [INDICATORS] Using TA-Lib for advanced calculations
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [UPSTOX] 🔄 Reconnecting to Upstox...
+2025-08-24 23:20:30 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:20:30 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:20:30 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 10 records
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:20:30 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:20:30 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 20 records
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:20:30 |     INFO | ULTIMATE | [UPSTOX] 🔄 Reconnecting to Upstox...
+2025-08-24 23:20:30 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 23:20:30 |    DEBUG | ULTIMATE | [RISK] Ultimate position sizing for TEST: 15 shares (confidence: 0.80, quality: 0.90, value: Rs.23,000)
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [DEPS] ✅ upstox-client: Available
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [DEPS] ✅ TA-Lib: Advanced indicators available
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [DEPS] ✅ Redis: Available for caching
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [DEPS] 🚀 Core dependencies satisfied - ULTIMATE MODE READY
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [DATABASE] 🗄️ Ultimate database initialized: upstox_ultimate_SOUROYAL123_20250823.db
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [DATA] 🚀 Redis cache available
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [STRATEGY] 🧠 Ultimate strategy engine initialized
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [STRATEGY] 📊 Weights: MA(60.0%), RSI(15.0%), MACD(15.0%), Vol(10.0%)
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [INIT] ✅ Ultimate Super Bot initialized for SOUROYAL123
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:21:48 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:21:48 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 100 records
+2025-08-24 23:21:48 |    DEBUG | ULTIMATE | [INDICATORS] Using TA-Lib for advanced calculations
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [UPSTOX] 🔄 Reconnecting to Upstox...
+2025-08-24 23:21:48 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:21:48 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:21:48 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 10 records
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:21:48 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:21:48 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 20 records
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:21:48 |     INFO | ULTIMATE | [UPSTOX] 🔄 Reconnecting to Upstox...
+2025-08-24 23:21:48 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 23:21:48 |    DEBUG | ULTIMATE | [RISK] Ultimate position sizing for TEST: 15 shares (confidence: 0.80, quality: 0.90, value: Rs.23,000)
+2025-08-24 23:22:25 |     INFO | ULTIMATE | [DEPS] ✅ upstox-client: Available
+2025-08-24 23:22:25 |     INFO | ULTIMATE | [DEPS] ✅ TA-Lib: Advanced indicators available
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [DEPS] ✅ Redis: Available for caching
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [DEPS] 🚀 Core dependencies satisfied - ULTIMATE MODE READY
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [DATABASE] 🗄️ Ultimate database initialized: upstox_ultimate_SOUROYAL123_20250823.db
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [DATA] 🚀 Redis cache available
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [STRATEGY] 🧠 Ultimate strategy engine initialized
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [STRATEGY] 📊 Weights: MA(60.0%), RSI(15.0%), MACD(15.0%), Vol(10.0%)
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [INIT] ✅ Ultimate Super Bot initialized for SOUROYAL123
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:22:26 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:22:26 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 100 records
+2025-08-24 23:22:26 |    DEBUG | ULTIMATE | [INDICATORS] Using TA-Lib for advanced calculations
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [UPSTOX] 🔄 Reconnecting to Upstox...
+2025-08-24 23:22:26 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:22:26 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:22:26 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 10 records
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:22:26 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:22:26 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 20 records
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:22:26 |     INFO | ULTIMATE | [UPSTOX] 🔄 Reconnecting to Upstox...
+2025-08-24 23:22:26 |    ERROR | ULTIMATE | [ERROR] No Upstox access token
+2025-08-24 23:22:26 |    DEBUG | ULTIMATE | [RISK] Ultimate position sizing for TEST: 15 shares (confidence: 0.80, quality: 0.90, value: Rs.23,000)
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [DEPS] ✅ upstox-client: Available
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [DEPS] ✅ TA-Lib: Advanced indicators available
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [DEPS] ✅ Redis: Available for caching
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [DEPS] 🚀 Core dependencies satisfied - ULTIMATE MODE READY
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [DATABASE] 🗄️ Ultimate database initialized: upstox_ultimate_SOUROYAL123_20250823.db
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [DATA] 🚀 Redis cache available
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [STRATEGY] 🧠 Ultimate strategy engine initialized
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [STRATEGY] 📊 Weights: MA(60.0%), RSI(15.0%), MACD(15.0%), Vol(10.0%)
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [INIT] ✅ Ultimate Super Bot initialized for SOUROYAL123
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:25:10 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:25:10 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 100 records
+2025-08-24 23:25:10 |    DEBUG | ULTIMATE | [INDICATORS] Using TA-Lib for advanced calculations
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:25:10 |     INFO | ULTIMATE | [UPSTOX] 🔄 Reconnecting to Upstox...
+2025-08-24 23:25:11 |     INFO | ULTIMATE | [UPSTOX] 🚀 Connected successfully - User: SOURAV ROYCHOWDHURY
+2025-08-24 23:25:11 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:25:11 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:25:11 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:25:11 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:25:11 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:25:11 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:25:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:25:11 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 10 records
+2025-08-24 23:25:11 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:25:11 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:25:11 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:25:11 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:25:11 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:25:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:25:11 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 20 records
+2025-08-24 23:25:11 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:25:11 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:25:11 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:25:11 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:25:11 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:25:11 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:25:11 |    DEBUG | ULTIMATE | [RISK] Ultimate position sizing for TEST: 15 shares (confidence: 0.80, quality: 0.90, value: Rs.23,000)
+2025-08-24 23:25:42 |     INFO | ULTIMATE | [DEPS] ✅ upstox-client: Available
+2025-08-24 23:25:42 |     INFO | ULTIMATE | [DEPS] ✅ TA-Lib: Advanced indicators available
+2025-08-24 23:25:43 |     INFO | ULTIMATE | [DEPS] ✅ Redis: Available for caching
+2025-08-24 23:25:43 |     INFO | ULTIMATE | [DEPS] 🚀 Core dependencies satisfied - ULTIMATE MODE READY
+2025-08-24 23:25:43 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:25:43 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:25:43 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:25:43 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:25:43 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:25:43 |     INFO | ULTIMATE | [DATABASE] 🗄️ Ultimate database initialized: upstox_ultimate_SOUROYAL123_20250823.db
+2025-08-24 23:25:43 |     INFO | ULTIMATE | [DATA] 🚀 Redis cache available
+2025-08-24 23:25:43 |     INFO | ULTIMATE | [STRATEGY] 🧠 Ultimate strategy engine initialized
+2025-08-24 23:25:43 |     INFO | ULTIMATE | [STRATEGY] 📊 Weights: MA(60.0%), RSI(15.0%), MACD(15.0%), Vol(10.0%)
+2025-08-24 23:25:43 |     INFO | ULTIMATE | [INIT] ✅ Ultimate Super Bot initialized for SOUROYAL123
+2025-08-24 23:25:43 |     INFO | ULTIMATE | [START] 🚀 Starting Ultimate Super Bot for SOUROYAL123
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [UPSTOX] 🔄 Reconnecting to Upstox...
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [UPSTOX] 🚀 Connected successfully - User: SOURAV ROYCHOWDHURY
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 10 records
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [HEALTH] 💊 Ultimate Bot Health - Uptime: 0:00:22.501445, Cycles: 0, Trades: 0, Open: 0, P&L: Rs.+0.00, Heat: 0.0%
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CYCLE] 🎯 Ultimate strategy cycle #1
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [PORTFOLIO] 📊 Updated - P&L: Rs.+0.00, Used: Rs.0, Available: Rs.500000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 100 records
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [INDICATORS] Using TA-Lib for advanced calculations
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 10 records
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for RELIANCE: 20 records
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for TCS: 100 records
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [INDICATORS] Using TA-Lib for advanced calculations
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for TCS: 10 records
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for TCS: 20 records
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for INFY: 100 records
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [INDICATORS] Using TA-Lib for advanced calculations
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for INFY: 10 records
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for INFY: 20 records
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for HDFCBANK: 100 records
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [INDICATORS] Using TA-Lib for advanced calculations
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for HDFCBANK: 10 records
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for HDFCBANK: 20 records
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for ICICIBANK: 100 records
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [INDICATORS] Using TA-Lib for advanced calculations
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for ICICIBANK: 10 records
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for ICICIBANK: 20 records
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for SBIN: 100 records
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [INDICATORS] Using TA-Lib for advanced calculations
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for SBIN: 10 records
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for SBIN: 20 records
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for BHARTIARTL: 100 records
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [INDICATORS] Using TA-Lib for advanced calculations
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for BHARTIARTL: 10 records
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for BHARTIARTL: 20 records
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for ITC: 100 records
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [INDICATORS] Using TA-Lib for advanced calculations
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for ITC: 10 records
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for ITC: 20 records
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for KOTAKBANK: 100 records
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [INDICATORS] Using TA-Lib for advanced calculations
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for KOTAKBANK: 10 records
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for KOTAKBANK: 20 records
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for LT: 100 records
+2025-08-24 23:26:05 |    DEBUG | ULTIMATE | [INDICATORS] Using TA-Lib for advanced calculations
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:05 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-24 23:26:06 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:06 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:06 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:06 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:06 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:06 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-24 23:26:06 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for LT: 10 records
+2025-08-24 23:26:06 |     INFO | ULTIMATE | [CONFIG] 🎯 Ultimate MA Crossover Strategy: 20/50
+2025-08-24 23:26:06 |     INFO | ULTIMATE | [CONFIG] 🏆 Mode: LIVE
+2025-08-24 23:26:06 |     INFO | ULTIMATE | [CONFIG] 📊 Symbols: 55 nifty 50 stocks
+2025-08-24 23:26:06 |     INFO | ULTIMATE | [CONFIG] 💰 Max daily loss: Rs.3,000
+2025-08-24 23:26:06 |     INFO | ULTIMATE | [CONFIG] ⚡ Cycle interval: 30s (NIFTY OPTIMIZED)
+2025-08-24 23:26:06 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-24 23:26:06 |    DEBUG | ULTIMATE | [DATA] 🎯 Generated enhanced mock data for LT: 20 records
+2025-08-24 23:26:06 |     INFO | ULTIMATE | [CYCLE] ✅ #1 completed in 0.4s - Signals: 10, Crossovers: 0, Trades: 0 (Success: 0)
+2025-08-24 23:26:21 |     INFO | ULTIMATE | [CYCLE] 🎯 Ultimate strategy cycle #2
+2025-08-24 23:26:21 |    DEBUG | ULTIMATE | [PORTFOLIO] 📊 Updated - P&L: Rs.+0.00, Used: Rs.0, Available: Rs.500000
+2025-08-24 23:26:21 |     INFO | ULTIMATE | [CYCLE] ✅ #2 completed in 0.1s - Signals: 10, Crossovers: 0, Trades: 0 (Success: 0)

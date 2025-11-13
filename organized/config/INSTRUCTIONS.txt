@@ -1,0 +1,31 @@
+UPSTOX TRADING SYSTEM - DAILY WORKFLOW
+
+1. UPDATE YOUR TOKEN (Do this first, every day)
+   - Run: python upstox_token_manager.py
+   - Choose option 1 to update token
+   - Copy new token from Upstox website
+   - Paste token when prompted
+
+2. START MAIN SYSTEM (Monitors market & finds trading opportunities)
+   - Run: python upstox_trading_system.py
+   - Leave this running during market hours
+
+3. PRACTICE WITH PAPER TRADING (No real money)
+   - Run: python upstox_paper_trader.py
+   - Try buying and selling based on recommendations
+
+4. CALCULATE POSITION SIZE (Before real trades)
+   - Run: python upstox_risk_calculator.py
+   - Enter your risk parameters
+   - Note the recommended position size
+
+5. EXECUTE REAL TRADES (Only when ready!)
+   - Run: python upstox_trade_executor.py
+   - Enter trade details carefully
+   - Double-check before confirming
+
+IMPORTANT NOTES:
+- Always update your token first (it expires daily)
+- Practice with paper trading before real money
+- Never risk more than you can afford to lose
+- Keep the main system running during market hours

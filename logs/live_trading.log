@@ -1,0 +1,141 @@
+2025-08-29 11:17:13,749 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:18:44,314 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:18:44,314 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:26:18,099 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:26:18,107 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:32:21,014 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:33:51,601 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:33:51,604 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:36:53,768 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:38:23,945 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:38:23,945 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:39:54,585 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:39:54,587 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:39:54,628 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:39:54,631 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:41:25,335 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:42:56,089 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:44:27,127 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:45:57,305 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:45:57,305 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:45:57,316 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:47:27,790 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:47:27,809 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:47:27,809 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:52:00,922 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:53:30,872 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:55:01,584 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:56:32,214 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:58:03,018 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:58:03,018 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:59:33,699 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 11:59:33,709 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 12:02:35,184 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 12:02:35,204 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 12:02:35,204 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-08-29 12:04:06,030 - LiveTradingDBManager - ERROR - Error saving trade: table live_trades has no column named price
+2025-09-02 15:03:10,217 - root - CRITICAL - STRICT AUTO SQUARE OFF WARNING: All positions will be closed at 15:08 - Current time: 15:03:09
+2025-09-02 15:03:27,949 - root - CRITICAL - STRICT AUTO SQUARE OFF WARNING: All positions will be closed at 15:08 - Current time: 15:03:27
+2025-09-02 15:04:11,009 - root - CRITICAL - STRICT AUTO SQUARE OFF WARNING: All positions will be closed at 15:08 - Current time: 15:04:10
+2025-09-02 15:04:22,446 - root - CRITICAL - STRICT AUTO SQUARE OFF WARNING: All positions will be closed at 15:08 - Current time: 15:04:22
+2025-09-02 15:04:37,847 - root - CRITICAL - STRICT AUTO SQUARE OFF WARNING: All positions will be closed at 15:08 - Current time: 15:04:37
+2025-09-02 15:04:43,473 - root - CRITICAL - STRICT AUTO SQUARE OFF WARNING: All positions will be closed at 15:08 - Current time: 15:04:42
+2025-09-02 15:09:13,049 - root - CRITICAL - FAILED TO CLOSE POSITION: TCS - Manual intervention required!
+2025-09-02 15:09:30,507 - root - CRITICAL - FAILED TO CLOSE POSITION: TCS - Manual intervention required!
+2025-09-02 15:10:13,822 - root - CRITICAL - FAILED TO CLOSE POSITION: TCS - Manual intervention required!
+2025-09-02 15:10:25,342 - root - CRITICAL - FAILED TO CLOSE POSITION: TCS - Manual intervention required!
+2025-09-02 15:10:40,586 - root - CRITICAL - FAILED TO CLOSE POSITION: TCS - Manual intervention required!
+2025-09-02 15:10:46,763 - root - CRITICAL - FAILED TO CLOSE POSITION: TCS - Manual intervention required!
+2025-09-02 15:11:12,062 - root - CRITICAL - FAILED TO CLOSE POSITION: TRENT - Manual intervention required!
+2025-09-02 15:11:29,509 - root - CRITICAL - FAILED TO CLOSE POSITION: TRENT - Manual intervention required!
+2025-09-02 15:12:12,848 - root - CRITICAL - FAILED TO CLOSE POSITION: TRENT - Manual intervention required!
+2025-09-02 15:12:14,084 - root - CRITICAL - FAILED TO CLOSE POSITION: SUNPHARMA - Manual intervention required!
+2025-09-02 15:12:24,237 - root - CRITICAL - FAILED TO CLOSE POSITION: TRENT - Manual intervention required!
+2025-09-02 15:12:31,534 - root - CRITICAL - FAILED TO CLOSE POSITION: SUNPHARMA - Manual intervention required!
+2025-09-02 15:12:39,596 - root - CRITICAL - FAILED TO CLOSE POSITION: TRENT - Manual intervention required!
+2025-09-02 15:12:45,781 - root - CRITICAL - FAILED TO CLOSE POSITION: TRENT - Manual intervention required!
+2025-09-02 15:13:14,876 - root - CRITICAL - FAILED TO CLOSE POSITION: SUNPHARMA - Manual intervention required!
+2025-09-02 15:13:26,273 - root - CRITICAL - FAILED TO CLOSE POSITION: SUNPHARMA - Manual intervention required!
+2025-09-02 15:13:41,628 - root - CRITICAL - FAILED TO CLOSE POSITION: SUNPHARMA - Manual intervention required!
+2025-09-02 15:13:47,795 - root - CRITICAL - FAILED TO CLOSE POSITION: SUNPHARMA - Manual intervention required!
+2025-09-02 15:14:13,083 - root - CRITICAL - FAILED TO CLOSE POSITION: TATAMOTORS - Manual intervention required!
+2025-09-02 15:14:30,537 - root - CRITICAL - FAILED TO CLOSE POSITION: TATAMOTORS - Manual intervention required!
+2025-09-02 15:15:13,888 - root - CRITICAL - FAILED TO CLOSE POSITION: TATAMOTORS - Manual intervention required!
+2025-09-02 15:15:25,275 - root - CRITICAL - FAILED TO CLOSE POSITION: TATAMOTORS - Manual intervention required!
+2025-09-02 15:15:40,613 - root - CRITICAL - FAILED TO CLOSE POSITION: TATAMOTORS - Manual intervention required!
+2025-09-02 15:15:46,814 - root - CRITICAL - FAILED TO CLOSE POSITION: TATAMOTORS - Manual intervention required!
+2025-09-02 15:16:12,092 - root - CRITICAL - FAILED TO CLOSE POSITION: TITAN - Manual intervention required!
+2025-09-02 15:16:29,555 - root - CRITICAL - FAILED TO CLOSE POSITION: TITAN - Manual intervention required!
+2025-09-02 15:17:12,897 - root - CRITICAL - FAILED TO CLOSE POSITION: TITAN - Manual intervention required!
+2025-09-02 15:17:14,117 - root - CRITICAL - FAILED TO CLOSE POSITION: INDIAMART - Manual intervention required!
+2025-09-02 15:17:24,274 - root - CRITICAL - FAILED TO CLOSE POSITION: TITAN - Manual intervention required!
+2025-09-02 15:17:31,579 - root - CRITICAL - FAILED TO CLOSE POSITION: INDIAMART - Manual intervention required!
+2025-09-02 15:17:39,645 - root - CRITICAL - FAILED TO CLOSE POSITION: TITAN - Manual intervention required!
+2025-09-02 15:17:45,828 - root - CRITICAL - FAILED TO CLOSE POSITION: TITAN - Manual intervention required!
+2025-09-02 15:18:14,913 - root - CRITICAL - FAILED TO CLOSE POSITION: INDIAMART - Manual intervention required!
+2025-09-02 15:18:26,293 - root - CRITICAL - FAILED TO CLOSE POSITION: INDIAMART - Manual intervention required!
+2025-09-02 15:18:41,679 - root - CRITICAL - FAILED TO CLOSE POSITION: INDIAMART - Manual intervention required!
+2025-09-02 15:18:47,834 - root - CRITICAL - FAILED TO CLOSE POSITION: INDIAMART - Manual intervention required!
+2025-09-02 15:19:13,134 - root - CRITICAL - FAILED TO CLOSE POSITION: KOTAKBANK - Manual intervention required!
+2025-09-02 15:19:30,575 - root - CRITICAL - FAILED TO CLOSE POSITION: KOTAKBANK - Manual intervention required!
+2025-09-02 15:20:13,919 - root - CRITICAL - FAILED TO CLOSE POSITION: KOTAKBANK - Manual intervention required!
+2025-09-02 15:20:25,327 - root - CRITICAL - FAILED TO CLOSE POSITION: KOTAKBANK - Manual intervention required!
+2025-09-02 15:20:40,676 - root - CRITICAL - FAILED TO CLOSE POSITION: KOTAKBANK - Manual intervention required!
+2025-09-02 15:20:46,860 - root - CRITICAL - FAILED TO CLOSE POSITION: KOTAKBANK - Manual intervention required!
+2025-09-02 15:21:12,141 - root - CRITICAL - FAILED TO CLOSE POSITION: BEL - Manual intervention required!
+2025-09-02 15:21:29,601 - root - CRITICAL - FAILED TO CLOSE POSITION: BEL - Manual intervention required!
+2025-09-02 15:22:12,931 - root - CRITICAL - FAILED TO CLOSE POSITION: BEL - Manual intervention required!
+2025-09-02 15:22:14,154 - root - CRITICAL - FAILED TO CLOSE POSITION: CIPLA - Manual intervention required!
+2025-09-02 15:22:24,317 - root - CRITICAL - FAILED TO CLOSE POSITION: BEL - Manual intervention required!
+2025-09-02 15:22:31,625 - root - CRITICAL - FAILED TO CLOSE POSITION: CIPLA - Manual intervention required!
+2025-09-02 15:22:39,683 - root - CRITICAL - FAILED TO CLOSE POSITION: BEL - Manual intervention required!
+2025-09-02 15:22:45,863 - root - CRITICAL - FAILED TO CLOSE POSITION: BEL - Manual intervention required!
+2025-09-02 15:23:14,952 - root - CRITICAL - FAILED TO CLOSE POSITION: CIPLA - Manual intervention required!
+2025-09-02 15:23:26,347 - root - CRITICAL - FAILED TO CLOSE POSITION: CIPLA - Manual intervention required!
+2025-09-02 15:23:41,728 - root - CRITICAL - FAILED TO CLOSE POSITION: CIPLA - Manual intervention required!
+2025-09-02 15:23:47,872 - root - CRITICAL - FAILED TO CLOSE POSITION: CIPLA - Manual intervention required!
+2025-09-02 15:24:13,172 - root - CRITICAL - FAILED TO CLOSE POSITION: M&M - Manual intervention required!
+2025-09-02 15:24:30,623 - root - CRITICAL - FAILED TO CLOSE POSITION: M&M - Manual intervention required!
+2025-09-02 15:25:13,962 - root - CRITICAL - FAILED TO CLOSE POSITION: M&M - Manual intervention required!
+2025-09-02 15:25:25,351 - root - CRITICAL - FAILED TO CLOSE POSITION: M&M - Manual intervention required!
+2025-09-02 15:25:40,712 - root - CRITICAL - FAILED TO CLOSE POSITION: M&M - Manual intervention required!
+2025-09-02 15:25:46,885 - root - CRITICAL - FAILED TO CLOSE POSITION: M&M - Manual intervention required!
+2025-09-02 15:26:12,171 - root - CRITICAL - FAILED TO CLOSE POSITION: UNITDSPR - Manual intervention required!
+2025-09-02 15:26:29,633 - root - CRITICAL - FAILED TO CLOSE POSITION: UNITDSPR - Manual intervention required!
+2025-09-02 15:27:12,981 - root - CRITICAL - FAILED TO CLOSE POSITION: UNITDSPR - Manual intervention required!
+2025-09-02 15:27:14,197 - root - CRITICAL - FAILED TO CLOSE POSITION: APOLLOHOSP - Manual intervention required!
+2025-09-02 15:27:24,345 - root - CRITICAL - FAILED TO CLOSE POSITION: UNITDSPR - Manual intervention required!
+2025-09-02 15:27:31,664 - root - CRITICAL - FAILED TO CLOSE POSITION: APOLLOHOSP - Manual intervention required!
+2025-09-02 15:27:39,721 - root - CRITICAL - FAILED TO CLOSE POSITION: UNITDSPR - Manual intervention required!
+2025-09-02 15:27:45,891 - root - CRITICAL - FAILED TO CLOSE POSITION: UNITDSPR - Manual intervention required!
+2025-09-02 15:28:15,003 - root - CRITICAL - FAILED TO CLOSE POSITION: APOLLOHOSP - Manual intervention required!
+2025-09-02 15:28:26,371 - root - CRITICAL - FAILED TO CLOSE POSITION: APOLLOHOSP - Manual intervention required!
+2025-09-03 11:41:13,512 - LiveTradingDBManager - ERROR - Error ending session: table trading_sessions has no column named session_date
+2025-09-03 11:41:13,608 - LiveTradingDBManager - ERROR - Error cleaning up database: no such column: resolved
+2025-09-03 11:58:07,948 - LiveTradingDBManager - ERROR - Error ending session: table trading_sessions has no column named session_date
+2025-09-03 11:58:08,097 - LiveTradingDBManager - ERROR - Error cleaning up database: no such column: resolved
+2025-09-03 14:25:15,554 - LiveTradingDBManager - ERROR - Error ending session: table trading_sessions has no column named session_date
+2025-09-03 14:25:15,625 - LiveTradingDBManager - ERROR - Error cleaning up database: no such column: resolved
+2025-09-03 14:25:50,047 - LiveTradingDBManager - ERROR - Error ending session: table trading_sessions has no column named session_date
+2025-09-03 14:25:50,050 - LiveTradingDBManager - ERROR - Error cleaning up database: no such column: resolved
+2025-09-03 14:27:44,912 - LiveTradingDBManager - ERROR - Error ending session: table trading_sessions has no column named session_date
+2025-09-03 14:27:44,919 - LiveTradingDBManager - ERROR - Error cleaning up database: no such column: resolved
+2025-09-04 13:20:33,894 - LiveTradingDBManager - ERROR - Error ending session: table trading_sessions has no column named session_date
+2025-09-04 13:20:33,971 - LiveTradingDBManager - ERROR - Error cleaning up database: no such column: resolved
+2025-09-04 13:22:13,931 - LiveTradingDBManager - ERROR - Error ending session: table trading_sessions has no column named session_date
+2025-09-04 13:22:13,936 - LiveTradingDBManager - ERROR - Error cleaning up database: no such column: resolved
+2025-09-04 13:34:59,401 - LiveTradingDBManager - ERROR - Error ending session: table trading_sessions has no column named session_date
+2025-09-04 13:34:59,431 - LiveTradingDBManager - ERROR - Error cleaning up database: no such column: resolved
+2025-09-04 13:37:04,180 - LiveTradingDBManager - ERROR - Error ending session: table trading_sessions has no column named session_date
+2025-09-04 13:37:04,184 - LiveTradingDBManager - ERROR - Error cleaning up database: no such column: resolved
+2025-09-04 13:42:21,167 - LiveTradingDBManager - ERROR - Error ending session: table trading_sessions has no column named session_date
+2025-09-04 13:42:21,263 - LiveTradingDBManager - ERROR - Error cleaning up database: no such column: resolved
+2025-09-04 14:00:34,458 - LiveTradingDBManager - ERROR - Error ending session: table trading_sessions has no column named session_date
+2025-09-04 14:00:34,521 - LiveTradingDBManager - ERROR - Error cleaning up database: no such column: resolved
+2025-09-04 14:05:31,744 - LiveTradingDBManager - ERROR - Error ending session: table trading_sessions has no column named session_date
+2025-09-04 14:05:31,791 - LiveTradingDBManager - ERROR - Error cleaning up database: no such column: resolved
+2025-09-04 15:03:13,496 - root - CRITICAL - STRICT AUTO SQUARE OFF WARNING: All positions will be closed at 15:05 - Current time: 15:03:12
+2025-09-04 15:04:22,585 - root - CRITICAL - STRICT AUTO SQUARE OFF WARNING: All positions will be closed at 15:05 - Current time: 15:04:22
+2025-09-04 15:06:54,043 - LiveTradingDBManager - ERROR - Error ending session: table trading_sessions has no column named session_date
+2025-09-04 15:06:54,047 - LiveTradingDBManager - ERROR - Error cleaning up database: no such column: resolved
+2025-09-04 15:08:14,758 - root - CRITICAL - EMERGENCY SYSTEM SHUTDOWN: ABSOLUTE_FINAL_SHUTDOWN at 2025-09-04 15:08:14.758169

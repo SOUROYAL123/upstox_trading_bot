@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  trading-bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./src:/app/src
+    env_file:
+      - .env.example
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
+    command: python src/main.py --live

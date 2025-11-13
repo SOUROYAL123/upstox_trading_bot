@@ -1,0 +1,615 @@
+2025-08-26 11:02:51,604 |     INFO | root | --------------------------------------------------------------------------------
+2025-08-26 11:03:33,183 |     INFO | root | Received signal 2, shutting down gracefully...
+2025-08-26 11:03:33,183 |     INFO | root | ================================================================================
+2025-08-26 11:03:33,183 |     INFO | root | ================================================================================
+2025-08-26 11:03:33,199 |     INFO | root |    RSI: 0 signals
+2025-08-26 11:03:33,199 |     INFO | root |    MA_CROSSOVER: 0 signals
+2025-08-26 11:03:33,199 |     INFO | root |    PRICE_MOMENTUM: 0 signals
+2025-08-26 11:03:43,399 |    DEBUG | root | RELIANCE: Insufficient price history for RSI
+2025-08-26 11:03:43,399 |    DEBUG | root | RELIANCE: Insufficient data for MA crossover
+2025-08-26 11:03:43,399 |    DEBUG | root | RELIANCE: Price change=0.53%, Volume ratio=1.00
+2025-08-26 11:03:43,399 |    DEBUG | root | TCS: Insufficient price history for RSI
+2025-08-26 11:03:43,399 |    DEBUG | root | TCS: Insufficient data for MA crossover
+2025-08-26 11:03:43,399 |    DEBUG | root | TCS: Price change=2.58%, Volume ratio=1.00
+2025-08-26 11:03:43,399 |    DEBUG | root | HDFCBANK: Insufficient price history for RSI
+2025-08-26 11:03:43,414 |    DEBUG | root | HDFCBANK: Insufficient data for MA crossover
+2025-08-26 11:03:43,414 |    DEBUG | root | HDFCBANK: Price change=0.39%, Volume ratio=1.00
+2025-08-26 11:03:43,414 |    DEBUG | root | INFY: Insufficient price history for RSI
+2025-08-26 11:03:43,414 |    DEBUG | root | INFY: Insufficient data for MA crossover
+2025-08-26 11:03:43,414 |    DEBUG | root | INFY: Price change=1.00%, Volume ratio=1.00
+2025-08-26 11:03:43,414 |    DEBUG | root | ICICIBANK: Insufficient price history for RSI
+2025-08-26 11:03:43,414 |    DEBUG | root | ICICIBANK: Insufficient data for MA crossover
+2025-08-26 11:03:43,414 |    DEBUG | root | ICICIBANK: Price change=0.63%, Volume ratio=1.00
+2025-08-26 11:03:43,414 |    DEBUG | root | HINDUNILVR: Insufficient price history for RSI
+2025-08-26 11:03:43,414 |    DEBUG | root | HINDUNILVR: Insufficient data for MA crossover
+2025-08-26 11:03:43,414 |    DEBUG | root | HINDUNILVR: Price change=0.94%, Volume ratio=1.00
+2025-08-26 11:03:43,414 |    DEBUG | root | ITC: Insufficient price history for RSI
+2025-08-26 11:03:43,430 |    DEBUG | root | ITC: Insufficient data for MA crossover
+2025-08-26 11:03:43,430 |    DEBUG | root | ITC: Price change=0.84%, Volume ratio=1.00
+2025-08-26 11:03:43,430 |    DEBUG | root | SBIN: Insufficient price history for RSI
+2025-08-26 11:03:43,430 |    DEBUG | root | SBIN: Insufficient data for MA crossover
+2025-08-26 11:03:43,430 |    DEBUG | root | SBIN: Price change=1.25%, Volume ratio=1.00
+2025-08-26 11:03:43,430 |    DEBUG | root | BHARTIARTL: Insufficient price history for RSI
+2025-08-26 11:03:43,430 |    DEBUG | root | BHARTIARTL: Insufficient data for MA crossover
+2025-08-26 11:03:43,430 |    DEBUG | root | BHARTIARTL: Price change=1.29%, Volume ratio=1.00
+2025-08-26 11:03:43,430 |    DEBUG | root | BAJFINANCE: Insufficient price history for RSI
+2025-08-26 11:03:43,446 |    DEBUG | root | BAJFINANCE: Insufficient data for MA crossover
+2025-08-26 11:03:43,446 |    DEBUG | root | BAJFINANCE: Price change=0.63%, Volume ratio=1.00
+2025-08-26 11:03:43,446 |     INFO | root | --------------------------------------------------------------------------------
+2025-08-26 11:04:43,414 |    DEBUG | root | RELIANCE: Insufficient price history for RSI
+2025-08-26 11:04:43,415 |    DEBUG | root | RELIANCE: Insufficient data for MA crossover
+2025-08-26 11:04:43,478 |    DEBUG | root | RELIANCE: Price change=1.34%, Volume ratio=1.13
+2025-08-26 11:04:43,482 |    DEBUG | root | TCS: Insufficient price history for RSI
+2025-08-26 11:04:43,483 |    DEBUG | root | TCS: Insufficient data for MA crossover
+2025-08-26 11:04:43,485 |    DEBUG | root | TCS: Price change=1.01%, Volume ratio=0.60
+2025-08-26 11:04:43,489 |    DEBUG | root | HDFCBANK: Insufficient price history for RSI
+2025-08-26 11:04:43,490 |    DEBUG | root | HDFCBANK: Insufficient data for MA crossover
+2025-08-26 11:04:43,491 |    DEBUG | root | HDFCBANK: Price change=1.84%, Volume ratio=1.19
+2025-08-26 11:04:43,496 |    DEBUG | root | INFY: Insufficient price history for RSI
+2025-08-26 11:04:43,496 |    DEBUG | root | INFY: Insufficient data for MA crossover
+2025-08-26 11:04:43,497 |    DEBUG | root | INFY: Price change=0.33%, Volume ratio=0.57
+2025-08-26 11:04:43,502 |    DEBUG | root | ICICIBANK: Insufficient price history for RSI
+2025-08-26 11:04:43,502 |    DEBUG | root | ICICIBANK: Insufficient data for MA crossover
+2025-08-26 11:04:43,503 |    DEBUG | root | ICICIBANK: Price change=2.73%, Volume ratio=0.92
+2025-08-26 11:04:43,508 |    DEBUG | root | HINDUNILVR: Insufficient price history for RSI
+2025-08-26 11:04:43,509 |    DEBUG | root | HINDUNILVR: Insufficient data for MA crossover
+2025-08-26 11:04:43,510 |    DEBUG | root | HINDUNILVR: Price change=0.18%, Volume ratio=1.12
+2025-08-26 11:04:43,516 |    DEBUG | root | ITC: Insufficient price history for RSI
+2025-08-26 11:04:43,517 |    DEBUG | root | ITC: Insufficient data for MA crossover
+2025-08-26 11:04:43,518 |    DEBUG | root | ITC: Price change=0.76%, Volume ratio=0.96
+2025-08-26 11:04:43,522 |    DEBUG | root | SBIN: Insufficient price history for RSI
+2025-08-26 11:04:43,523 |    DEBUG | root | SBIN: Insufficient data for MA crossover
+2025-08-26 11:04:43,524 |    DEBUG | root | SBIN: Price change=0.99%, Volume ratio=2.15
+2025-08-26 11:04:43,534 |    DEBUG | root | BHARTIARTL: Insufficient price history for RSI
+2025-08-26 11:04:43,535 |    DEBUG | root | BHARTIARTL: Insufficient data for MA crossover
+2025-08-26 11:04:43,536 |    DEBUG | root | BHARTIARTL: Price change=2.17%, Volume ratio=1.26
+2025-08-26 11:04:43,544 |    DEBUG | root | BAJFINANCE: Insufficient price history for RSI
+2025-08-26 11:04:43,545 |    DEBUG | root | BAJFINANCE: Insufficient data for MA crossover
+2025-08-26 11:04:43,545 |    DEBUG | root | BAJFINANCE: Price change=1.13%, Volume ratio=0.65
+2025-08-26 11:04:43,566 |     INFO | root |    RSI: 0 signals
+2025-08-26 11:04:43,568 |     INFO | root |    MA_CROSSOVER: 0 signals
+2025-08-26 11:04:43,569 |     INFO | root |    PRICE_MOMENTUM: 2 signals
+2025-08-26 11:04:43,574 |     INFO | root | --------------------------------------------------------------------------------
+2025-08-26 11:05:43,426 |    DEBUG | root | RELIANCE: Insufficient price history for RSI
+2025-08-26 11:05:43,426 |    DEBUG | root | RELIANCE: Insufficient data for MA crossover
+2025-08-26 11:05:43,426 |    DEBUG | root | RELIANCE: Price change=1.97%, Volume ratio=0.82
+2025-08-26 11:05:43,426 |    DEBUG | root | TCS: Insufficient price history for RSI
+2025-08-26 11:05:43,426 |    DEBUG | root | TCS: Insufficient data for MA crossover
+2025-08-26 11:05:43,426 |    DEBUG | root | TCS: Price change=3.33%, Volume ratio=0.80
+2025-08-26 11:05:43,426 |    DEBUG | root | HDFCBANK: Insufficient price history for RSI
+2025-08-26 11:05:43,426 |    DEBUG | root | HDFCBANK: Insufficient data for MA crossover
+2025-08-26 11:05:43,441 |    DEBUG | root | HDFCBANK: Price change=5.25%, Volume ratio=1.78
+2025-08-26 11:05:43,441 |    DEBUG | root | INFY: Insufficient price history for RSI
+2025-08-26 11:05:43,441 |    DEBUG | root | INFY: Insufficient data for MA crossover
+2025-08-26 11:05:43,441 |    DEBUG | root | INFY: Price change=1.55%, Volume ratio=0.35
+2025-08-26 11:05:43,441 |    DEBUG | root | ICICIBANK: Insufficient price history for RSI
+2025-08-26 11:05:43,441 |    DEBUG | root | ICICIBANK: Insufficient data for MA crossover
+2025-08-26 11:05:43,441 |    DEBUG | root | ICICIBANK: Price change=2.67%, Volume ratio=0.59
+2025-08-26 11:05:43,457 |    DEBUG | root | HINDUNILVR: Insufficient price history for RSI
+2025-08-26 11:05:43,457 |    DEBUG | root | HINDUNILVR: Insufficient data for MA crossover
+2025-08-26 11:05:43,457 |    DEBUG | root | HINDUNILVR: Price change=2.27%, Volume ratio=1.01
+2025-08-26 11:05:43,457 |    DEBUG | root | ITC: Insufficient price history for RSI
+2025-08-26 11:05:43,457 |    DEBUG | root | ITC: Insufficient data for MA crossover
+2025-08-26 11:05:43,457 |    DEBUG | root | ITC: Price change=0.66%, Volume ratio=0.74
+2025-08-26 11:05:43,457 |    DEBUG | root | SBIN: Insufficient price history for RSI
+2025-08-26 11:05:43,457 |    DEBUG | root | SBIN: Insufficient data for MA crossover
+2025-08-26 11:05:43,457 |    DEBUG | root | SBIN: Price change=0.77%, Volume ratio=0.66
+2025-08-26 11:05:43,472 |    DEBUG | root | BHARTIARTL: Insufficient price history for RSI
+2025-08-26 11:05:43,472 |    DEBUG | root | BHARTIARTL: Insufficient data for MA crossover
+2025-08-26 11:05:43,472 |    DEBUG | root | BHARTIARTL: Price change=1.27%, Volume ratio=0.35
+2025-08-26 11:05:43,472 |    DEBUG | root | BAJFINANCE: Insufficient price history for RSI
+2025-08-26 11:05:43,472 |    DEBUG | root | BAJFINANCE: Insufficient data for MA crossover
+2025-08-26 11:05:43,472 |    DEBUG | root | BAJFINANCE: Price change=0.41%, Volume ratio=0.70
+2025-08-26 11:05:43,488 |     INFO | root |    RSI: 0 signals
+2025-08-26 11:05:43,488 |     INFO | root |    MA_CROSSOVER: 0 signals
+2025-08-26 11:05:43,488 |     INFO | root |    PRICE_MOMENTUM: 3 signals
+2025-08-26 11:05:43,504 |     INFO | root | --------------------------------------------------------------------------------
+2025-08-26 11:06:43,487 |    DEBUG | root | RELIANCE: Insufficient price history for RSI
+2025-08-26 11:06:43,488 |    DEBUG | root | RELIANCE: Insufficient data for MA crossover
+2025-08-26 11:06:43,515 |    DEBUG | root | RELIANCE: Price change=1.28%, Volume ratio=0.71
+2025-08-26 11:06:43,519 |    DEBUG | root | TCS: Insufficient price history for RSI
+2025-08-26 11:06:43,519 |    DEBUG | root | TCS: Insufficient data for MA crossover
+2025-08-26 11:06:43,525 |    DEBUG | root | TCS: Price change=1.63%, Volume ratio=0.88
+2025-08-26 11:06:43,534 |    DEBUG | root | HDFCBANK: Insufficient price history for RSI
+2025-08-26 11:06:43,535 |    DEBUG | root | HDFCBANK: Insufficient data for MA crossover
+2025-08-26 11:06:43,537 |    DEBUG | root | HDFCBANK: Price change=3.78%, Volume ratio=0.91
+2025-08-26 11:06:43,546 |    DEBUG | root | INFY: Insufficient price history for RSI
+2025-08-26 11:06:43,548 |    DEBUG | root | INFY: Insufficient data for MA crossover
+2025-08-26 11:06:43,550 |    DEBUG | root | INFY: Price change=0.82%, Volume ratio=1.12
+2025-08-26 11:06:43,555 |    DEBUG | root | ICICIBANK: Insufficient price history for RSI
+2025-08-26 11:06:43,557 |    DEBUG | root | ICICIBANK: Insufficient data for MA crossover
+2025-08-26 11:06:43,559 |    DEBUG | root | ICICIBANK: Price change=2.24%, Volume ratio=1.82
+2025-08-26 11:06:43,568 |    DEBUG | root | HINDUNILVR: Insufficient price history for RSI
+2025-08-26 11:06:43,570 |    DEBUG | root | HINDUNILVR: Insufficient data for MA crossover
+2025-08-26 11:06:43,572 |    DEBUG | root | HINDUNILVR: Price change=1.09%, Volume ratio=1.42
+2025-08-26 11:06:43,582 |    DEBUG | root | ITC: Insufficient price history for RSI
+2025-08-26 11:06:43,582 |    DEBUG | root | ITC: Insufficient data for MA crossover
+2025-08-26 11:06:43,583 |    DEBUG | root | ITC: Price change=0.70%, Volume ratio=0.81
+2025-08-26 11:06:43,588 |    DEBUG | root | SBIN: Insufficient price history for RSI
+2025-08-26 11:06:43,589 |    DEBUG | root | SBIN: Insufficient data for MA crossover
+2025-08-26 11:06:43,591 |    DEBUG | root | SBIN: Price change=0.41%, Volume ratio=0.40
+2025-08-26 11:06:43,595 |    DEBUG | root | BHARTIARTL: Insufficient price history for RSI
+2025-08-26 11:06:43,596 |    DEBUG | root | BHARTIARTL: Insufficient data for MA crossover
+2025-08-26 11:06:43,597 |    DEBUG | root | BHARTIARTL: Price change=0.66%, Volume ratio=0.44
+2025-08-26 11:06:43,601 |    DEBUG | root | BAJFINANCE: Insufficient price history for RSI
+2025-08-26 11:06:43,602 |    DEBUG | root | BAJFINANCE: Insufficient data for MA crossover
+2025-08-26 11:06:43,603 |    DEBUG | root | BAJFINANCE: Price change=0.91%, Volume ratio=1.00
+2025-08-26 11:06:43,622 |     INFO | root |    RSI: 0 signals
+2025-08-26 11:06:43,623 |     INFO | root |    MA_CROSSOVER: 0 signals
+2025-08-26 11:06:43,624 |     INFO | root |    PRICE_MOMENTUM: 5 signals
+2025-08-26 11:06:43,628 |     INFO | root | --------------------------------------------------------------------------------
+2025-08-26 11:07:24,127 |     INFO | root | Received signal 2, shutting down gracefully...
+2025-08-26 11:07:24,127 |     INFO | root | ================================================================================
+2025-08-26 11:07:24,127 |     INFO | root | ================================================================================
+2025-08-26 11:07:24,142 |     INFO | root |    RSI: 0 signals
+2025-08-26 11:07:24,142 |     INFO | root |    MA_CROSSOVER: 0 signals
+2025-08-26 11:07:24,142 |     INFO | root |    PRICE_MOMENTUM: 5 signals
+2025-08-26 11:07:44,804 |     INFO | root | [MODE] Client initialized in MOCK mode
+2025-08-26 11:07:44,804 |     INFO | root | [START] Initializing NSE500_SIGNAL_GENERATOR v2.1.0
+2025-08-26 11:28:07,675 |     INFO | [CLIENT] Initialized in MOCK mode
+2025-08-26 11:28:07,687 |     INFO | [INIT] Starting NSE500_SIGNAL_GENERATOR v2.1.1
+2025-08-26 11:28:07,688 |     INFO | [INIT] Initialized 3 strategies: ['SIMPLE', 'RSI', 'MOMENTUM']
+2025-08-26 11:28:07,689 |     INFO | [READY] Signal Generator ready!
+2025-08-26 11:28:07,690 |     INFO | [START] Enhanced NSE500_SIGNAL_GENERATOR v2.1.1
+2025-08-26 11:28:07,691 |     INFO | [USER] User: SOUROYAL123
+2025-08-26 11:28:07,692 |     INFO | [TIME] Start Time: 2025-08-26 11:28:07
+2025-08-26 11:28:07,693 |     INFO | [CONFIG] Strategies: SIMPLE, RSI, MOMENTUM
+2025-08-26 11:28:07,694 |     INFO | [CONFIG] Signal Threshold: 60.0%
+2025-08-26 11:28:07,695 |     INFO | [CYCLE] #1 - Processing 10 symbols
+2025-08-26 11:28:07,696 |     INFO | [DATA] RELIANCE     | Rs  591.27 | [DOWN]  -2.75% | Vol: 3,662,939 | Unknown
+2025-08-26 11:28:07,697 |     INFO | [SIGNAL] BUY RELIANCE @ Rs591.27 | Change: -2.75% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:28:07,697 |     INFO | [SIGNAL] BUY RELIANCE @ Rs591.27 | Change: -2.75% | Volume: 1.2x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:28:07,699 |     INFO | [DATA] TCS          | Rs 1269.06 | [UP]  +6.29% | Vol: 4,026,640 | Unknown
+2025-08-26 11:28:07,699 |     INFO | [SIGNAL] SELL TCS @ Rs1269.06 | Change: +6.29% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:28:07,700 |     INFO | [SIGNAL] SELL TCS @ Rs1269.06 | Change: +6.29% | Volume: 1.2x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:28:07,701 |     INFO | [DATA] HDFCBANK     | Rs  901.79 | [UP]  +2.01% | Vol: 1,802,081 | Unknown
+2025-08-26 11:28:07,702 |     INFO | [SIGNAL] SELL HDFCBANK @ Rs901.79 | Change: +2.01% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:28:07,702 |     INFO | [SIGNAL] SELL HDFCBANK @ Rs901.79 | Change: +2.01% | Volume: 1.2x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:28:07,703 |     INFO | [DATA] INFY         | Rs 1043.81 | [DOWN]  -6.47% | Vol: 2,399,955 | Unknown
+2025-08-26 11:28:07,704 |     INFO | [SIGNAL] BUY INFY @ Rs1043.81 | Change: -6.47% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:28:07,704 |     INFO | [SIGNAL] BUY INFY @ Rs1043.81 | Change: -6.47% | Volume: 1.2x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:28:07,705 |     INFO | [DATA] ICICIBANK    | Rs 1410.62 | [DOWN]  -2.58% | Vol: 1,682,075 | Unknown
+2025-08-26 11:28:07,706 |     INFO | [SIGNAL] BUY ICICIBANK @ Rs1410.62 | Change: -2.58% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:28:07,707 |     INFO | [SIGNAL] BUY ICICIBANK @ Rs1410.62 | Change: -2.58% | Volume: 1.2x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:28:07,707 |     INFO | [DATA] HINDUNILVR   | Rs 1307.73 | [DOWN]  -1.97% | Vol: 1,807,792 | Unknown
+2025-08-26 11:28:07,709 |     INFO | [SIGNAL] BUY HINDUNILVR @ Rs1307.73 | Change: -1.97% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:28:07,711 |     INFO | [SIGNAL] BUY HINDUNILVR @ Rs1307.73 | Change: -1.97% | Volume: 1.2x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:28:07,712 |     INFO | [DATA] ITC          | Rs 1245.51 | [DOWN]  -1.39% | Vol: 1,615,267 | Unknown
+2025-08-26 11:28:07,712 |     INFO | [SIGNAL] BUY ITC @ Rs1245.51 | Change: -1.39% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:28:07,713 |     INFO | [SIGNAL] BUY ITC @ Rs1245.51 | Change: -1.39% | Volume: 1.2x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:28:07,714 |     INFO | [DATA] SBIN         | Rs 1422.66 | [UP]  +2.35% | Vol: 4,195,710 | Unknown
+2025-08-26 11:28:07,715 |     INFO | [SIGNAL] SELL SBIN @ Rs1422.66 | Change: +2.35% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:28:07,716 |     INFO | [SIGNAL] SELL SBIN @ Rs1422.66 | Change: +2.35% | Volume: 1.2x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:28:07,717 |     INFO | [DATA] BHARTIARTL   | Rs 1492.82 | [UP]  +0.06% | Vol: 345,732 | Unknown
+2025-08-26 11:28:07,718 |     INFO | [DATA] BAJFINANCE   | Rs  792.82 | [UP]  +3.50% | Vol: 910,169 | Unknown
+2025-08-26 11:28:07,718 |     INFO | [SIGNAL] SELL BAJFINANCE @ Rs792.82 | Change: +3.50% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:28:07,719 |     INFO | [SIGNAL] SELL BAJFINANCE @ Rs792.82 | Change: +3.50% | Volume: 1.2x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:28:07,720 |     INFO | [COMPLETE] Cycle #1 completed in 0.02s
+2025-08-26 11:28:07,720 |     INFO | [STATS] Processed: 10 symbols | New Signals: 18 | Total: 18
+2025-08-26 11:28:07,721 |     INFO | [SUMMARY] Signals: 10 BUY, 8 SELL, 17 STRONG
+2025-08-26 11:28:07,722 |     INFO |   [SELL] Top #1: TCS SELL @ Rs1269.06 (SIMPLE, 95.0%, STRONG)
+2025-08-26 11:28:07,723 |     INFO |   [BUY] Top #2: INFY BUY @ Rs1043.81 (SIMPLE, 95.0%, STRONG)
+2025-08-26 11:28:07,723 |     INFO |   [SELL] Top #3: BAJFINANCE SELL @ Rs792.82 (SIMPLE, 93.0%, STRONG)
+2025-08-26 11:28:07,724 |     INFO | [PERFORMANCE] Strategy Stats:
+2025-08-26 11:28:07,725 |     INFO |   SIMPLE: 9 signals
+2025-08-26 11:28:07,725 |     INFO |   RSI: 0 signals
+2025-08-26 11:28:07,728 |     INFO |   MOMENTUM: 9 signals
+2025-08-26 11:28:07,729 |     INFO | [SLEEP] Next cycle in 60.0 seconds...
+2025-08-26 11:28:07,730 |     INFO | --------------------------------------------------------------------------------
+2025-08-26 11:29:07,698 |     INFO | [CYCLE] #2 - Processing 10 symbols
+2025-08-26 11:29:07,699 |     INFO | [DATA] RELIANCE     | Rs 1394.53 | [UP]  +1.05% | Vol: 1,067,986 | Unknown
+2025-08-26 11:29:07,699 |     INFO | [SIGNAL] SELL RELIANCE @ Rs1394.53 | Change: +1.05% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:29:07,700 |     INFO | [SIGNAL] BUY RELIANCE @ Rs1394.53 | RSI: 20.0 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:29:07,748 |     INFO | [DATA] TCS          | Rs  828.61 | [DOWN]  -8.44% | Vol: 1,706,702 | Unknown
+2025-08-26 11:29:07,749 |     INFO | [SIGNAL] BUY TCS @ Rs828.61 | Change: -8.44% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:29:07,750 |     INFO | [SIGNAL] SELL TCS @ Rs828.61 | RSI: 80.0 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:29:07,751 |     INFO | [DATA] HDFCBANK     | Rs 1319.81 | [UP]  +3.43% | Vol: 2,446,481 | Unknown
+2025-08-26 11:29:07,751 |     INFO | [SIGNAL] SELL HDFCBANK @ Rs1319.81 | Change: +3.43% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:29:07,752 |     INFO | [SIGNAL] BUY HDFCBANK @ Rs1319.81 | RSI: 20.0 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:29:07,753 |     INFO | [SIGNAL] SELL HDFCBANK @ Rs1319.81 | Change: +3.43% | Volume: 1.4x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:29:07,754 |     INFO | [DATA] INFY         | Rs  494.90 | [DOWN]  -2.39% | Vol: 2,462,062 | Unknown
+2025-08-26 11:29:07,754 |     INFO | [SIGNAL] BUY INFY @ Rs494.90 | Change: -2.39% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:29:07,755 |     INFO | [SIGNAL] SELL INFY @ Rs494.90 | RSI: 80.0 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:29:07,756 |     INFO | [DATA] ICICIBANK    | Rs  593.77 | [DOWN]  -0.37% | Vol: 1,884,322 | Unknown
+2025-08-26 11:29:07,757 |     INFO | [SIGNAL] SELL ICICIBANK @ Rs593.77 | RSI: 80.0 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:29:07,758 |     INFO | [DATA] HINDUNILVR   | Rs 1011.11 | [UP]  +2.44% | Vol: 3,821,644 | Unknown
+2025-08-26 11:29:07,758 |     INFO | [SIGNAL] SELL HINDUNILVR @ Rs1011.11 | Change: +2.44% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:29:07,759 |     INFO | [SIGNAL] SELL HINDUNILVR @ Rs1011.11 | RSI: 80.0 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:29:07,760 |     INFO | [SIGNAL] SELL HINDUNILVR @ Rs1011.11 | Change: +2.44% | Volume: 2.1x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:29:07,761 |     INFO | [DATA] ITC          | Rs  944.40 | [DOWN]  -3.14% | Vol: 626,652 | Unknown
+2025-08-26 11:29:07,762 |     INFO | [SIGNAL] BUY ITC @ Rs944.40 | Change: -3.14% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:29:07,763 |     INFO | [SIGNAL] SELL ITC @ Rs944.40 | RSI: 80.0 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:29:07,764 |     INFO | [DATA] SBIN         | Rs 1042.52 | [DOWN]  -4.36% | Vol: 3,649,888 | Unknown
+2025-08-26 11:29:07,764 |     INFO | [SIGNAL] BUY SBIN @ Rs1042.52 | Change: -4.36% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:29:07,765 |     INFO | [SIGNAL] SELL SBIN @ Rs1042.52 | RSI: 80.0 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:29:07,766 |     INFO | [DATA] BHARTIARTL   | Rs 1149.23 | [UP]  +2.43% | Vol: 1,361,673 | Unknown
+2025-08-26 11:29:07,767 |     INFO | [SIGNAL] SELL BHARTIARTL @ Rs1149.23 | Change: +2.43% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:29:07,768 |     INFO | [SIGNAL] SELL BHARTIARTL @ Rs1149.23 | RSI: 80.0 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:29:07,769 |     INFO | [SIGNAL] SELL BHARTIARTL @ Rs1149.23 | Change: +2.43% | Volume: 3.9x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:29:07,769 |     INFO | [DATA] BAJFINANCE   | Rs  653.88 | [DOWN]  -2.70% | Vol: 673,666 | Unknown
+2025-08-26 11:29:07,770 |     INFO | [SIGNAL] BUY BAJFINANCE @ Rs653.88 | Change: -2.70% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:29:07,771 |     INFO | [SIGNAL] SELL BAJFINANCE @ Rs653.88 | RSI: 80.0 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:29:07,772 |     INFO | [COMPLETE] Cycle #2 completed in 0.07s
+2025-08-26 11:29:07,772 |     INFO | [STATS] Processed: 10 symbols | New Signals: 22 | Total: 40
+2025-08-26 11:29:07,773 |     INFO | [SUMMARY] Signals: 7 BUY, 15 SELL, 21 STRONG
+2025-08-26 11:29:07,774 |     INFO |   [BUY] Top #1: RELIANCE BUY @ Rs1394.53 (RSI, 95.0%, STRONG)
+2025-08-26 11:29:07,775 |     INFO |   [BUY] Top #2: TCS BUY @ Rs828.61 (SIMPLE, 95.0%, STRONG)
+2025-08-26 11:29:07,775 |     INFO |   [SELL] Top #3: TCS SELL @ Rs828.61 (RSI, 95.0%, STRONG)
+2025-08-26 11:29:07,776 |     INFO | [PERFORMANCE] Strategy Stats:
+2025-08-26 11:29:07,777 |     INFO |   SIMPLE: 18 signals
+2025-08-26 11:29:07,778 |     INFO |   RSI: 10 signals
+2025-08-26 11:29:07,780 |     INFO |   MOMENTUM: 12 signals
+2025-08-26 11:29:07,781 |     INFO | [SLEEP] Next cycle in 59.9 seconds...
+2025-08-26 11:29:07,782 |     INFO | --------------------------------------------------------------------------------
+2025-08-26 11:30:07,704 |     INFO | [CYCLE] #3 - Processing 10 symbols
+2025-08-26 11:30:07,704 |     INFO | [DATA] RELIANCE     | Rs  800.16 | [UP]  +0.78% | Vol: 1,457,331 | Unknown
+2025-08-26 11:30:07,704 |     INFO | [SIGNAL] SELL RELIANCE @ Rs800.16 | Change: +0.78% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:30:07,784 |     INFO | [DATA] TCS          | Rs 1026.84 | [DOWN]  -0.40% | Vol: 1,855,860 | Unknown
+2025-08-26 11:30:07,784 |     INFO | [SIGNAL] SELL TCS @ Rs1026.84 | RSI: 70.3 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:30:07,784 |     INFO | [DATA] HDFCBANK     | Rs  762.63 | [UP]  +1.96% | Vol: 1,961,570 | Unknown
+2025-08-26 11:30:07,784 |     INFO | [SIGNAL] SELL HDFCBANK @ Rs762.63 | Change: +1.96% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:30:07,784 |     INFO | [DATA] INFY         | Rs  849.10 | [UP]  +0.96% | Vol: 1,880,700 | Unknown
+2025-08-26 11:30:07,784 |     INFO | [SIGNAL] SELL INFY @ Rs849.10 | Change: +0.96% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:30:07,784 |     INFO | [SIGNAL] SELL INFY @ Rs849.10 | RSI: 64.0 | Strategy: RSI | Strength: MEDIUM
+2025-08-26 11:30:07,784 |     INFO | [DATA] ICICIBANK    | Rs  516.21 | [DOWN]  -0.92% | Vol: 482,599 | Unknown
+2025-08-26 11:30:07,784 |     INFO | [SIGNAL] BUY ICICIBANK @ Rs516.21 | Change: -0.92% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:30:07,784 |     INFO | [SIGNAL] SELL ICICIBANK @ Rs516.21 | RSI: 100.0 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:30:07,784 |     INFO | [DATA] HINDUNILVR   | Rs 1009.10 | [UP]  +1.42% | Vol: 1,279,629 | Unknown
+2025-08-26 11:30:07,784 |     INFO | [SIGNAL] SELL HINDUNILVR @ Rs1009.10 | Change: +1.42% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:30:07,784 |     INFO | [SIGNAL] SELL HINDUNILVR @ Rs1009.10 | RSI: 94.0 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:30:07,799 |     INFO | [DATA] ITC          | Rs  818.24 | [UP]  +4.10% | Vol: 3,521,823 | Unknown
+2025-08-26 11:30:07,799 |     INFO | [SIGNAL] SELL ITC @ Rs818.24 | Change: +4.10% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:30:07,799 |     INFO | [SIGNAL] SELL ITC @ Rs818.24 | RSI: 100.0 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:30:07,799 |     INFO | [SIGNAL] SELL ITC @ Rs818.24 | Change: +4.10% | Volume: 3.1x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:30:07,799 |     INFO | [DATA] SBIN         | Rs  592.09 | [DOWN]  -1.97% | Vol: 3,147,772 | Unknown
+2025-08-26 11:30:07,799 |     INFO | [SIGNAL] BUY SBIN @ Rs592.09 | Change: -1.97% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:30:07,799 |     INFO | [SIGNAL] SELL SBIN @ Rs592.09 | RSI: 100.0 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:30:07,799 |     INFO | [DATA] BHARTIARTL   | Rs  671.57 | [UP]  +4.77% | Vol: 622,216 | Unknown
+2025-08-26 11:30:07,799 |     INFO | [SIGNAL] SELL BHARTIARTL @ Rs671.57 | Change: +4.77% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:30:07,799 |     INFO | [SIGNAL] SELL BHARTIARTL @ Rs671.57 | RSI: 100.0 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:30:07,799 |     INFO | [DATA] BAJFINANCE   | Rs  573.59 | [DOWN]  -2.95% | Vol: 2,027,589 | Unknown
+2025-08-26 11:30:07,799 |     INFO | [SIGNAL] BUY BAJFINANCE @ Rs573.59 | Change: -2.95% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:30:07,799 |     INFO | [SIGNAL] SELL BAJFINANCE @ Rs573.59 | RSI: 100.0 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:30:07,799 |     INFO | [SIGNAL] BUY BAJFINANCE @ Rs573.59 | Change: -2.95% | Volume: 2.6x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:30:07,799 |     INFO | [COMPLETE] Cycle #3 completed in 0.09s
+2025-08-26 11:30:07,799 |     INFO | [STATS] Processed: 10 symbols | New Signals: 19 | Total: 59
+2025-08-26 11:30:07,799 |     INFO | [SUMMARY] Signals: 4 BUY, 15 SELL, 14 STRONG
+2025-08-26 11:30:07,799 |     INFO |   [SELL] Top #1: ICICIBANK SELL @ Rs516.21 (RSI, 95.0%, STRONG)
+2025-08-26 11:30:07,799 |     INFO |   [SELL] Top #2: HINDUNILVR SELL @ Rs1009.10 (RSI, 95.0%, STRONG)
+2025-08-26 11:30:07,799 |     INFO |   [SELL] Top #3: ITC SELL @ Rs818.24 (SIMPLE, 95.0%, STRONG)
+2025-08-26 11:30:07,799 |     INFO | [PERFORMANCE] Strategy Stats:
+2025-08-26 11:30:07,814 |     INFO |   SIMPLE: 27 signals
+2025-08-26 11:30:07,814 |     INFO |   RSI: 18 signals
+2025-08-26 11:30:07,814 |     INFO |   MOMENTUM: 14 signals
+2025-08-26 11:30:07,814 |     INFO | [SLEEP] Next cycle in 59.9 seconds...
+2025-08-26 11:30:07,814 |     INFO | --------------------------------------------------------------------------------
+2025-08-26 11:31:07,715 |     INFO | [CYCLE] #4 - Processing 10 symbols
+2025-08-26 11:31:07,716 |     INFO | [DATA] RELIANCE     | Rs 1062.79 | [DOWN]  -0.11% | Vol: 1,550,810 | Unknown
+2025-08-26 11:31:07,717 |     INFO | [SIGNAL] BUY RELIANCE @ Rs1062.79 | RSI: 36.0 | Strategy: RSI | Strength: MEDIUM
+2025-08-26 11:31:07,718 |     INFO | [DATA] TCS          | Rs 1261.26 | [UP]  +4.15% | Vol: 5,495,303 | Unknown
+2025-08-26 11:31:07,719 |     INFO | [SIGNAL] SELL TCS @ Rs1261.26 | Change: +4.15% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:31:07,719 |     INFO | [SIGNAL] SELL TCS @ Rs1261.26 | Change: +4.15% | Volume: 2.2x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:31:07,720 |     INFO | [DATA] HDFCBANK     | Rs  784.76 | [UP]  +5.91% | Vol: 3,349,209 | Unknown
+2025-08-26 11:31:07,721 |     INFO | [SIGNAL] SELL HDFCBANK @ Rs784.76 | Change: +5.91% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:31:07,722 |     INFO | [SIGNAL] SELL HDFCBANK @ Rs784.76 | Change: +5.91% | Volume: 1.6x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:31:07,724 |     INFO | [DATA] INFY         | Rs 1352.96 | [UP]  +0.29% | Vol: 1,693,300 | Unknown
+2025-08-26 11:31:07,726 |     INFO | [DATA] ICICIBANK    | Rs 1021.24 | [UP]  +8.07% | Vol: 402,468 | Unknown
+2025-08-26 11:31:07,727 |     INFO | [SIGNAL] SELL ICICIBANK @ Rs1021.24 | Change: +8.07% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:31:07,728 |     INFO | [SIGNAL] SELL ICICIBANK @ Rs1021.24 | RSI: 65.0 | Strategy: RSI | Strength: MEDIUM
+2025-08-26 11:31:07,729 |     INFO | [DATA] HINDUNILVR   | Rs  796.38 | [DOWN]  -2.64% | Vol: 4,847,919 | Unknown
+2025-08-26 11:31:07,729 |     INFO | [SIGNAL] BUY HINDUNILVR @ Rs796.38 | Change: -2.64% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:31:07,731 |     INFO | [SIGNAL] SELL HINDUNILVR @ Rs796.38 | RSI: 98.6 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:31:07,733 |     INFO | [SIGNAL] BUY HINDUNILVR @ Rs796.38 | Change: -2.64% | Volume: 2.1x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:31:07,734 |     INFO | [DATA] ITC          | Rs 1287.41 | [UP]  +6.13% | Vol: 1,024,651 | Unknown
+2025-08-26 11:31:07,735 |     INFO | [SIGNAL] SELL ITC @ Rs1287.41 | Change: +6.13% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:31:07,737 |     INFO | [DATA] SBIN         | Rs 1114.36 | [UP]  +2.05% | Vol: 477,317 | Unknown
+2025-08-26 11:31:07,738 |     INFO | [SIGNAL] SELL SBIN @ Rs1114.36 | Change: +2.05% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:31:07,739 |     INFO | [SIGNAL] SELL SBIN @ Rs1114.36 | RSI: 60.6 | Strategy: RSI | Strength: WEAK
+2025-08-26 11:31:07,744 |     INFO | [DATA] BHARTIARTL   | Rs  776.98 | [DOWN]  -1.27% | Vol: 463,872 | Unknown
+2025-08-26 11:31:07,750 |     INFO | [SIGNAL] BUY BHARTIARTL @ Rs776.98 | Change: -1.27% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:31:07,751 |     INFO | [SIGNAL] SELL BHARTIARTL @ Rs776.98 | RSI: 86.2 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:31:07,753 |     INFO | [DATA] BAJFINANCE   | Rs 1271.55 | [UP]  +6.58% | Vol: 3,113,927 | Unknown
+2025-08-26 11:31:07,754 |     INFO | [SIGNAL] SELL BAJFINANCE @ Rs1271.55 | Change: +6.58% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:31:07,756 |     INFO | [SIGNAL] BUY BAJFINANCE @ Rs1271.55 | RSI: 20.5 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:31:07,758 |     INFO | [SIGNAL] SELL BAJFINANCE @ Rs1271.55 | Change: +6.58% | Volume: 2.6x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:31:07,759 |     INFO | [COMPLETE] Cycle #4 completed in 0.04s
+2025-08-26 11:31:07,760 |     INFO | [STATS] Processed: 10 symbols | New Signals: 18 | Total: 77
+2025-08-26 11:31:07,761 |     INFO | [SUMMARY] Signals: 5 BUY, 13 SELL, 14 STRONG
+2025-08-26 11:31:07,762 |     INFO |   [SELL] Top #1: TCS SELL @ Rs1261.26 (SIMPLE, 95.0%, STRONG)
+2025-08-26 11:31:07,763 |     INFO |   [SELL] Top #2: TCS SELL @ Rs1261.26 (MOMENTUM, 95.0%, STRONG)
+2025-08-26 11:31:07,763 |     INFO |   [SELL] Top #3: HDFCBANK SELL @ Rs784.76 (SIMPLE, 95.0%, STRONG)
+2025-08-26 11:31:07,764 |     INFO | [PERFORMANCE] Strategy Stats:
+2025-08-26 11:31:07,765 |     INFO |   SIMPLE: 35 signals
+2025-08-26 11:31:07,765 |     INFO |   RSI: 24 signals
+2025-08-26 11:31:07,766 |     INFO |   MOMENTUM: 18 signals
+2025-08-26 11:31:07,767 |     INFO | [SLEEP] Next cycle in 59.9 seconds...
+2025-08-26 11:31:07,767 |     INFO | --------------------------------------------------------------------------------
+2025-08-26 11:32:07,726 |     INFO | [CYCLE] #5 - Processing 10 symbols
+2025-08-26 11:32:07,726 |     INFO | [DATA] RELIANCE     | Rs 1273.47 | [DOWN]  -0.74% | Vol: 1,823,868 | Unknown
+2025-08-26 11:32:07,726 |     INFO | [SIGNAL] BUY RELIANCE @ Rs1273.47 | Change: -0.74% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:32:07,726 |     INFO | [SIGNAL] BUY RELIANCE @ Rs1273.47 | RSI: 31.9 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:32:07,726 |     INFO | [SIGNAL] BUY RELIANCE @ Rs1273.47 | Change: -0.74% | Volume: 1.3x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:32:07,726 |     INFO | [DATA] TCS          | Rs  676.38 | [UP]  +0.65% | Vol: 1,844,556 | Unknown
+2025-08-26 11:32:07,726 |     INFO | [SIGNAL] SELL TCS @ Rs676.38 | RSI: 72.9 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:32:07,726 |     INFO | [DATA] HDFCBANK     | Rs 1107.72 | [DOWN]  -4.26% | Vol: 3,857,172 | Unknown
+2025-08-26 11:32:07,726 |     INFO | [SIGNAL] BUY HDFCBANK @ Rs1107.72 | Change: -4.26% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:32:07,726 |     INFO | [SIGNAL] BUY HDFCBANK @ Rs1107.72 | Change: -4.26% | Volume: 1.5x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:32:07,726 |     INFO | [DATA] INFY         | Rs  649.73 | [DOWN]  -7.84% | Vol: 1,129,013 | Unknown
+2025-08-26 11:32:07,726 |     INFO | [SIGNAL] BUY INFY @ Rs649.73 | Change: -7.84% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:32:07,726 |     INFO | [SIGNAL] SELL INFY @ Rs649.73 | RSI: 60.8 | Strategy: RSI | Strength: WEAK
+2025-08-26 11:32:07,726 |     INFO | [DATA] ICICIBANK    | Rs 1037.99 | [DOWN]  -2.81% | Vol: 4,968,749 | Unknown
+2025-08-26 11:32:07,726 |     INFO | [SIGNAL] BUY ICICIBANK @ Rs1037.99 | Change: -2.81% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:32:07,726 |     INFO | [SIGNAL] SELL ICICIBANK @ Rs1037.99 | RSI: 64.2 | Strategy: RSI | Strength: MEDIUM
+2025-08-26 11:32:07,741 |     INFO | [SIGNAL] BUY ICICIBANK @ Rs1037.99 | Change: -2.81% | Volume: 5.4x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:32:07,741 |     INFO | [DATA] HINDUNILVR   | Rs 1400.48 | [DOWN]  -4.40% | Vol: 1,634,788 | Unknown
+2025-08-26 11:32:07,741 |     INFO | [SIGNAL] BUY HINDUNILVR @ Rs1400.48 | Change: -4.40% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:32:07,741 |     INFO | [DATA] ITC          | Rs  717.66 | [UP]  +2.52% | Vol: 1,247,075 | Unknown
+2025-08-26 11:32:07,741 |     INFO | [SIGNAL] SELL ITC @ Rs717.66 | Change: +2.52% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:32:07,741 |     INFO | [SIGNAL] SELL ITC @ Rs717.66 | RSI: 69.5 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:32:07,741 |     INFO | [DATA] SBIN         | Rs 1066.37 | [DOWN]  -0.80% | Vol: 295,095 | Unknown
+2025-08-26 11:32:07,741 |     INFO | [SIGNAL] BUY SBIN @ Rs1066.37 | Change: -0.80% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:32:07,741 |     INFO | [SIGNAL] SELL SBIN @ Rs1066.37 | RSI: 62.5 | Strategy: RSI | Strength: WEAK
+2025-08-26 11:32:07,741 |     INFO | [DATA] BHARTIARTL   | Rs  947.51 | [DOWN]  -4.10% | Vol: 3,415,457 | Unknown
+2025-08-26 11:32:07,741 |     INFO | [SIGNAL] BUY BHARTIARTL @ Rs947.51 | Change: -4.10% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:32:07,741 |     INFO | [SIGNAL] SELL BHARTIARTL @ Rs947.51 | RSI: 73.5 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:32:07,741 |     INFO | [SIGNAL] BUY BHARTIARTL @ Rs947.51 | Change: -4.10% | Volume: 4.2x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:32:07,741 |     INFO | [DATA] BAJFINANCE   | Rs  535.74 | [DOWN]  -0.97% | Vol: 740,810 | Unknown
+2025-08-26 11:32:07,741 |     INFO | [SIGNAL] BUY BAJFINANCE @ Rs535.74 | Change: -0.97% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:32:07,741 |     INFO | [COMPLETE] Cycle #5 completed in 0.02s
+2025-08-26 11:32:07,741 |     INFO | [STATS] Processed: 10 symbols | New Signals: 20 | Total: 97
+2025-08-26 11:32:07,741 |     INFO | [SUMMARY] Signals: 13 BUY, 7 SELL, 14 STRONG
+2025-08-26 11:32:07,760 |     INFO |   [BUY] Top #1: HDFCBANK BUY @ Rs1107.72 (SIMPLE, 95.0%, STRONG)
+2025-08-26 11:32:07,760 |     INFO |   [BUY] Top #2: INFY BUY @ Rs649.73 (SIMPLE, 95.0%, STRONG)
+2025-08-26 11:32:07,761 |     INFO |   [BUY] Top #3: ICICIBANK BUY @ Rs1037.99 (MOMENTUM, 95.0%, STRONG)
+2025-08-26 11:32:07,762 |     INFO | [PERFORMANCE] Strategy Stats:
+2025-08-26 11:32:07,763 |     INFO |   SIMPLE: 44 signals
+2025-08-26 11:32:07,763 |     INFO |   RSI: 31 signals
+2025-08-26 11:32:07,764 |     INFO |   MOMENTUM: 22 signals
+2025-08-26 11:32:07,765 |     INFO | [SLEEP] Next cycle in 60.0 seconds...
+2025-08-26 11:32:07,765 |     INFO | --------------------------------------------------------------------------------
+2025-08-26 11:33:07,731 |     INFO | [CYCLE] #6 - Processing 10 symbols
+2025-08-26 11:33:07,731 |     INFO | [DATA] RELIANCE     | Rs 1215.02 | [DOWN]  -3.72% | Vol: 2,033,646 | Unknown
+2025-08-26 11:33:07,732 |     INFO | [SIGNAL] BUY RELIANCE @ Rs1215.02 | Change: -3.72% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:33:07,733 |     INFO | [SIGNAL] BUY RELIANCE @ Rs1215.02 | RSI: 34.2 | Strategy: RSI | Strength: MEDIUM
+2025-08-26 11:33:07,734 |     INFO | [SIGNAL] BUY RELIANCE @ Rs1215.02 | Change: -3.72% | Volume: 1.3x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:33:07,735 |     INFO | [DATA] TCS          | Rs 1183.51 | [UP]  +4.27% | Vol: 3,783,433 | Unknown
+2025-08-26 11:33:07,735 |     INFO | [SIGNAL] SELL TCS @ Rs1183.51 | Change: +4.27% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:33:07,735 |     INFO | [SIGNAL] SELL TCS @ Rs1183.51 | Change: +4.27% | Volume: 1.2x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:33:07,735 |     INFO | [DATA] HDFCBANK     | Rs 1122.52 | [DOWN]  -3.73% | Vol: 1,621,734 | Unknown
+2025-08-26 11:33:07,735 |     INFO | [SIGNAL] BUY HDFCBANK @ Rs1122.52 | Change: -3.73% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:33:07,735 |     INFO | [DATA] INFY         | Rs  497.04 | [DOWN]  -3.49% | Vol: 2,432,349 | Unknown
+2025-08-26 11:33:07,735 |     INFO | [SIGNAL] BUY INFY @ Rs497.04 | Change: -3.49% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:33:07,735 |     INFO | [SIGNAL] SELL INFY @ Rs497.04 | RSI: 63.4 | Strategy: RSI | Strength: MEDIUM
+2025-08-26 11:33:07,735 |     INFO | [SIGNAL] BUY INFY @ Rs497.04 | Change: -3.49% | Volume: 1.6x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:33:07,735 |     INFO | [DATA] ICICIBANK    | Rs  886.58 | [UP]  +0.86% | Vol: 980,126 | Unknown
+2025-08-26 11:33:07,735 |     INFO | [SIGNAL] SELL ICICIBANK @ Rs886.58 | Change: +0.86% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:33:07,735 |     INFO | [SIGNAL] SELL ICICIBANK @ Rs886.58 | RSI: 67.0 | Strategy: RSI | Strength: MEDIUM
+2025-08-26 11:33:07,735 |     INFO | [DATA] HINDUNILVR   | Rs  607.56 | [UP]  +6.78% | Vol: 901,904 | Unknown
+2025-08-26 11:33:07,735 |     INFO | [SIGNAL] SELL HINDUNILVR @ Rs607.56 | Change: +6.78% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:33:07,735 |     INFO | [SIGNAL] SELL HINDUNILVR @ Rs607.56 | RSI: 67.8 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:33:07,735 |     INFO | [DATA] ITC          | Rs 1505.16 | [UP]  +0.41% | Vol: 1,496,128 | Unknown
+2025-08-26 11:33:07,750 |     INFO | [DATA] SBIN         | Rs  484.44 | [DOWN]  -3.30% | Vol: 1,008,534 | Unknown
+2025-08-26 11:33:07,751 |     INFO | [SIGNAL] BUY SBIN @ Rs484.44 | Change: -3.30% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:33:07,752 |     INFO | [SIGNAL] SELL SBIN @ Rs484.44 | RSI: 74.1 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:33:07,753 |     INFO | [DATA] BHARTIARTL   | Rs 1093.80 | [UP]  +2.32% | Vol: 588,194 | Unknown
+2025-08-26 11:33:07,754 |     INFO | [SIGNAL] SELL BHARTIARTL @ Rs1093.80 | Change: +2.32% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:33:07,754 |     INFO | [SIGNAL] SELL BHARTIARTL @ Rs1093.80 | RSI: 65.3 | Strategy: RSI | Strength: MEDIUM
+2025-08-26 11:33:07,756 |     INFO | [DATA] BAJFINANCE   | Rs  517.62 | [UP]  +2.70% | Vol: 2,924,961 | Unknown
+2025-08-26 11:33:07,757 |     INFO | [SIGNAL] SELL BAJFINANCE @ Rs517.62 | Change: +2.70% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:33:07,758 |     INFO | [SIGNAL] SELL BAJFINANCE @ Rs517.62 | Change: +2.70% | Volume: 1.5x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:33:07,758 |     INFO | [COMPLETE] Cycle #6 completed in 0.03s
+2025-08-26 11:33:07,759 |     INFO | [STATS] Processed: 10 symbols | New Signals: 19 | Total: 116
+2025-08-26 11:33:07,760 |     INFO | [SUMMARY] Signals: 7 BUY, 12 SELL, 14 STRONG
+2025-08-26 11:33:07,760 |     INFO |   [SELL] Top #1: TCS SELL @ Rs1183.51 (SIMPLE, 95.0%, STRONG)
+2025-08-26 11:33:07,761 |     INFO |   [SELL] Top #2: HINDUNILVR SELL @ Rs607.56 (SIMPLE, 95.0%, STRONG)
+2025-08-26 11:33:07,762 |     INFO |   [BUY] Top #3: HDFCBANK BUY @ Rs1122.52 (SIMPLE, 94.8%, STRONG)
+2025-08-26 11:33:07,762 |     INFO | [PERFORMANCE] Strategy Stats:
+2025-08-26 11:33:07,763 |     INFO |   SIMPLE: 53 signals
+2025-08-26 11:33:07,764 |     INFO |   RSI: 37 signals
+2025-08-26 11:33:07,764 |     INFO |   MOMENTUM: 26 signals
+2025-08-26 11:33:07,765 |     INFO | [SLEEP] Next cycle in 60.0 seconds...
+2025-08-26 11:33:07,765 |     INFO | --------------------------------------------------------------------------------
+2025-08-26 11:34:07,741 |     INFO | [CYCLE] #7 - Processing 10 symbols
+2025-08-26 11:34:07,741 |     INFO | [DATA] RELIANCE     | Rs  588.60 | [UP]  +4.55% | Vol: 3,946,444 | Unknown
+2025-08-26 11:34:07,741 |     INFO | [SIGNAL] SELL RELIANCE @ Rs588.60 | Change: +4.55% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:34:07,741 |     INFO | [SIGNAL] SELL RELIANCE @ Rs588.60 | Change: +4.55% | Volume: 2.2x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:34:07,741 |     INFO | [DATA] TCS          | Rs  848.27 | [UP]  +2.95% | Vol: 3,660,606 | Unknown
+2025-08-26 11:34:07,741 |     INFO | [SIGNAL] SELL TCS @ Rs848.27 | Change: +2.95% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:34:07,741 |     INFO | [DATA] HDFCBANK     | Rs  815.76 | [UP]  +0.46% | Vol: 1,774,177 | Unknown
+2025-08-26 11:34:07,741 |     INFO | [DATA] INFY         | Rs  877.42 | [UP]  +4.83% | Vol: 1,430,628 | Unknown
+2025-08-26 11:34:07,741 |     INFO | [SIGNAL] SELL INFY @ Rs877.42 | Change: +4.83% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:34:07,741 |     INFO | [DATA] ICICIBANK    | Rs 1318.24 | [DOWN]  -4.61% | Vol: 1,811,201 | Unknown
+2025-08-26 11:34:07,741 |     INFO | [SIGNAL] BUY ICICIBANK @ Rs1318.24 | Change: -4.61% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:34:07,741 |     INFO | [DATA] HINDUNILVR   | Rs  604.10 | [DOWN]  -0.64% | Vol: 383,333 | Unknown
+2025-08-26 11:34:07,741 |     INFO | [SIGNAL] SELL HINDUNILVR @ Rs604.10 | RSI: 67.3 | Strategy: RSI | Strength: MEDIUM
+2025-08-26 11:34:07,741 |     INFO | [DATA] ITC          | Rs 1370.61 | [UP]  +4.71% | Vol: 3,228,779 | Unknown
+2025-08-26 11:34:07,741 |     INFO | [SIGNAL] SELL ITC @ Rs1370.61 | Change: +4.71% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:34:07,741 |     INFO | [SIGNAL] SELL ITC @ Rs1370.61 | Change: +4.71% | Volume: 2.6x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:34:07,741 |     INFO | [DATA] SBIN         | Rs  989.89 | [UP]  +1.63% | Vol: 3,192,692 | Unknown
+2025-08-26 11:34:07,741 |     INFO | [SIGNAL] SELL SBIN @ Rs989.89 | Change: +1.63% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:34:07,741 |     INFO | [SIGNAL] SELL SBIN @ Rs989.89 | Change: +1.63% | Volume: 5.4x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:34:07,756 |     INFO | [DATA] BHARTIARTL   | Rs  749.00 | [UP]  +0.81% | Vol: 1,904,132 | Unknown
+2025-08-26 11:34:07,756 |     INFO | [SIGNAL] SELL BHARTIARTL @ Rs749.00 | Change: +0.81% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:34:07,758 |     INFO | [SIGNAL] SELL BHARTIARTL @ Rs749.00 | RSI: 73.2 | Strategy: RSI | Strength: STRONG
+2025-08-26 11:34:07,759 |     INFO | [SIGNAL] SELL BHARTIARTL @ Rs749.00 | Change: +0.81% | Volume: 1.3x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:34:07,760 |     INFO | [DATA] BAJFINANCE   | Rs  825.91 | [DOWN]  -1.79% | Vol: 2,737,721 | Unknown
+2025-08-26 11:34:07,761 |     INFO | [SIGNAL] BUY BAJFINANCE @ Rs825.91 | Change: -1.79% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:34:07,761 |     INFO | [SIGNAL] BUY BAJFINANCE @ Rs825.91 | Change: -1.79% | Volume: 1.2x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:34:07,761 |     INFO | [COMPLETE] Cycle #7 completed in 0.02s
+2025-08-26 11:34:07,761 |     INFO | [STATS] Processed: 10 symbols | New Signals: 15 | Total: 131
+2025-08-26 11:34:07,761 |     INFO | [SUMMARY] Signals: 3 BUY, 12 SELL, 11 STRONG
+2025-08-26 11:34:07,761 |     INFO |   [SELL] Top #1: RELIANCE SELL @ Rs588.60 (SIMPLE, 95.0%, STRONG)
+2025-08-26 11:34:07,761 |     INFO |   [SELL] Top #2: RELIANCE SELL @ Rs588.60 (MOMENTUM, 95.0%, STRONG)
+2025-08-26 11:34:07,761 |     INFO |   [SELL] Top #3: INFY SELL @ Rs877.42 (SIMPLE, 95.0%, STRONG)
+2025-08-26 11:34:07,761 |     INFO | [PERFORMANCE] Strategy Stats:
+2025-08-26 11:34:07,761 |     INFO |   SIMPLE: 61 signals
+2025-08-26 11:34:07,761 |     INFO |   RSI: 39 signals
+2025-08-26 11:34:07,761 |     INFO |   MOMENTUM: 31 signals
+2025-08-26 11:34:07,761 |     INFO | [SLEEP] Next cycle in 60.0 seconds...
+2025-08-26 11:34:07,761 |     INFO | --------------------------------------------------------------------------------
+2025-08-26 11:35:07,750 |     INFO | [CYCLE] #8 - Processing 10 symbols
+2025-08-26 11:35:07,751 |     INFO | [DATA] RELIANCE     | Rs 1445.02 | [UP]  +0.14% | Vol: 350,246 | Unknown
+2025-08-26 11:35:07,752 |     INFO | [SIGNAL] BUY RELIANCE @ Rs1445.02 | RSI: 37.9 | Strategy: RSI | Strength: WEAK
+2025-08-26 11:35:07,752 |     INFO | [DATA] TCS          | Rs 1467.63 | [UP]  +3.21% | Vol: 2,613,886 | Unknown
+2025-08-26 11:35:07,753 |     INFO | [SIGNAL] SELL TCS @ Rs1467.63 | Change: +3.21% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:35:07,754 |     INFO | [DATA] HDFCBANK     | Rs  635.93 | [DOWN]  -0.95% | Vol: 492,003 | Unknown
+2025-08-26 11:35:07,754 |     INFO | [SIGNAL] BUY HDFCBANK @ Rs635.93 | Change: -0.95% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:35:07,755 |     INFO | [DATA] INFY         | Rs 1248.47 | [UP]  +5.18% | Vol: 3,761,557 | Unknown
+2025-08-26 11:35:07,755 |     INFO | [SIGNAL] SELL INFY @ Rs1248.47 | Change: +5.18% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:35:07,756 |     INFO | [SIGNAL] SELL INFY @ Rs1248.47 | Change: +5.18% | Volume: 2.3x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:35:07,757 |     INFO | [DATA] ICICIBANK    | Rs  847.23 | [DOWN]  -5.97% | Vol: 2,721,237 | Unknown
+2025-08-26 11:35:07,757 |     INFO | [SIGNAL] BUY ICICIBANK @ Rs847.23 | Change: -5.97% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:35:07,758 |     INFO | [SIGNAL] SELL ICICIBANK @ Rs847.23 | RSI: 61.1 | Strategy: RSI | Strength: WEAK
+2025-08-26 11:35:07,759 |     INFO | [DATA] HINDUNILVR   | Rs  954.83 | [UP]  +0.93% | Vol: 626,508 | Unknown
+2025-08-26 11:35:07,759 |     INFO | [SIGNAL] SELL HINDUNILVR @ Rs954.83 | Change: +0.93% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:35:07,760 |     INFO | [DATA] ITC          | Rs 1263.79 | [UP]  +1.27% | Vol: 1,499,156 | Unknown
+2025-08-26 11:35:07,760 |     INFO | [SIGNAL] SELL ITC @ Rs1263.79 | Change: +1.27% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:35:07,762 |     INFO | [DATA] SBIN         | Rs  833.36 | [UP]  +2.00% | Vol: 848,696 | Unknown
+2025-08-26 11:35:07,763 |     INFO | [SIGNAL] SELL SBIN @ Rs833.36 | Change: +2.00% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:35:07,764 |     INFO | [SIGNAL] SELL SBIN @ Rs833.36 | RSI: 61.2 | Strategy: RSI | Strength: WEAK
+2025-08-26 11:35:07,764 |     INFO | [DATA] BHARTIARTL   | Rs 1284.60 | [DOWN]  -6.30% | Vol: 2,573,009 | Unknown
+2025-08-26 11:35:07,765 |     INFO | [SIGNAL] BUY BHARTIARTL @ Rs1284.60 | Change: -6.30% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:35:07,766 |     INFO | [SIGNAL] BUY BHARTIARTL @ Rs1284.60 | Change: -6.30% | Volume: 1.3x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:35:07,767 |     INFO | [DATA] BAJFINANCE   | Rs 1032.69 | [UP]  +1.94% | Vol: 1,046,782 | Unknown
+2025-08-26 11:35:07,768 |     INFO | [SIGNAL] SELL BAJFINANCE @ Rs1032.69 | Change: +1.94% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:35:07,768 |     INFO | [COMPLETE] Cycle #8 completed in 0.02s
+2025-08-26 11:35:07,769 |     INFO | [STATS] Processed: 10 symbols | New Signals: 14 | Total: 145
+2025-08-26 11:35:07,769 |     INFO | [SUMMARY] Signals: 5 BUY, 9 SELL, 8 STRONG
+2025-08-26 11:35:07,770 |     INFO |   [SELL] Top #1: INFY SELL @ Rs1248.47 (SIMPLE, 95.0%, STRONG)
+2025-08-26 11:35:07,770 |     INFO |   [SELL] Top #2: INFY SELL @ Rs1248.47 (MOMENTUM, 95.0%, STRONG)
+2025-08-26 11:35:07,770 |     INFO |   [BUY] Top #3: ICICIBANK BUY @ Rs847.23 (SIMPLE, 95.0%, STRONG)
+2025-08-26 11:35:07,771 |     INFO | [PERFORMANCE] Strategy Stats:
+2025-08-26 11:35:07,771 |     INFO |   SIMPLE: 70 signals
+2025-08-26 11:35:07,772 |     INFO |   RSI: 42 signals
+2025-08-26 11:35:07,772 |     INFO |   MOMENTUM: 33 signals
+2025-08-26 11:35:07,772 |     INFO | [SLEEP] Next cycle in 60.0 seconds...
+2025-08-26 11:35:07,773 |     INFO | --------------------------------------------------------------------------------
+2025-08-26 11:36:07,758 |     INFO | [CYCLE] #9 - Processing 10 symbols
+2025-08-26 11:36:07,758 |     INFO | [DATA] RELIANCE     | Rs  749.16 | [UP]  +0.56% | Vol: 1,335,214 | Unknown
+2025-08-26 11:36:07,758 |     INFO | [DATA] TCS          | Rs  626.44 | [UP]  +1.53% | Vol: 695,692 | Unknown
+2025-08-26 11:36:07,758 |     INFO | [SIGNAL] SELL TCS @ Rs626.44 | Change: +1.53% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:36:07,758 |     INFO | [DATA] HDFCBANK     | Rs  908.62 | [UP]  +0.73% | Vol: 605,705 | Unknown
+2025-08-26 11:36:07,758 |     INFO | [SIGNAL] SELL HDFCBANK @ Rs908.62 | Change: +0.73% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:36:07,758 |     INFO | [SIGNAL] SELL HDFCBANK @ Rs908.62 | RSI: 60.5 | Strategy: RSI | Strength: WEAK
+2025-08-26 11:36:07,758 |     INFO | [DATA] INFY         | Rs  514.94 | [DOWN]  -5.17% | Vol: 1,560,079 | Unknown
+2025-08-26 11:36:07,758 |     INFO | [SIGNAL] BUY INFY @ Rs514.94 | Change: -5.17% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:36:07,758 |     INFO | [DATA] ICICIBANK    | Rs  639.64 | [DOWN]  -1.59% | Vol: 2,981,784 | Unknown
+2025-08-26 11:36:07,758 |     INFO | [SIGNAL] BUY ICICIBANK @ Rs639.64 | Change: -1.59% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:36:07,758 |     INFO | [SIGNAL] BUY ICICIBANK @ Rs639.64 | Change: -1.59% | Volume: 1.6x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:36:07,758 |     INFO | [DATA] HINDUNILVR   | Rs 1274.55 | [UP]  +2.95% | Vol: 2,935,964 | Unknown
+2025-08-26 11:36:07,758 |     INFO | [SIGNAL] SELL HINDUNILVR @ Rs1274.55 | Change: +2.95% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:36:07,758 |     INFO | [SIGNAL] SELL HINDUNILVR @ Rs1274.55 | Change: +2.95% | Volume: 4.6x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:36:07,774 |     INFO | [DATA] ITC          | Rs 1072.69 | [DOWN]  -3.01% | Vol: 3,271,033 | Unknown
+2025-08-26 11:36:07,774 |     INFO | [SIGNAL] BUY ITC @ Rs1072.69 | Change: -3.01% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:36:07,774 |     INFO | [SIGNAL] BUY ITC @ Rs1072.69 | Change: -3.01% | Volume: 1.6x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:36:07,774 |     INFO | [DATA] SBIN         | Rs 1154.15 | [DOWN]  -1.27% | Vol: 1,465,541 | Unknown
+2025-08-26 11:36:07,774 |     INFO | [SIGNAL] BUY SBIN @ Rs1154.15 | Change: -1.27% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:36:07,774 |     INFO | [DATA] BHARTIARTL   | Rs 1249.01 | [UP]  +3.05% | Vol: 1,201,980 | Unknown
+2025-08-26 11:36:07,774 |     INFO | [SIGNAL] SELL BHARTIARTL @ Rs1249.01 | Change: +3.05% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:36:07,774 |     INFO | [DATA] BAJFINANCE   | Rs 1482.95 | [UP]  +0.20% | Vol: 1,167,114 | Unknown
+2025-08-26 11:36:07,774 |     INFO | [SIGNAL] BUY BAJFINANCE @ Rs1482.95 | RSI: 32.8 | Strategy: RSI | Strength: MEDIUM
+2025-08-26 11:36:07,774 |     INFO | [COMPLETE] Cycle #9 completed in 0.02s
+2025-08-26 11:36:07,774 |     INFO | [STATS] Processed: 10 symbols | New Signals: 13 | Total: 158
+2025-08-26 11:36:07,774 |     INFO | [SUMMARY] Signals: 7 BUY, 6 SELL, 7 STRONG
+2025-08-26 11:36:07,774 |     INFO |   [BUY] Top #1: INFY BUY @ Rs514.94 (SIMPLE, 95.0%, STRONG)
+2025-08-26 11:36:07,774 |     INFO |   [SELL] Top #2: HINDUNILVR SELL @ Rs1274.55 (MOMENTUM, 95.0%, STRONG)
+2025-08-26 11:36:07,774 |     INFO |   [BUY] Top #3: ITC BUY @ Rs1072.69 (MOMENTUM, 91.8%, STRONG)
+2025-08-26 11:36:07,774 |     INFO | [PERFORMANCE] Strategy Stats:
+2025-08-26 11:36:07,790 |     INFO |   SIMPLE: 78 signals
+2025-08-26 11:36:07,790 |     INFO |   RSI: 44 signals
+2025-08-26 11:36:07,790 |     INFO |   MOMENTUM: 36 signals
+2025-08-26 11:36:07,790 |     INFO | [SLEEP] Next cycle in 60.0 seconds...
+2025-08-26 11:36:07,790 |     INFO | --------------------------------------------------------------------------------
+2025-08-26 11:37:07,759 |     INFO | [CYCLE] #10 - Processing 10 symbols
+2025-08-26 11:37:07,760 |     INFO | [DATA] RELIANCE     | Rs 1253.28 | [UP]  +1.98% | Vol: 2,359,468 | Unknown
+2025-08-26 11:37:07,760 |     INFO | [SIGNAL] SELL RELIANCE @ Rs1253.28 | Change: +1.98% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:37:07,761 |     INFO | [SIGNAL] SELL RELIANCE @ Rs1253.28 | Change: +1.98% | Volume: 1.3x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:37:07,762 |     INFO | [DATA] TCS          | Rs 1484.02 | [UP]  +2.13% | Vol: 2,994,176 | Unknown
+2025-08-26 11:37:07,763 |     INFO | [SIGNAL] SELL TCS @ Rs1484.02 | Change: +2.13% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:37:07,763 |     INFO | [SIGNAL] SELL TCS @ Rs1484.02 | Change: +2.13% | Volume: 1.3x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:37:07,764 |     INFO | [DATA] HDFCBANK     | Rs 1229.50 | [UP]  +6.73% | Vol: 2,972,544 | Unknown
+2025-08-26 11:37:07,765 |     INFO | [SIGNAL] SELL HDFCBANK @ Rs1229.50 | Change: +6.73% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:37:07,765 |     INFO | [SIGNAL] BUY HDFCBANK @ Rs1229.50 | RSI: 34.4 | Strategy: RSI | Strength: MEDIUM
+2025-08-26 11:37:07,766 |     INFO | [SIGNAL] SELL HDFCBANK @ Rs1229.50 | Change: +6.73% | Volume: 3.1x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:37:07,767 |     INFO | [DATA] INFY         | Rs  492.88 | [DOWN]  -2.21% | Vol: 500,737 | Unknown
+2025-08-26 11:37:07,767 |     INFO | [SIGNAL] BUY INFY @ Rs492.88 | Change: -2.21% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:37:07,768 |     INFO | [DATA] ICICIBANK    | Rs 1220.35 | [UP]  +0.77% | Vol: 501,362 | Unknown
+2025-08-26 11:37:07,769 |     INFO | [SIGNAL] SELL ICICIBANK @ Rs1220.35 | Change: +0.77% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:37:07,769 |     INFO | [SIGNAL] BUY ICICIBANK @ Rs1220.35 | RSI: 36.2 | Strategy: RSI | Strength: MEDIUM
+2025-08-26 11:37:07,770 |     INFO | [DATA] HINDUNILVR   | Rs 1233.59 | [DOWN]  -7.46% | Vol: 2,906,259 | Unknown
+2025-08-26 11:37:07,771 |     INFO | [SIGNAL] BUY HINDUNILVR @ Rs1233.59 | Change: -7.46% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:37:07,771 |     INFO | [SIGNAL] BUY HINDUNILVR @ Rs1233.59 | Change: -7.46% | Volume: 2.2x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:37:07,772 |     INFO | [DATA] ITC          | Rs 1381.30 | [DOWN]  -1.26% | Vol: 972,543 | Unknown
+2025-08-26 11:37:07,772 |     INFO | [SIGNAL] BUY ITC @ Rs1381.30 | Change: -1.26% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:37:07,773 |     INFO | [SIGNAL] BUY ITC @ Rs1381.30 | RSI: 37.6 | Strategy: RSI | Strength: WEAK
+2025-08-26 11:37:07,775 |     INFO | [DATA] SBIN         | Rs  592.38 | [UP]  +5.41% | Vol: 793,084 | Unknown
+2025-08-26 11:37:07,776 |     INFO | [SIGNAL] SELL SBIN @ Rs592.38 | Change: +5.41% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:37:07,776 |     INFO | [DATA] BHARTIARTL   | Rs  614.53 | [UP]  +3.28% | Vol: 3,800,698 | Unknown
+2025-08-26 11:37:07,777 |     INFO | [SIGNAL] SELL BHARTIARTL @ Rs614.53 | Change: +3.28% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:37:07,778 |     INFO | [SIGNAL] SELL BHARTIARTL @ Rs614.53 | Change: +3.28% | Volume: 2.0x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:37:07,779 |     INFO | [DATA] BAJFINANCE   | Rs  864.13 | [DOWN]  -0.45% | Vol: 426,957 | Unknown
+2025-08-26 11:37:07,780 |     INFO | [COMPLETE] Cycle #10 completed in 0.02s
+2025-08-26 11:37:07,780 |     INFO | [STATS] Processed: 10 symbols | New Signals: 17 | Total: 175
+2025-08-26 11:37:07,781 |     INFO | [SUMMARY] Signals: 7 BUY, 10 SELL, 12 STRONG
+2025-08-26 11:37:07,782 |     INFO |   [SELL] Top #1: HDFCBANK SELL @ Rs1229.50 (SIMPLE, 95.0%, STRONG)
+2025-08-26 11:37:07,782 |     INFO |   [SELL] Top #2: HDFCBANK SELL @ Rs1229.50 (MOMENTUM, 95.0%, STRONG)
+2025-08-26 11:37:07,783 |     INFO |   [BUY] Top #3: HINDUNILVR BUY @ Rs1233.59 (SIMPLE, 95.0%, STRONG)
+2025-08-26 11:37:07,783 |     INFO | [PERFORMANCE] Strategy Stats:
+2025-08-26 11:37:07,784 |     INFO |   SIMPLE: 87 signals
+2025-08-26 11:37:07,784 |     INFO |   RSI: 47 signals
+2025-08-26 11:37:07,785 |     INFO |   MOMENTUM: 41 signals
+2025-08-26 11:37:07,785 |     INFO | [SLEEP] Next cycle in 60.0 seconds...
+2025-08-26 11:37:07,786 |     INFO | --------------------------------------------------------------------------------
+2025-08-26 11:38:07,762 |     INFO | [CYCLE] #11 - Processing 10 symbols
+2025-08-26 11:38:07,763 |     INFO | [DATA] RELIANCE     | Rs  528.54 | [DOWN]  -5.28% | Vol: 5,685,437 | Unknown
+2025-08-26 11:38:07,764 |     INFO | [SIGNAL] BUY RELIANCE @ Rs528.54 | Change: -5.28% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:38:07,765 |     INFO | [SIGNAL] BUY RELIANCE @ Rs528.54 | Change: -5.28% | Volume: 4.2x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:38:07,765 |     INFO | [DATA] TCS          | Rs  573.76 | [DOWN]  -0.91% | Vol: 1,311,659 | Unknown
+2025-08-26 11:38:07,766 |     INFO | [SIGNAL] BUY TCS @ Rs573.76 | Change: -0.91% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:38:07,766 |     INFO | [DATA] HDFCBANK     | Rs  899.59 | [DOWN]  -3.58% | Vol: 5,147,408 | Unknown
+2025-08-26 11:38:07,767 |     INFO | [SIGNAL] BUY HDFCBANK @ Rs899.59 | Change: -3.58% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:38:07,767 |     INFO | [SIGNAL] BUY HDFCBANK @ Rs899.59 | Change: -3.58% | Volume: 3.8x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:38:07,768 |     INFO | [DATA] INFY         | Rs  880.89 | [DOWN]  -1.14% | Vol: 1,010,173 | Unknown
+2025-08-26 11:38:07,768 |     INFO | [SIGNAL] BUY INFY @ Rs880.89 | Change: -1.14% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:38:07,769 |     INFO | [DATA] ICICIBANK    | Rs 1402.31 | [DOWN]  -4.67% | Vol: 1,559,922 | Unknown
+2025-08-26 11:38:07,770 |     INFO | [SIGNAL] BUY ICICIBANK @ Rs1402.31 | Change: -4.67% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:38:07,770 |     INFO | [DATA] HINDUNILVR   | Rs 1239.08 | [DOWN]  -4.02% | Vol: 2,631,504 | Unknown
+2025-08-26 11:38:07,771 |     INFO | [SIGNAL] BUY HINDUNILVR @ Rs1239.08 | Change: -4.02% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:38:07,771 |     INFO | [SIGNAL] BUY HINDUNILVR @ Rs1239.08 | Change: -4.02% | Volume: 1.2x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:38:07,772 |     INFO | [DATA] ITC          | Rs  618.74 | [DOWN]  -0.84% | Vol: 1,349,641 | Unknown
+2025-08-26 11:38:07,772 |     INFO | [SIGNAL] BUY ITC @ Rs618.74 | Change: -0.84% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:38:07,773 |     INFO | [SIGNAL] SELL ITC @ Rs618.74 | RSI: 60.7 | Strategy: RSI | Strength: WEAK
+2025-08-26 11:38:07,773 |     INFO | [DATA] SBIN         | Rs  545.15 | [DOWN]  -1.24% | Vol: 388,478 | Unknown
+2025-08-26 11:38:07,774 |     INFO | [SIGNAL] BUY SBIN @ Rs545.15 | Change: -1.24% | Strategy: SIMPLE | Strength: MEDIUM
+2025-08-26 11:38:07,774 |     INFO | [SIGNAL] SELL SBIN @ Rs545.15 | RSI: 62.4 | Strategy: RSI | Strength: WEAK
+2025-08-26 11:38:07,775 |     INFO | [DATA] BHARTIARTL   | Rs 1034.51 | [DOWN]  -9.33% | Vol: 3,721,412 | Unknown
+2025-08-26 11:38:07,775 |     INFO | [SIGNAL] BUY BHARTIARTL @ Rs1034.51 | Change: -9.33% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:38:07,776 |     INFO | [SIGNAL] BUY BHARTIARTL @ Rs1034.51 | Change: -9.33% | Volume: 1.5x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:38:07,777 |     INFO | [DATA] BAJFINANCE   | Rs  642.01 | [UP]  +6.12% | Vol: 1,909,890 | Unknown
+2025-08-26 11:38:07,778 |     INFO | [SIGNAL] SELL BAJFINANCE @ Rs642.01 | Change: +6.12% | Strategy: SIMPLE | Strength: STRONG
+2025-08-26 11:38:07,779 |     INFO | [SIGNAL] SELL BAJFINANCE @ Rs642.01 | RSI: 61.0 | Strategy: RSI | Strength: WEAK
+2025-08-26 11:38:07,780 |     INFO | [SIGNAL] SELL BAJFINANCE @ Rs642.01 | Change: +6.12% | Volume: 2.2x | Strategy: MOMENTUM | Strength: STRONG
+2025-08-26 11:38:07,781 |     INFO | [COMPLETE] Cycle #11 completed in 0.02s
+2025-08-26 11:38:07,782 |     INFO | [STATS] Processed: 10 symbols | New Signals: 18 | Total: 193
+2025-08-26 11:38:07,782 |     INFO | [SUMMARY] Signals: 13 BUY, 5 SELL, 11 STRONG
+2025-08-26 11:38:07,783 |     INFO |   [BUY] Top #1: RELIANCE BUY @ Rs528.54 (SIMPLE, 95.0%, STRONG)
+2025-08-26 11:38:07,784 |     INFO |   [BUY] Top #2: RELIANCE BUY @ Rs528.54 (MOMENTUM, 95.0%, STRONG)
+2025-08-26 11:38:07,784 |     INFO |   [BUY] Top #3: HDFCBANK BUY @ Rs899.59 (MOMENTUM, 95.0%, STRONG)
+2025-08-26 11:38:07,785 |     INFO | [PERFORMANCE] Strategy Stats:
+2025-08-26 11:38:07,785 |     INFO |   SIMPLE: 97 signals
+2025-08-26 11:38:07,786 |     INFO |   RSI: 50 signals
+2025-08-26 11:38:07,786 |     INFO |   MOMENTUM: 46 signals
+2025-08-26 11:38:07,787 |     INFO | [SLEEP] Next cycle in 60.0 seconds...
+2025-08-26 11:38:07,788 |     INFO | --------------------------------------------------------------------------------
+2025-08-26 11:38:11,502 |     INFO | Received signal 2, shutting down...
+2025-08-26 11:38:11,502 |     INFO | ================================================================================
+2025-08-26 11:38:11,504 |     INFO | [FINAL] STATISTICS
+2025-08-26 11:38:11,504 |     INFO | ================================================================================
+2025-08-26 11:38:11,505 |     INFO | [UPTIME] 0h 10m 3s
+2025-08-26 11:38:11,506 |     INFO | [CYCLES] 11
+2025-08-26 11:38:11,506 |     INFO | [SIGNALS] 193
+2025-08-26 11:38:11,506 |     INFO | [PERFORMANCE] Final Strategy Performance:
+2025-08-26 11:38:11,507 |     INFO |   SIMPLE: 97 signals
+2025-08-26 11:38:11,507 |     INFO |   RSI: 50 signals
+2025-08-26 11:38:11,508 |     INFO |   MOMENTUM: 46 signals
+2025-08-26 11:38:11,508 |     INFO | [GOODBYE] NSE500 Signal Generator shutdown complete!

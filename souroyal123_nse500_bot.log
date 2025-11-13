@@ -1,0 +1,2 @@
+2025-08-28 00:37:59,909 | CRITICAL | nse500_live_trading.py:3416 | Configuration error: No target symbols defined
+2025-08-28 00:38:18,873 | CRITICAL | nse500_live_trading.py:3416 | Configuration error: No target symbols defined

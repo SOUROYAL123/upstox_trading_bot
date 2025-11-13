@@ -1,0 +1,27 @@
+{
+    "generated_at": "2025-08-26T12:51:04.582801",
+    "user": "SOUROYAL123",
+    "bot_version": "EMERGENCY_3.1.0",
+    "summary": {
+        "initial_capital": 89659.0,
+        "current_cash": 39825.0,
+        "invested_amount": 0,
+        "total_portfolio_value": 39825.0,
+        "total_return": -49834.0,
+        "return_percent": -55.58170401186718,
+        "active_positions": 0,
+        "total_trades": 0,
+        "winning_trades": 0,
+        "losing_trades": 0,
+        "win_rate": 0.0,
+        "consecutive_losses": 0
+    },
+    "active_positions": {},
+    "trade_history": [],
+    "emergency_settings": {
+        "max_positions": 3,
+        "min_confidence": 0.88,
+        "stop_loss_percent": 0.12,
+        "cooldown_minutes": 20
+    }
+}

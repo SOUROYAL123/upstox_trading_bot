@@ -1,0 +1,87 @@
+# ULTIMATE NIFTY 50 CONFIGURATION FOR SOUROYAL123
+# Created: 2025-08-24 14:09:00 UTC
+# Purpose: Full Nifty 50 Stock Universe for Maximum Trading Opportunities
+
+# TRADING CONFIGURATION
+TRADING_MODE = 'LIVE'
+USER_ID = 'SOUROYAL123'
+
+# ENHANCED CAPITAL MANAGEMENT FOR NIFTY 50
+INITIAL_CAPITAL = 100000
+MAX_DAILY_LOSS = 3000          # Increased for more opportunities
+MAX_WEEKLY_LOSS = 9000
+MAX_MONTHLY_LOSS = 18000
+
+# OPTIMIZED POSITION SIZING FOR NIFTY 50
+POSITION_SIZE_PERCENT = 4.0    # Smaller size for more diversification
+MAX_POSITIONS = 8              # More positions across sectors
+STOP_LOSS_PERCENT = 2.0
+TAKE_PROFIT_PERCENT = 6.0      # Adjusted for market diversity
+
+# STRATEGY SETTINGS
+MA_SHORT_PERIOD = 20
+MA_LONG_PERIOD = 50
+MIN_CONFIDENCE_SCORE = 0.75    # Slightly lower for more opportunities
+CYCLE_INTERVAL_SEC = 30        # Balanced for 50 stocks
+
+# FACTOR WEIGHTS (OPTIMIZED FOR NIFTY 50)
+FACTOR_MA_WEIGHT = 50.0
+FACTOR_RSI_WEIGHT = 20.0
+FACTOR_MACD_WEIGHT = 20.0
+FACTOR_VOLUME_WEIGHT = 10.0
+
+# COMPLETE NIFTY 50 SYMBOLS - ALL SECTORS
+TARGET_SYMBOLS = [
+    # BANKING & FINANCIAL SERVICES (12 stocks)
+    'HDFCBANK', 'ICICIBANK', 'SBIN', 'KOTAKBANK', 'AXISBANK', 
+    'INDUSINDBK', 'HDFCLIFE', 'SBILIFE', 'BAJFINANCE', 'BAJAJFINSV',
+    'HCLTECH', 'LICI',
+    
+    # IT & TECHNOLOGY (6 stocks) 
+    'TCS', 'INFY', 'WIPRO', 'HCLTECH', 'TECHM', 'LTIM',
+    
+    # OIL & GAS (4 stocks)
+    'RELIANCE', 'ONGC', 'BPCL', 'IOC',
+    
+    # FMCG & CONSUMER (5 stocks)
+    'ITC', 'HINDUNILVR', 'NESTLEIND', 'BRITANNIA', 'DABUR',
+    
+    # AUTOMOTIVE (4 stocks)
+    'MARUTI', 'M&M', 'TATAMOTORS', 'BAJAJ-AUTO',
+    
+    # METALS & MINING (4 stocks)
+    'TATASTEEL', 'HINDALCO', 'JSWSTEEL', 'VEDL',
+    
+    # PHARMA (3 stocks)
+    'SUNPHARMA', 'DRREDDY', 'CIPLA',
+    
+    # INFRASTRUCTURE & CONSTRUCTION (4 stocks)
+    'LT', 'ULTRACEMCO', 'GRASIM', 'SHREECEM',
+    
+    # TELECOM (2 stocks)
+    'BHARTIARTL', 'JIO',
+    
+    # POWER & UTILITIES (3 stocks)
+    'NTPC', 'POWERGRID', 'COALINDIA',
+    
+    # DIVERSIFIED (3 stocks)
+    'ADANIENT', 'TATACONSULT', 'APOLLOHOSP'
+]
+
+SYMBOL_COUNT = 50
+
+# API CONFIGURATION
+UPSTOX_API_KEY = '62691591-0c39-454e-97e0-983d1da36c4a'
+UPSTOX_ACCESS_TOKEN = 'eyJ0eXAiOiJKV1QiLCJrZXlfaWQiOiJza192MS4wIiwiYWxnIjoiSFMyNTYifQ.eyJzdWIiOiI3WUJONUYiLCJqdGkiOiI2OGFhODVkNjM5Y2QzYzbiZmRkZjgzYWYiLCJpc011bHRpQ2xpZW50IjpmYWxzZSwiaXNQbHVzUGxhbiI6ZmFsc2UsImlhdCI6MTc1NjAwNTg0NiwiaXNzIjoidWRhcGktZ2F0ZXdheS1zZXJ2aWNlIiwiZXhwIjoxNzU2MDcyODAwfQ.LQq7u1aODu_Z3uvxt1AJytUZN0KhQAp2wTiwwGOx-3Y'
+UPSTOX_REDIRECT_URI = 'https://127.0.0.5000/'
+
+# TELEGRAM
+TELEGRAM_ENABLED = True
+TELEGRAM_TOKEN = '7857871370:AAFkj1qgYGuytr0-kqW7aJqLAxfhZbhkpHc'
+TELEGRAM_CHAT_ID = '5750713528'
+
+print("🚀 ULTIMATE NIFTY 50 CONFIGURATION LOADED FOR SOUROYAL123!")
+print("✅ LIVE Trading Mode Activated")
+print("💰 Rs.1,00,000 Capital | Rs.3,000 Daily Risk")
+print("📊 Complete Nifty 50 Universe | 4% Position Size")
+print("🎯 50 Stocks Across All Sectors | 8 Max Positions")

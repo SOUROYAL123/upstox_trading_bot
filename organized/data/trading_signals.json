@@ -1,0 +1,53 @@
+{
+  "NSE_EQ|INFY": {
+    "signal": "HOLD",
+    "price": 1418.41,
+    "rsi": 61.66,
+    "sma20": 1384.214,
+    "sma50": null,
+    "reason": [],
+    "timestamp": "2025-08-22T14:11:51.320472"
+  },
+  "NSE_EQ|SBIN": {
+    "signal": "HOLD",
+    "price": 654.29,
+    "rsi": 52.56,
+    "sma20": 648.3365,
+    "sma50": null,
+    "reason": [],
+    "timestamp": "2025-08-22T14:11:51.320472"
+  },
+  "NSE_EQ|INE062A01020": {
+    "signal": "BUY",
+    "price": 613.82,
+    "rsi": 28.77,
+    "sma20": 628.263,
+    "sma50": null,
+    "reason": [
+      "RSI oversold (28.77)"
+    ],
+    "timestamp": "2025-08-22T14:11:51.320472"
+  },
+  "NSE_EQ|TATASTEEL": {
+    "signal": "SELL",
+    "price": 144.11,
+    "rsi": 78.09,
+    "sma20": 135.11899999999997,
+    "sma50": null,
+    "reason": [
+      "RSI overbought (78.09)"
+    ],
+    "timestamp": "2025-08-22T14:11:51.320472"
+  },
+  "NSE_EQ|RELIANCE": {
+    "signal": "SELL",
+    "price": 2581.59,
+    "rsi": 71.61,
+    "sma20": 2529.9335,
+    "sma50": null,
+    "reason": [
+      "RSI overbought (71.61)"
+    ],
+    "timestamp": "2025-08-22T14:11:51.320472"
+  }
+}

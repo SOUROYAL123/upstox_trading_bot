@@ -1,0 +1,49 @@
+🚀 TRADING BOT COMMAND GUIDE - ₹50K NSE500 Bot
+==================================================
+
+📋 ESSENTIAL COMMANDS:
+
+🤖 START TRADING BOT:
+   py start_50k_bot.py        # Start the ₹50K trading bot
+
+📊 MONITOR PORTFOLIO:
+   py portfolio_viewer.py     # View current positions & P&L
+   py live_monitor.py         # Real-time monitoring (30-sec updates)
+   py quick_status.py         # Quick system status check
+
+🔍 CHECK SYSTEM STATUS:
+   py check_database.py       # Examine database structure
+   type live_trading.log      # View trading logs
+
+🛠️ MAINTENANCE:
+   py bot_status.py          # Comprehensive system check
+
+==================================================
+
+💡 TYPICAL WORKFLOW:
+
+1️⃣ Check Status:    py quick_status.py
+2️⃣ Start Bot:       py start_50k_bot.py
+3️⃣ Monitor:         py portfolio_viewer.py
+4️⃣ Live Watch:      py live_monitor.py
+
+==================================================
+
+🚨 IMPORTANT NOTES:
+
+• Market Hours: 9:15 AM - 3:30 PM (Monday-Friday)
+• Trading Mode: LIVE (Real money trading)
+• Capital: ₹50,000
+• Max Daily Loss: ₹2,500 (5%)
+• Database: live_trading_bot.db
+
+==================================================
+
+📱 QUICK COMMANDS FOR COPY-PASTE:
+
+Start Bot:     py start_50k_bot.py
+Portfolio:     py portfolio_viewer.py
+Status:        py quick_status.py
+Monitor:       py live_monitor.py
+
+==================================================

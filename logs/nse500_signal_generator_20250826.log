@@ -1,0 +1,345 @@
+2025-08-26 09:21:50 |     INFO | root | Initializing NSE500_SIGNAL_GENERATOR v2.0.0
+2025-08-26 09:21:50 |     INFO | root | Database initialized: C:\Users\user\Desktop\upstox trading bot\data\nse500_signals.db
+2025-08-26 09:21:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:21:51 |    ERROR | root | Failed to get user profile
+2025-08-26 09:21:51 |     INFO | root | Signal generator initialized with 4 strategies
+2025-08-26 09:21:51 |     INFO | root | NSE500_SIGNAL_GENERATOR initialized
+2025-08-26 09:21:51 |     INFO | root | Starting NSE500_SIGNAL_GENERATOR
+2025-08-26 09:21:51 |     INFO | root | Starting cycle #1
+2025-08-26 09:21:51 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-26 09:21:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:21:51 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-26 09:21:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:21:51 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-26 09:21:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:21:51 |  WARNING | root | No market data for SBIN, skipping
+2025-08-26 09:21:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:21:51 |  WARNING | root | No market data for ITC, skipping
+2025-08-26 09:21:52 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:21:52 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:21:52 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-26 09:21:52 |  WARNING | root | No market data for INFY, skipping
+2025-08-26 09:21:52 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:21:52 |  WARNING | root | No market data for TCS, skipping
+2025-08-26 09:21:52 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:21:52 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-26 09:21:52 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:21:52 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-26 09:21:53 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:21:53 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-26 09:21:53 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-26 09:21:53 |     INFO | root | Cycle #1 completed in 1.66 seconds
+2025-08-26 09:21:53 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-26 09:21:53 |     INFO | root | Sleeping for 58.28 seconds until next cycle
+2025-08-26 09:22:51 |     INFO | root | Starting cycle #2
+2025-08-26 09:22:51 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-26 09:22:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:22:51 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-26 09:22:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:22:51 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-26 09:22:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:22:51 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-26 09:22:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:22:51 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-26 09:22:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:22:51 |  WARNING | root | No market data for TCS, skipping
+2025-08-26 09:22:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:22:51 |  WARNING | root | No market data for SBIN, skipping
+2025-08-26 09:22:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:22:51 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-26 09:22:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:22:51 |  WARNING | root | No market data for INFY, skipping
+2025-08-26 09:22:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:22:51 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-26 09:22:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:22:51 |  WARNING | root | No market data for ITC, skipping
+2025-08-26 09:22:51 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-26 09:22:51 |     INFO | root | Cycle #2 completed in 0.58 seconds
+2025-08-26 09:22:51 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-26 09:22:52 |     INFO | root | Sleeping for 59.34 seconds until next cycle
+2025-08-26 09:23:51 |     INFO | root | Starting cycle #3
+2025-08-26 09:23:51 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-26 09:23:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:23:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:23:51 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-26 09:23:51 |  WARNING | root | No market data for SBIN, skipping
+2025-08-26 09:23:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:23:51 |  WARNING | root | No market data for ITC, skipping
+2025-08-26 09:23:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:23:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:23:51 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-26 09:23:51 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-26 09:23:52 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:23:52 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:23:52 |  WARNING | root | No market data for INFY, skipping
+2025-08-26 09:23:52 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-26 09:23:52 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:23:52 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-26 09:23:52 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:23:52 |  WARNING | root | No market data for TCS, skipping
+2025-08-26 09:23:52 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:23:52 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-26 09:23:52 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-26 09:23:52 |     INFO | root | Cycle #3 completed in 0.84 seconds
+2025-08-26 09:23:52 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-26 09:23:52 |     INFO | root | Sleeping for 59.10 seconds until next cycle
+2025-08-26 09:24:51 |     INFO | root | Starting cycle #4
+2025-08-26 09:24:51 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-26 09:24:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:24:51 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-26 09:24:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:24:51 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-26 09:24:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:24:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:24:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:24:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:24:51 |  WARNING | root | No market data for ITC, skipping
+2025-08-26 09:24:51 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-26 09:24:51 |  WARNING | root | No market data for SBIN, skipping
+2025-08-26 09:24:51 |  WARNING | root | No market data for INFY, skipping
+2025-08-26 09:24:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:24:51 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-26 09:24:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:24:51 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-26 09:24:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:24:51 |  WARNING | root | No market data for TCS, skipping
+2025-08-26 09:24:51 |    ERROR | root | Authentication failed - invalid token
+2025-08-26 09:24:51 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-26 09:24:51 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-26 09:24:51 |     INFO | root | Cycle #4 completed in 0.44 seconds
+2025-08-26 09:24:51 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-26 09:24:51 |     INFO | root | Sleeping for 59.53 seconds until next cycle
+2025-08-26 09:24:55 |     INFO | root | Received signal 2, shutting down
+2025-08-26 09:24:55 |     INFO | root | Shutting down NSE500_SIGNAL_GENERATOR
+2025-08-26 09:25:00 |     INFO | root | Initializing NSE500_SIGNAL_GENERATOR v2.0.0
+2025-08-26 09:25:00 |     INFO | root | Database initialized: C:\Users\user\Desktop\upstox trading bot\data\nse500_signals.db
+2025-08-26 09:25:01 |     INFO | root | Connected to Upstox - User: SOURAV ROYCHOWDHURY
+2025-08-26 09:25:01 |  WARNING | root | ⚠️ DDPI is not enabled. You won't be able to place orders via API.
+2025-08-26 09:25:01 |     INFO | root | Signal generator initialized with 4 strategies
+2025-08-26 09:25:01 |     INFO | root | NSE500_SIGNAL_GENERATOR initialized
+2025-08-26 09:25:01 |     INFO | root | Starting NSE500_SIGNAL_GENERATOR
+2025-08-26 09:25:01 |     INFO | root | Starting cycle #1
+2025-08-26 09:25:01 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-26 09:25:01 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-26 09:25:01 |  WARNING | root | No market data for SBIN, skipping
+2025-08-26 09:25:01 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-26 09:25:01 |  WARNING | root | No market data for TCS, skipping
+2025-08-26 09:25:01 |  WARNING | root | No market data for INFY, skipping
+2025-08-26 09:25:01 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-26 09:25:01 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-26 09:25:01 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-26 09:25:01 |  WARNING | root | No market data for ITC, skipping
+2025-08-26 09:25:02 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-26 09:25:02 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-26 09:25:02 |     INFO | root | Cycle #1 completed in 0.89 seconds
+2025-08-26 09:25:02 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-26 09:25:02 |     INFO | root | Sleeping for 59.03 seconds until next cycle
+2025-08-26 09:26:01 |     INFO | root | Starting cycle #2
+2025-08-26 09:26:01 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-26 09:26:01 |  WARNING | root | No market data for INFY, skipping
+2025-08-26 09:26:01 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-26 09:26:01 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-26 09:26:01 |  WARNING | root | No market data for ITC, skipping
+2025-08-26 09:26:01 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-26 09:26:01 |  WARNING | root | No market data for TCS, skipping
+2025-08-26 09:26:01 |  WARNING | root | No market data for SBIN, skipping
+2025-08-26 09:26:01 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-26 09:26:02 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-26 09:26:02 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-26 09:26:02 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-26 09:26:02 |     INFO | root | Cycle #2 completed in 1.04 seconds
+2025-08-26 09:26:02 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-26 09:26:02 |     INFO | root | Sleeping for 58.94 seconds until next cycle
+2025-08-26 09:27:01 |     INFO | root | Starting cycle #3
+2025-08-26 09:27:01 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-26 09:27:01 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-26 09:27:01 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-26 09:27:01 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-26 09:27:01 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-26 09:27:01 |  WARNING | root | No market data for SBIN, skipping
+2025-08-26 09:27:01 |  WARNING | root | No market data for INFY, skipping
+2025-08-26 09:27:01 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-26 09:27:01 |  WARNING | root | No market data for ITC, skipping
+2025-08-26 09:27:02 |  WARNING | root | No market data for TCS, skipping
+2025-08-26 09:27:02 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-26 09:27:02 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-26 09:27:02 |     INFO | root | Cycle #3 completed in 1.01 seconds
+2025-08-26 09:27:02 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-26 09:27:02 |     INFO | root | Sleeping for 58.94 seconds until next cycle
+2025-08-26 09:28:01 |     INFO | root | Starting cycle #4
+2025-08-26 09:28:01 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-26 09:28:01 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-26 09:28:01 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-26 09:28:01 |  WARNING | root | No market data for INFY, skipping
+2025-08-26 09:28:01 |  WARNING | root | No market data for TCS, skipping
+2025-08-26 09:28:01 |  WARNING | root | No market data for ITC, skipping
+2025-08-26 09:28:01 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-26 09:28:01 |  WARNING | root | No market data for SBIN, skipping
+2025-08-26 09:28:01 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-26 09:28:01 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-26 09:28:01 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-26 09:28:01 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-26 09:28:01 |     INFO | root | Cycle #4 completed in 0.36 seconds
+2025-08-26 09:28:01 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-26 09:28:01 |     INFO | root | Sleeping for 59.61 seconds until next cycle
+2025-08-26 09:29:01 |     INFO | root | Starting cycle #5
+2025-08-26 09:29:01 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-26 09:29:01 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-26 09:29:01 |  WARNING | root | No market data for ITC, skipping
+2025-08-26 09:29:01 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-26 09:29:01 |  WARNING | root | No market data for SBIN, skipping
+2025-08-26 09:29:01 |  WARNING | root | No market data for INFY, skipping
+2025-08-26 09:29:01 |  WARNING | root | No market data for TCS, skipping
+2025-08-26 09:29:01 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-26 09:29:01 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-26 09:29:01 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-26 09:29:02 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-26 09:29:02 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-26 09:29:02 |     INFO | root | Cycle #5 completed in 0.93 seconds
+2025-08-26 09:29:02 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-26 09:29:02 |     INFO | root | Sleeping for 59.01 seconds until next cycle
+2025-08-26 09:29:25 |     INFO | root | Received signal 2, shutting down
+2025-08-26 09:29:25 |     INFO | root | Shutting down NSE500_SIGNAL_GENERATOR
+2025-08-26 09:40:43 |     INFO | root | Initializing NSE500_SIGNAL_GENERATOR v2.0.0
+2025-08-26 09:40:43 |     INFO | root | Database initialized: C:\Users\user\Desktop\upstox trading bot\data\nse500_signals.db
+2025-08-26 09:40:44 |     INFO | root | Connected to Upstox - User: SOURAV ROYCHOWDHURY
+2025-08-26 09:40:44 |  WARNING | root | ⚠️ DDPI is not enabled. You won't be able to place orders via API.
+2025-08-26 09:40:44 |     INFO | root | Signal generator initialized with 4 strategies
+2025-08-26 09:40:44 |     INFO | root | NSE500_SIGNAL_GENERATOR initialized
+2025-08-26 09:40:44 |     INFO | root | Starting NSE500_SIGNAL_GENERATOR
+2025-08-26 09:40:44 |     INFO | root | Starting cycle #1
+2025-08-26 09:40:44 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-26 09:40:44 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-26 09:40:44 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-26 09:40:44 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-26 09:40:44 |  WARNING | root | No market data for TCS, skipping
+2025-08-26 09:40:45 |  WARNING | root | No market data for INFY, skipping
+2025-08-26 09:40:45 |  WARNING | root | No market data for ITC, skipping
+2025-08-26 09:40:45 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-26 09:40:45 |  WARNING | root | No market data for SBIN, skipping
+2025-08-26 09:40:45 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-26 09:40:45 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-26 09:40:45 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-26 09:40:45 |     INFO | root | Cycle #1 completed in 1.69 seconds
+2025-08-26 09:40:45 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-26 09:40:45 |     INFO | root | Sleeping for 58.25 seconds until next cycle
+2025-08-26 09:41:44 |     INFO | root | Starting cycle #2
+2025-08-26 09:41:44 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-26 09:41:44 |  WARNING | root | No market data for INFY, skipping
+2025-08-26 09:41:44 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-26 09:41:44 |  WARNING | root | No market data for ITC, skipping
+2025-08-26 09:41:44 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-26 09:41:44 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-26 09:41:44 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-26 09:41:44 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-26 09:41:44 |  WARNING | root | No market data for TCS, skipping
+2025-08-26 09:41:44 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-26 09:41:44 |  WARNING | root | No market data for SBIN, skipping
+2025-08-26 09:41:44 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-26 09:41:44 |     INFO | root | Cycle #2 completed in 0.74 seconds
+2025-08-26 09:41:44 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-26 09:41:44 |     INFO | root | Sleeping for 59.23 seconds until next cycle
+2025-08-26 09:42:44 |     INFO | root | Starting cycle #3
+2025-08-26 09:42:44 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-26 09:42:44 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-26 09:42:44 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-26 09:42:44 |  WARNING | root | No market data for INFY, skipping
+2025-08-26 09:42:44 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-26 09:42:44 |  WARNING | root | No market data for SBIN, skipping
+2025-08-26 09:42:44 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-26 09:42:44 |  WARNING | root | No market data for TCS, skipping
+2025-08-26 09:42:44 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-26 09:42:44 |  WARNING | root | No market data for ITC, skipping
+2025-08-26 09:42:44 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-26 09:42:44 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-26 09:42:44 |     INFO | root | Cycle #3 completed in 0.75 seconds
+2025-08-26 09:42:44 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-26 09:42:44 |     INFO | root | Sleeping for 59.16 seconds until next cycle
+2025-08-26 09:43:44 |     INFO | root | Starting cycle #4
+2025-08-26 09:43:44 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-26 09:43:44 |  WARNING | root | No market data for INFY, skipping
+2025-08-26 09:43:44 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-26 09:43:44 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-26 09:43:44 |  WARNING | root | No market data for ITC, skipping
+2025-08-26 09:43:44 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-26 09:43:44 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-26 09:43:44 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-26 09:43:44 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-26 09:43:44 |  WARNING | root | No market data for SBIN, skipping
+2025-08-26 09:43:44 |  WARNING | root | No market data for TCS, skipping
+2025-08-26 09:43:44 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-26 09:43:44 |     INFO | root | Cycle #4 completed in 0.64 seconds
+2025-08-26 09:43:44 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-26 09:43:44 |     INFO | root | Sleeping for 59.26 seconds until next cycle
+2025-08-26 09:44:22 |     INFO | root | Received signal 2, shutting down
+2025-08-26 09:44:22 |     INFO | root | Shutting down NSE500_SIGNAL_GENERATOR
+2025-08-26 10:09:04 |     INFO | root | Connected to Upstox - User: SOURAV ROYCHOWDHURY
+2025-08-26 10:09:04 |  WARNING | root | ⚠️ DDPI is not enabled. You won't be able to place orders via API.
+2025-08-26 10:09:04 |     INFO | root | Connected to Upstox - User: SOURAV ROYCHOWDHURY
+2025-08-26 10:09:04 |  WARNING | root | ⚠️ DDPI is not enabled. You won't be able to place orders via API.
+2025-08-26 10:09:04 |    ERROR | root | API request failed: 400 - {"status":"error","errors":[{"errorCode":"UDAPI1087","message":"One of either symbol or instrument_key is invalid.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI1087","property_path":null,"invalid_value":null}]}
+2025-08-26 10:09:09 |    ERROR | root | API request failed: 400 - {"status":"error","errors":[{"errorCode":"UDAPI1087","message":"One of either symbol or instrument_key is invalid.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI1087","property_path":null,"invalid_value":null}]}
+2025-08-26 10:09:14 |    ERROR | root | API request failed: 400 - {"status":"error","errors":[{"errorCode":"UDAPI1087","message":"One of either symbol or instrument_key is invalid.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI1087","property_path":null,"invalid_value":null}]}
+2025-08-26 10:09:20 |    ERROR | root | API request failed: 404 - {"status":"error","errors":[{"errorCode":"UDAPI100060","message":"Resource not Found.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100060","property_path":null,"invalid_value":null}]}
+2025-08-26 10:09:25 |    ERROR | root | API request failed: 404 - {"status":"error","errors":[{"errorCode":"UDAPI100060","message":"Resource not Found.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100060","property_path":null,"invalid_value":null}]}
+2025-08-26 10:09:30 |    ERROR | root | API request failed: 404 - {"status":"error","errors":[{"errorCode":"UDAPI100060","message":"Resource not Found.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100060","property_path":null,"invalid_value":null}]}
+2025-08-26 10:09:35 |    ERROR | root | API request failed: 400 - {"status":"error","errors":[{"errorCode":"UDAPI1087","message":"One of either symbol or instrument_key is invalid.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI1087","property_path":null,"invalid_value":null}]}
+2025-08-26 10:09:40 |    ERROR | root | API request failed: 400 - {"status":"error","errors":[{"errorCode":"UDAPI1087","message":"One of either symbol or instrument_key is invalid.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI1087","property_path":null,"invalid_value":null}]}
+2025-08-26 10:09:45 |    ERROR | root | API request failed: 400 - {"status":"error","errors":[{"errorCode":"UDAPI1087","message":"One of either symbol or instrument_key is invalid.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI1087","property_path":null,"invalid_value":null}]}
+2025-08-26 10:09:51 |    ERROR | root | API request failed: 404 - {"status":"error","errors":[{"errorCode":"UDAPI100060","message":"Resource not Found.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100060","property_path":null,"invalid_value":null}]}
+2025-08-26 10:09:56 |    ERROR | root | API request failed: 404 - {"status":"error","errors":[{"errorCode":"UDAPI100060","message":"Resource not Found.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100060","property_path":null,"invalid_value":null}]}
+2025-08-26 10:10:01 |    ERROR | root | API request failed: 404 - {"status":"error","errors":[{"errorCode":"UDAPI100060","message":"Resource not Found.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100060","property_path":null,"invalid_value":null}]}
+2025-08-26 10:10:06 |    ERROR | root | API request failed: 400 - {"status":"error","errors":[{"errorCode":"UDAPI1087","message":"One of either symbol or instrument_key is invalid.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI1087","property_path":null,"invalid_value":null}]}
+2025-08-26 10:10:11 |    ERROR | root | API request failed: 400 - {"status":"error","errors":[{"errorCode":"UDAPI1087","message":"One of either symbol or instrument_key is invalid.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI1087","property_path":null,"invalid_value":null}]}
+2025-08-26 10:10:16 |    ERROR | root | API request failed: 400 - {"status":"error","errors":[{"errorCode":"UDAPI1087","message":"One of either symbol or instrument_key is invalid.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI1087","property_path":null,"invalid_value":null}]}
+2025-08-26 10:10:22 |    ERROR | root | API request failed: 404 - {"status":"error","errors":[{"errorCode":"UDAPI100060","message":"Resource not Found.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100060","property_path":null,"invalid_value":null}]}
+2025-08-26 10:10:27 |    ERROR | root | API request failed: 404 - {"status":"error","errors":[{"errorCode":"UDAPI100060","message":"Resource not Found.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100060","property_path":null,"invalid_value":null}]}
+2025-08-26 10:10:32 |    ERROR | root | API request failed: 404 - {"status":"error","errors":[{"errorCode":"UDAPI100060","message":"Resource not Found.","propertyPath":null,"invalidValue":null,"error_code":"UDAPI100060","property_path":null,"invalid_value":null}]}
+2025-08-26 10:53:11 |     INFO | root | 🔧 Running in MOCK MODE - Using simulated data
+2025-08-26 10:53:11 |     INFO | root | Initializing NSE500_SIGNAL_GENERATOR v2.0.1
+2025-08-26 10:53:11 |     INFO | root | ✅ NSE500_SIGNAL_GENERATOR initialized
+2025-08-26 10:53:11 |     INFO | root | 🚀 Starting NSE500_SIGNAL_GENERATOR v2.0.1
+2025-08-26 10:53:11 |     INFO | root | 👤 User: SOUROYAL123
+2025-08-26 10:53:11 |     INFO | root | 📅 Date: 2025-08-26 10:53:11
+2025-08-26 10:53:11 |     INFO | root | 🔄 Starting cycle #1
+2025-08-26 10:53:11 |     INFO | root | ✅ Cycle #1 completed in 0.02s
+2025-08-26 10:53:11 |     INFO | root | 📊 Processed 10 symbols, generated 0 signals
+2025-08-26 10:53:11 |     INFO | root | 😴 Sleeping for 60.0 seconds until next cycle
+2025-08-26 10:54:11 |     INFO | root | 🔄 Starting cycle #2
+2025-08-26 10:54:11 |     INFO | root | ✅ Cycle #2 completed in 0.00s
+2025-08-26 10:54:11 |     INFO | root | 📊 Processed 10 symbols, generated 0 signals
+2025-08-26 10:54:11 |     INFO | root | 😴 Sleeping for 60.0 seconds until next cycle
+2025-08-26 10:55:11 |     INFO | root | 🔄 Starting cycle #3
+2025-08-26 10:55:11 |     INFO | root | ✅ Cycle #3 completed in 0.00s
+2025-08-26 10:55:11 |     INFO | root | 📊 Processed 10 symbols, generated 0 signals
+2025-08-26 10:55:11 |     INFO | root | 😴 Sleeping for 60.0 seconds until next cycle
+2025-08-26 10:56:11 |     INFO | root | 🔄 Starting cycle #4
+2025-08-26 10:56:11 |     INFO | root | ✅ Cycle #4 completed in 0.00s
+2025-08-26 10:56:11 |     INFO | root | 📊 Processed 10 symbols, generated 0 signals
+2025-08-26 10:56:11 |     INFO | root | 😴 Sleeping for 60.0 seconds until next cycle
+2025-08-26 10:57:11 |     INFO | root | 🔄 Starting cycle #5
+2025-08-26 10:57:11 |     INFO | root | ✅ Cycle #5 completed in 0.00s
+2025-08-26 10:57:11 |     INFO | root | 📊 Processed 10 symbols, generated 0 signals
+2025-08-26 10:57:11 |     INFO | root | 😴 Sleeping for 60.0 seconds until next cycle
+2025-08-26 10:58:11 |     INFO | root | 🔄 Starting cycle #6
+2025-08-26 10:58:11 |     INFO | root | ✅ Cycle #6 completed in 0.00s
+2025-08-26 10:58:11 |     INFO | root | 📊 Processed 10 symbols, generated 0 signals
+2025-08-26 10:58:11 |     INFO | root | 😴 Sleeping for 60.0 seconds until next cycle
+2025-08-26 10:59:11 |     INFO | root | 🔄 Starting cycle #7
+2025-08-26 10:59:11 |     INFO | root | ✅ Cycle #7 completed in 0.00s
+2025-08-26 10:59:11 |     INFO | root | 📊 Processed 10 symbols, generated 0 signals
+2025-08-26 10:59:11 |     INFO | root | 😴 Sleeping for 60.0 seconds until next cycle
+2025-08-26 11:00:11 |     INFO | root | 🔄 Starting cycle #8
+2025-08-26 11:00:11 |     INFO | root | ✅ Cycle #8 completed in 0.00s
+2025-08-26 11:00:11 |     INFO | root | 📊 Processed 10 symbols, generated 0 signals
+2025-08-26 11:00:11 |     INFO | root | 😴 Sleeping for 60.0 seconds until next cycle
+2025-08-26 11:01:11 |     INFO | root | 🔄 Starting cycle #9
+2025-08-26 11:01:11 |     INFO | root | ✅ Cycle #9 completed in 0.00s
+2025-08-26 11:01:11 |     INFO | root | 📊 Processed 10 symbols, generated 0 signals
+2025-08-26 11:01:11 |     INFO | root | 😴 Sleeping for 60.0 seconds until next cycle
+2025-08-26 11:01:54 |     INFO | root | Received signal 2, shutting down
+2025-08-26 11:01:54 |     INFO | root | 🔽 Shutting down NSE500_SIGNAL_GENERATOR
+2025-08-26 11:01:54 |     INFO | root | 📊 Final Stats:
+2025-08-26 11:01:54 |     INFO | root |    ⏱️  Uptime: 0h 8m 42s
+2025-08-26 11:01:54 |     INFO | root |    🔄 Cycles: 9
+2025-08-26 11:01:54 |     INFO | root | 👋 Goodbye!

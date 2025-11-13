@@ -1,0 +1,322 @@
+2025-08-25 09:44:03 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:44:03 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:44:04 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-25 09:44:04 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-25 09:44:04 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-25 09:44:04 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-25 09:44:04 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-25 09:44:04 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-25 09:44:04 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-25 09:44:04 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-25 09:44:04 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-25 09:44:04 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-25 09:44:04 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-25 09:44:35 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:44:35 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:44:35 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-25 09:44:35 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:44:35 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-25 09:44:35 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:44:35 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-25 09:44:35 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:44:35 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-25 09:44:35 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:44:35 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-25 09:44:35 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:44:35 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-25 09:44:35 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:44:35 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-25 09:44:35 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:44:35 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-25 09:44:35 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:44:35 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-25 09:44:35 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:45:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:45:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:45:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-25 09:45:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:45:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-25 09:45:05 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:45:05 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-25 09:45:06 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:45:06 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-25 09:45:06 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:45:06 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-25 09:45:06 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:45:06 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-25 09:45:06 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:45:06 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-25 09:45:06 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:45:06 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-25 09:45:06 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:45:06 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-25 09:45:06 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:45:36 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:45:36 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:45:36 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-25 09:45:36 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:45:36 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-25 09:45:36 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:45:36 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-25 09:45:36 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:45:36 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-25 09:45:36 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:45:36 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-25 09:45:36 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:45:36 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-25 09:45:36 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:45:36 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-25 09:45:36 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:45:36 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-25 09:45:36 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:45:36 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-25 09:45:36 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:46:07 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:46:07 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:46:07 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-25 09:46:07 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:46:07 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-25 09:46:07 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:46:07 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-25 09:46:07 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:46:07 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-25 09:46:07 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:46:07 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-25 09:46:07 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:46:07 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-25 09:46:07 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:46:07 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-25 09:46:07 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:46:07 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-25 09:46:07 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:46:07 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-25 09:46:07 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:46:37 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:46:37 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:46:37 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-25 09:46:37 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:46:37 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-25 09:46:37 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:46:37 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-25 09:46:37 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:46:37 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-25 09:46:37 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:46:37 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-25 09:46:37 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:46:37 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-25 09:46:37 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:46:37 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-25 09:46:37 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:46:37 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-25 09:46:37 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:46:37 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-25 09:46:38 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:47:08 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:47:08 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:47:08 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-25 09:47:08 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:47:08 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-25 09:47:08 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:47:08 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-25 09:47:08 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:47:08 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-25 09:47:08 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:47:08 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-25 09:47:08 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:47:08 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-25 09:47:08 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:47:08 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-25 09:47:08 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:47:08 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-25 09:47:08 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:47:08 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-25 09:47:08 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:47:38 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:47:38 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:47:38 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-25 09:47:38 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:47:38 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-25 09:47:38 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:47:38 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-25 09:47:38 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:47:38 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-25 09:47:38 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:47:38 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-25 09:47:38 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:47:38 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-25 09:47:38 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:47:38 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-25 09:47:38 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:47:38 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-25 09:47:38 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:47:38 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-25 09:47:38 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:48:09 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:48:09 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:48:09 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-25 09:48:09 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:48:09 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-25 09:48:09 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:48:09 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-25 09:48:09 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:48:09 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-25 09:48:09 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:48:09 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-25 09:48:09 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:48:09 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-25 09:48:09 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:48:09 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-25 09:48:09 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:48:09 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-25 09:48:09 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:48:09 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-25 09:48:09 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:48:39 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:48:39 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:48:39 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-25 09:48:39 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:48:39 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-25 09:48:39 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:48:39 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-25 09:48:39 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:48:39 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-25 09:48:39 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:48:39 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-25 09:48:39 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:48:39 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-25 09:48:39 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:48:39 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-25 09:48:39 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:48:39 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-25 09:48:39 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:48:40 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-25 09:48:40 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:49:10 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:49:10 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:49:10 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:49:10 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-25 09:49:10 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:49:10 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-25 09:49:10 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-25 09:49:10 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:49:10 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-25 09:49:10 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-25 09:49:10 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:49:10 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-25 09:49:10 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-25 09:49:10 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:49:10 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-25 09:49:10 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-25 09:49:10 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:49:10 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-25 09:49:10 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-25 09:49:10 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:49:10 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-25 09:49:10 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-25 09:49:10 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:49:10 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-25 09:49:10 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-25 09:49:10 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:49:10 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-25 09:49:10 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-25 09:49:10 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:49:10 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-25 09:49:40 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:49:40 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:49:40 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:49:40 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-25 09:49:40 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:49:40 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-25 09:49:40 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-25 09:49:40 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:49:40 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-25 09:49:40 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-25 09:49:40 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:49:40 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-25 09:49:40 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-25 09:49:41 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:49:41 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-25 09:49:41 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-25 09:49:41 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:49:41 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-25 09:49:41 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-25 09:49:41 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:49:41 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-25 09:49:41 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-25 09:49:41 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:49:41 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-25 09:49:41 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-25 09:49:41 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:49:41 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-25 09:49:41 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-25 09:49:41 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:49:41 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-25 09:50:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:50:11 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:50:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:50:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-25 09:50:11 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:50:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for TCS
+2025-08-25 09:50:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-25 09:50:11 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:50:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for INFY
+2025-08-25 09:50:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-25 09:50:11 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:50:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for HDFCBANK
+2025-08-25 09:50:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-25 09:50:11 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:50:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ICICIBANK
+2025-08-25 09:50:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-25 09:50:11 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:50:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for SBIN
+2025-08-25 09:50:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-25 09:50:11 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:50:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for BHARTIARTL
+2025-08-25 09:50:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-25 09:50:11 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:50:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for ITC
+2025-08-25 09:50:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-25 09:50:11 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:50:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for KOTAKBANK
+2025-08-25 09:50:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-25 09:50:11 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:50:11 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for LT
+2025-08-25 09:51:48 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:51:49 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:51:49 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:51:49 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:51:49 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:54:27 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:54:28 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'
+2025-08-25 09:54:28 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:54:28 |  WARNING | ULTIMATE | [DATA] 📊 Using enhanced mock data for RELIANCE
+2025-08-25 09:54:28 |    ERROR | ULTIMATE | [ERROR] Failed to get real-time data: 'MarketData' object has no attribute 'get_market_data_feed_authorize'

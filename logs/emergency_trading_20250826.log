@@ -1,0 +1,112 @@
+2025-08-26 12:43:47,153 |     INFO | [CLIENT] Emergency client initialized in MOCK mode
+2025-08-26 12:43:47,153 |     INFO | [EMERGENCY INIT] Starting NSE500_TRADING_BOT_EMERGENCY v3.1.0
+2025-08-26 12:43:47,154 |     INFO | [EMERGENCY SIGNALS] Initialized with EMERGENCY_SIMPLE strategy
+2025-08-26 12:43:47,155 |     INFO | [EMERGENCY TRADER] Initialized with Rs39,825 cash
+2025-08-26 12:43:47,156 |     INFO | [RISK CONTROLS] Max positions: 3, Min confidence: 88%
+2025-08-26 12:43:47,156 |     INFO | [PROTECTION] Stop loss: 12%, Cooldown: 20min
+2025-08-26 12:43:47,157 |     INFO | [EMERGENCY READY] Bot ready with strict risk controls!
+2025-08-26 12:43:47,158 |     INFO | [EMERGENCY START] NSE500 Emergency Trading Bot v3.1.0
+2025-08-26 12:43:47,159 |     INFO | [USER] SOUROYAL123
+2025-08-26 12:43:47,159 |     INFO | [UTC TIME] 2025-08-26 12:43:47
+2025-08-26 12:43:47,160 |     INFO | [EMERGENCY MODE] Ultra-conservative trading with strict risk controls
+2025-08-26 12:43:47,160 |     INFO | [EMERGENCY CYCLE] #1 - Processing 10 symbols
+2025-08-26 12:43:47,161 |    ERROR | [EMERGENCY STOP] Portfolio loss exceeded -15%: -55.6%
+2025-08-26 12:43:47,161 |    ERROR | [EMERGENCY STOP] Trading halted due to risk limits
+2025-08-26 12:43:47,161 |     INFO | [EMERGENCY SLEEP] Next cycle in 180.0 seconds...
+2025-08-26 12:43:47,162 |     INFO | --------------------------------------------------------------------------------
+2025-08-26 12:46:47,161 |     INFO | ================================================================================
+2025-08-26 12:46:47,163 |     INFO | [EMERGENCY FINAL REPORT]
+2025-08-26 12:46:47,164 |     INFO | ================================================================================
+2025-08-26 12:46:47,165 |     INFO | [UPTIME] 0h 3m 0s
+2025-08-26 12:46:47,165 |     INFO | [CYCLES] 1
+2025-08-26 12:46:47,166 |     INFO | [SIGNALS] 0
+2025-08-26 12:46:47,167 |     INFO | [TRADES] 0
+2025-08-26 12:46:47,168 |     INFO | [WIN RATE] 0.0%
+2025-08-26 12:46:47,170 |     INFO | [FINAL RETURN] Rs-49,834 (-55.58%)
+2025-08-26 12:46:47,173 |     INFO | [EMERGENCY REPORT] Saved: emergency_trading_report_20250826_124647.json
+2025-08-26 12:46:47,173 |     INFO | [SAVED] Emergency report: emergency_trading_report_20250826_124647.json
+2025-08-26 12:46:47,174 |     INFO | [GOODBYE] Emergency Trading Bot shutdown complete!
+2025-08-26 12:48:04,553 |     INFO | [CLIENT] Emergency client initialized in MOCK mode
+2025-08-26 12:48:04,554 |     INFO | [EMERGENCY INIT] Starting NSE500_TRADING_BOT_EMERGENCY v3.1.0
+2025-08-26 12:48:04,555 |     INFO | [EMERGENCY SIGNALS] Initialized with EMERGENCY_SIMPLE strategy
+2025-08-26 12:48:04,556 |     INFO | [EMERGENCY TRADER] Initialized with Rs39,825 cash
+2025-08-26 12:48:04,557 |     INFO | [RISK CONTROLS] Max positions: 3, Min confidence: 88%
+2025-08-26 12:48:04,558 |     INFO | [PROTECTION] Stop loss: 12%, Cooldown: 20min
+2025-08-26 12:48:04,558 |     INFO | [EMERGENCY READY] Bot ready with strict risk controls!
+2025-08-26 12:48:04,559 |     INFO | [EMERGENCY START] NSE500 Emergency Trading Bot v3.1.0
+2025-08-26 12:48:04,560 |     INFO | [USER] SOUROYAL123
+2025-08-26 12:48:04,560 |     INFO | [UTC TIME] 2025-08-26 12:48:04
+2025-08-26 12:48:04,561 |     INFO | [EMERGENCY MODE] Ultra-conservative trading with strict risk controls
+2025-08-26 12:48:04,562 |     INFO | [EMERGENCY CYCLE] #1 - Processing 10 symbols
+2025-08-26 12:48:04,562 |    ERROR | [EMERGENCY STOP] Portfolio loss exceeded -15%: -55.6%
+2025-08-26 12:48:04,562 |    ERROR | [EMERGENCY STOP] Trading halted due to risk limits
+2025-08-26 12:48:04,563 |     INFO | [EMERGENCY SLEEP] Next cycle in 180.0 seconds...
+2025-08-26 12:48:04,564 |     INFO | --------------------------------------------------------------------------------
+2025-08-26 12:51:04,576 |     INFO | ================================================================================
+2025-08-26 12:51:04,577 |     INFO | [EMERGENCY FINAL REPORT]
+2025-08-26 12:51:04,578 |     INFO | ================================================================================
+2025-08-26 12:51:04,578 |     INFO | [UPTIME] 0h 3m 0s
+2025-08-26 12:51:04,580 |     INFO | [CYCLES] 1
+2025-08-26 12:51:04,580 |     INFO | [SIGNALS] 0
+2025-08-26 12:51:04,581 |     INFO | [TRADES] 0
+2025-08-26 12:51:04,581 |     INFO | [WIN RATE] 0.0%
+2025-08-26 12:51:04,581 |     INFO | [FINAL RETURN] Rs-49,834 (-55.58%)
+2025-08-26 12:51:04,583 |     INFO | [EMERGENCY REPORT] Saved: emergency_trading_report_20250826_125104.json
+2025-08-26 12:51:04,584 |     INFO | [SAVED] Emergency report: emergency_trading_report_20250826_125104.json
+2025-08-26 12:51:04,585 |     INFO | [GOODBYE] Emergency Trading Bot shutdown complete!
+2025-08-26 13:08:21,189 |     INFO | [CLIENT] Emergency client initialized in MOCK mode
+2025-08-26 13:08:21,189 |     INFO | [EMERGENCY INIT] Starting NSE500_TRADING_BOT_EMERGENCY v3.1.0
+2025-08-26 13:08:21,190 |     INFO | [EMERGENCY SIGNALS] Initialized with EMERGENCY_SIMPLE strategy
+2025-08-26 13:08:21,191 |     INFO | [EMERGENCY TRADER] Initialized with Rs39,825 cash
+2025-08-26 13:08:21,192 |     INFO | [RISK CONTROLS] Max positions: 3, Min confidence: 88%
+2025-08-26 13:08:21,192 |     INFO | [PROTECTION] Stop loss: 12%, Cooldown: 20min
+2025-08-26 13:08:21,193 |     INFO | [EMERGENCY READY] Bot ready with strict risk controls!
+2025-08-26 13:08:21,194 |     INFO | [EMERGENCY START] NSE500 Emergency Trading Bot v3.1.0
+2025-08-26 13:08:21,194 |     INFO | [USER] SOUROYAL123
+2025-08-26 13:08:21,195 |     INFO | [UTC TIME] 2025-08-26 13:08:21
+2025-08-26 13:08:21,195 |     INFO | [EMERGENCY MODE] Ultra-conservative trading with strict risk controls
+2025-08-26 13:08:21,196 |     INFO | [EMERGENCY CYCLE] #1 - Processing 10 symbols
+2025-08-26 13:08:21,196 |    ERROR | [EMERGENCY STOP] Portfolio loss exceeded -15%: -55.6%
+2025-08-26 13:08:21,197 |    ERROR | [EMERGENCY STOP] Trading halted due to risk limits
+2025-08-26 13:08:21,197 |     INFO | [EMERGENCY SLEEP] Next cycle in 180.0 seconds...
+2025-08-26 13:08:21,198 |     INFO | --------------------------------------------------------------------------------
+2025-08-26 13:11:21,201 |     INFO | ================================================================================
+2025-08-26 13:11:21,202 |     INFO | [EMERGENCY FINAL REPORT]
+2025-08-26 13:11:21,203 |     INFO | ================================================================================
+2025-08-26 13:11:21,203 |     INFO | [UPTIME] 0h 3m 0s
+2025-08-26 13:11:21,204 |     INFO | [CYCLES] 1
+2025-08-26 13:11:21,205 |     INFO | [SIGNALS] 0
+2025-08-26 13:11:21,205 |     INFO | [TRADES] 0
+2025-08-26 13:11:21,206 |     INFO | [WIN RATE] 0.0%
+2025-08-26 13:11:21,206 |     INFO | [FINAL RETURN] Rs-49,834 (-55.58%)
+2025-08-26 13:11:21,208 |     INFO | [EMERGENCY REPORT] Saved: emergency_trading_report_20250826_131121.json
+2025-08-26 13:11:21,209 |     INFO | [SAVED] Emergency report: emergency_trading_report_20250826_131121.json
+2025-08-26 13:11:21,209 |     INFO | [GOODBYE] Emergency Trading Bot shutdown complete!
+2025-08-26 13:23:35,382 |     INFO | [CLIENT] Emergency client initialized in MOCK mode
+2025-08-26 13:23:35,382 |     INFO | [EMERGENCY INIT] Starting NSE500_TRADING_BOT_EMERGENCY v3.1.0
+2025-08-26 13:23:35,382 |     INFO | [EMERGENCY SIGNALS] Initialized with EMERGENCY_SIMPLE strategy
+2025-08-26 13:23:35,382 |     INFO | [EMERGENCY TRADER] Initialized with Rs39,825 cash
+2025-08-26 13:23:35,392 |     INFO | [RISK CONTROLS] Max positions: 3, Min confidence: 88%
+2025-08-26 13:23:35,392 |     INFO | [PROTECTION] Stop loss: 12%, Cooldown: 20min
+2025-08-26 13:23:35,392 |     INFO | [EMERGENCY READY] Bot ready with strict risk controls!
+2025-08-26 13:23:35,392 |     INFO | [EMERGENCY START] NSE500 Emergency Trading Bot v3.1.0
+2025-08-26 13:23:35,392 |     INFO | [USER] SOUROYAL123
+2025-08-26 13:23:35,392 |     INFO | [UTC TIME] 2025-08-26 13:23:35
+2025-08-26 13:23:35,392 |     INFO | [EMERGENCY MODE] Ultra-conservative trading with strict risk controls
+2025-08-26 13:23:35,392 |     INFO | [EMERGENCY CYCLE] #1 - Processing 10 symbols
+2025-08-26 13:23:35,398 |    ERROR | [EMERGENCY STOP] Portfolio loss exceeded -15%: -55.6%
+2025-08-26 13:23:35,398 |    ERROR | [EMERGENCY STOP] Trading halted due to risk limits
+2025-08-26 13:23:35,398 |     INFO | [EMERGENCY SLEEP] Next cycle in 180.0 seconds...
+2025-08-26 13:23:35,398 |     INFO | --------------------------------------------------------------------------------
+2025-08-26 13:26:35,395 |     INFO | ================================================================================
+2025-08-26 13:26:35,395 |     INFO | [EMERGENCY FINAL REPORT]
+2025-08-26 13:26:35,395 |     INFO | ================================================================================
+2025-08-26 13:26:35,395 |     INFO | [UPTIME] 0h 3m 0s
+2025-08-26 13:26:35,395 |     INFO | [CYCLES] 1
+2025-08-26 13:26:35,403 |     INFO | [SIGNALS] 0
+2025-08-26 13:26:35,403 |     INFO | [TRADES] 0
+2025-08-26 13:26:35,403 |     INFO | [WIN RATE] 0.0%
+2025-08-26 13:26:35,403 |     INFO | [FINAL RETURN] Rs-49,834 (-55.58%)
+2025-08-26 13:26:35,403 |     INFO | [EMERGENCY REPORT] Saved: emergency_trading_report_20250826_132635.json
+2025-08-26 13:26:35,403 |     INFO | [SAVED] Emergency report: emergency_trading_report_20250826_132635.json
+2025-08-26 13:26:35,411 |     INFO | [GOODBYE] Emergency Trading Bot shutdown complete!

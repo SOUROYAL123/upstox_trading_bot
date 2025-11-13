@@ -1,0 +1,52 @@
+{
+    "RELIANCE": {
+        "instrument_key": "NSE_EQ|INE002A01018",
+        "sector": "Energy",
+        "full_name": "Reliance Industries Ltd"
+    },
+    "TCS": {
+        "instrument_key": "NSE_EQ|INE467B01029",
+        "sector": "IT",
+        "full_name": "Tata Consultancy Services Ltd"
+    },
+    "HDFCBANK": {
+        "instrument_key": "NSE_EQ|INE040A01034",
+        "sector": "Banking",
+        "full_name": "HDFC Bank Ltd"
+    },
+    "INFY": {
+        "instrument_key": "NSE_EQ|INE009A01021",
+        "sector": "IT",
+        "full_name": "Infosys Ltd"
+    },
+    "ICICIBANK": {
+        "instrument_key": "NSE_EQ|INE090A01021",
+        "sector": "Banking",
+        "full_name": "ICICI Bank Ltd"
+    },
+    "HINDUNILVR": {
+        "instrument_key": "NSE_EQ|INE030A01027",
+        "sector": "FMCG",
+        "full_name": "Hindustan Unilever Ltd"
+    },
+    "ITC": {
+        "instrument_key": "NSE_EQ|INE154A01025",
+        "sector": "FMCG",
+        "full_name": "ITC Ltd"
+    },
+    "SBIN": {
+        "instrument_key": "NSE_EQ|INE062A01020",
+        "sector": "Banking",
+        "full_name": "State Bank of India"
+    },
+    "BHARTIARTL": {
+        "instrument_key": "NSE_EQ|INE397D01024",
+        "sector": "Telecom",
+        "full_name": "Bharti Airtel Ltd"
+    },
+    "BAJFINANCE": {
+        "instrument_key": "NSE_EQ|INE296A01024",
+        "sector": "Financial",
+        "full_name": "Bajaj Finance Ltd"
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "date": "2025-08-22",
+    "portfolio_value": 99672.84,
+    "cash_balance": 99672.84,
+    "holdings": [],
+    "price_updates": [
+        {
+            "timestamp": "2025-08-22T14:38:31.404599",
+            "prices": {
+                "NSE_EQ|INFY": 1481.95,
+                "NSE_EQ|RELIANCE": 2623.07
+            }
+        },
+        {
+            "timestamp": "2025-08-22T14:38:41.994925",
+            "prices": {
+                "NSE_EQ|INFY": 1481.81,
+                "NSE_EQ|RELIANCE": 2627.81
+            }
+        },
+        {
+            "timestamp": "2025-08-22T14:39:02.488028",
+            "prices": {
+                "NSE_EQ|INFY": 1482.01,
+                "NSE_EQ|RELIANCE": 2628.07
+            }
+        }
+    ],
+    "signals": [],
+    "trades": [],
+    "notes": []
+}

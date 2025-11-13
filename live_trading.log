@@ -1,0 +1,7 @@
+2025-08-28 13:35:51,826 - LiveTradingDBManager - INFO - Database cleanup: Removed 0 market data records, 0 risk events older than 90 days
+2025-08-28 13:35:51,826 - LiveTradingDBManager - INFO - Database manager closed successfully
+2025-08-28 14:54:39,736 - LiveTradingDBManager - INFO - Database cleanup: Removed 0 market data records, 0 risk events older than 90 days
+2025-08-28 14:54:39,736 - LiveTradingDBManager - INFO - Database manager closed successfully
+2025-08-28 15:04:29,730 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'RemoteDisconnected('Remote end closed connection without response')': /v2/market-quote/quotes?symbol=NSE_EQ%3ARELIANCE%2CNSE_EQ%3ATCS%2CNSE_EQ%3AINFY%2CNSE_EQ%3AHDFCBANK%2CNSE_EQ%3AICICIBANK%2CNSE_EQ%3ASBIN%2CNSE_EQ%3ABHARTIARTL%2CNSE_EQ%3AITC%2CNSE_EQ%3AKOTAKBANK%2CNSE_EQ%3ALT
+2025-08-28 15:05:37,613 - LiveTradingDBManager - INFO - Database cleanup: Removed 0 market data records, 0 risk events older than 90 days
+2025-08-28 15:05:37,614 - LiveTradingDBManager - INFO - Database manager closed successfully

@@ -1,0 +1,809 @@
+2025-08-25 16:42:00 |     INFO | root | Initializing NSE500_SIGNAL_GENERATOR v2.0.0
+2025-08-25 16:42:00 |     INFO | root | Database initialized: C:\Users\user\Desktop\upstox trading bot\data\nse500_signals.db
+2025-08-25 16:42:01 |     INFO | root | Connected to Upstox - User: SOURAV ROYCHOWDHURY
+2025-08-25 16:42:01 |  WARNING | root | ⚠️ DDPI is not enabled. You won't be able to place orders via API.
+2025-08-25 16:42:01 |     INFO | root | Signal generator initialized with 4 strategies
+2025-08-25 16:42:01 |     INFO | root | NSE500_SIGNAL_GENERATOR initialized
+2025-08-25 16:42:01 |     INFO | root | Starting NSE500_SIGNAL_GENERATOR
+2025-08-25 16:42:01 |     INFO | root | Starting cycle #1
+2025-08-25 16:42:01 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 16:42:02 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 16:42:02 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 16:42:02 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 16:42:02 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 16:42:02 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 16:42:02 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 16:42:02 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 16:42:02 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 16:42:02 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 16:42:02 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 16:42:02 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 16:42:02 |     INFO | root | Cycle #1 completed in 0.71 seconds
+2025-08-25 16:42:02 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 16:42:02 |     INFO | root | Sleeping for 59.25 seconds until next cycle
+2025-08-25 16:42:29 |     INFO | root | NSE500_SIGNAL_GENERATOR stopped by user
+2025-08-25 16:42:29 |     INFO | root | Shutting down NSE500_SIGNAL_GENERATOR
+2025-08-25 16:42:49 |    DEBUG | root | Debug logging enabled
+2025-08-25 16:42:49 |     INFO | root | Initializing NSE500_SIGNAL_GENERATOR v2.0.0
+2025-08-25 16:42:49 |     INFO | root | Database initialized: C:\Users\user\Desktop\upstox trading bot\data\nse500_signals.db
+2025-08-25 16:42:49 |    DEBUG | urllib3.connectionpool | Starting new HTTPS connection (1): api.upstox.com:443
+2025-08-25 16:42:49 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/user/profile HTTP/1.1" 200 None
+2025-08-25 16:42:49 |     INFO | root | Connected to Upstox - User: SOURAV ROYCHOWDHURY
+2025-08-25 16:42:49 |  WARNING | root | ⚠️ DDPI is not enabled. You won't be able to place orders via API.
+2025-08-25 16:42:49 |     INFO | root | Signal generator initialized with 4 strategies
+2025-08-25 16:42:49 |     INFO | root | NSE500_SIGNAL_GENERATOR initialized
+2025-08-25 16:42:49 |     INFO | root | Starting NSE500_SIGNAL_GENERATOR
+2025-08-25 16:42:49 |     INFO | root | Starting cycle #1
+2025-08-25 16:42:49 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 16:42:49 |    DEBUG | urllib3.connectionpool | Starting new HTTPS connection (2): api.upstox.com:443
+2025-08-25 16:42:49 |    DEBUG | urllib3.connectionpool | Starting new HTTPS connection (3): api.upstox.com:443
+2025-08-25 16:42:49 |    DEBUG | urllib3.connectionpool | Starting new HTTPS connection (4): api.upstox.com:443
+2025-08-25 16:42:49 |    DEBUG | urllib3.connectionpool | Starting new HTTPS connection (5): api.upstox.com:443
+2025-08-25 16:42:49 |    DEBUG | urllib3.connectionpool | Starting new HTTPS connection (6): api.upstox.com:443
+2025-08-25 16:42:49 |    DEBUG | urllib3.connectionpool | Starting new HTTPS connection (7): api.upstox.com:443
+2025-08-25 16:42:49 |    DEBUG | urllib3.connectionpool | Starting new HTTPS connection (8): api.upstox.com:443
+2025-08-25 16:42:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 16:42:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 16:42:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 16:42:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 16:42:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 16:42:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 16:42:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 16:42:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 16:42:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 16:42:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 16:42:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 16:42:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 16:42:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 16:42:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 16:42:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 16:42:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 16:42:51 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 16:42:51 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 16:42:51 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 16:42:51 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 16:42:51 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 16:42:51 |     INFO | root | Cycle #1 completed in 1.60 seconds
+2025-08-25 16:42:51 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 16:42:51 |     INFO | root | Sleeping for 58.36 seconds until next cycle
+2025-08-25 16:43:49 |     INFO | root | Starting cycle #2
+2025-08-25 16:43:49 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 16:43:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 16:43:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 16:43:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 16:43:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 16:43:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 16:43:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 16:43:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 16:43:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 16:43:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 16:43:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 16:43:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 16:43:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 16:43:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 16:43:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 16:43:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 16:43:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 16:43:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 16:43:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 16:43:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 16:43:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 16:43:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 16:43:50 |     INFO | root | Cycle #2 completed in 0.66 seconds
+2025-08-25 16:43:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 16:43:50 |     INFO | root | Sleeping for 59.24 seconds until next cycle
+2025-08-25 16:44:49 |     INFO | root | Starting cycle #3
+2025-08-25 16:44:49 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 16:44:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 16:44:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 16:44:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 16:44:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 16:44:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 16:44:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 16:44:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 16:44:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 16:44:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 16:44:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 16:44:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 16:44:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 16:44:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 16:44:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 16:44:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 16:44:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 16:44:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 16:44:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 16:44:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 16:44:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 16:44:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 16:44:50 |     INFO | root | Cycle #3 completed in 0.31 seconds
+2025-08-25 16:44:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 16:44:50 |     INFO | root | Sleeping for 59.67 seconds until next cycle
+2025-08-25 16:45:49 |     INFO | root | Starting cycle #4
+2025-08-25 16:45:49 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 16:45:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 16:45:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 16:45:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 16:45:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 16:45:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 16:45:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 16:45:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 16:45:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 16:45:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 16:45:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 16:45:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 16:45:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 16:45:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 16:45:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 16:45:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 16:45:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 16:45:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 16:45:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 16:45:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 16:45:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 16:45:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 16:45:50 |     INFO | root | Cycle #4 completed in 0.49 seconds
+2025-08-25 16:45:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 16:45:50 |     INFO | root | Sleeping for 59.43 seconds until next cycle
+2025-08-25 16:46:49 |     INFO | root | Starting cycle #5
+2025-08-25 16:46:49 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 16:46:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 16:46:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 16:46:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 16:46:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 16:46:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 16:46:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 16:46:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 16:46:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 16:46:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 16:46:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 16:46:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 16:46:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 16:46:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 16:46:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 16:46:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 16:46:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 16:46:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 16:46:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 16:46:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 16:46:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 16:46:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 16:46:50 |     INFO | root | Cycle #5 completed in 0.44 seconds
+2025-08-25 16:46:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 16:46:50 |     INFO | root | Sleeping for 59.54 seconds until next cycle
+2025-08-25 16:47:49 |     INFO | root | Starting cycle #6
+2025-08-25 16:47:49 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 16:47:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 16:47:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 16:47:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 16:47:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 16:47:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 16:47:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 16:47:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 16:47:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 16:47:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 16:47:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 16:47:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 16:47:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 16:47:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 16:47:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 16:47:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 16:47:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 16:47:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 16:47:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 16:47:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 16:47:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 16:47:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 16:47:50 |     INFO | root | Cycle #6 completed in 0.60 seconds
+2025-08-25 16:47:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 16:47:50 |     INFO | root | Sleeping for 59.37 seconds until next cycle
+2025-08-25 16:48:49 |     INFO | root | Starting cycle #7
+2025-08-25 16:48:49 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 16:48:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 16:48:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 16:48:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 16:48:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 16:48:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 16:48:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 16:48:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 16:48:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 16:48:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 16:48:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 16:48:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 16:48:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 16:48:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 16:48:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 16:48:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 16:48:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 16:48:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 16:48:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 16:48:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 16:48:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 16:48:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 16:48:50 |     INFO | root | Cycle #7 completed in 0.53 seconds
+2025-08-25 16:48:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 16:48:50 |     INFO | root | Sleeping for 59.44 seconds until next cycle
+2025-08-25 16:49:49 |     INFO | root | Starting cycle #8
+2025-08-25 16:49:49 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 16:49:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 16:49:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 16:49:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 16:49:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 16:49:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 16:49:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 16:49:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 16:49:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 16:49:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 16:49:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 16:49:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 16:49:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 16:49:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 16:49:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 16:49:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 16:49:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 16:49:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 16:49:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 16:49:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 16:49:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 16:49:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 16:49:50 |     INFO | root | Cycle #8 completed in 0.31 seconds
+2025-08-25 16:49:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 16:49:50 |     INFO | root | Sleeping for 59.66 seconds until next cycle
+2025-08-25 16:50:49 |     INFO | root | Starting cycle #9
+2025-08-25 16:50:49 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 16:50:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 16:50:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 16:50:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 16:50:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 16:50:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 16:50:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 16:50:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 16:50:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 16:50:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 16:50:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 16:50:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 16:50:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 16:50:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 16:50:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 16:50:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 16:50:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 16:50:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 16:50:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 16:50:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 16:50:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 16:50:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 16:50:50 |     INFO | root | Cycle #9 completed in 0.49 seconds
+2025-08-25 16:50:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 16:50:50 |     INFO | root | Sleeping for 59.46 seconds until next cycle
+2025-08-25 16:51:49 |     INFO | root | Starting cycle #10
+2025-08-25 16:51:49 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 16:51:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 16:51:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 16:51:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 16:51:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 16:51:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 16:51:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 16:51:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 16:51:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 16:51:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 16:51:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 16:51:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 16:51:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 16:51:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 16:51:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 16:51:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 16:51:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 16:51:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 16:51:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 16:51:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 16:51:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 16:51:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 16:51:50 |     INFO | root | Cycle #10 completed in 0.51 seconds
+2025-08-25 16:51:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 16:51:50 |     INFO | root | Sleeping for 59.40 seconds until next cycle
+2025-08-25 16:52:49 |     INFO | root | Starting cycle #11
+2025-08-25 16:52:49 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 16:52:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 16:52:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 16:52:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 16:52:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 16:52:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 16:52:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 16:52:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 16:52:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 16:52:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 16:52:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 16:52:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 16:52:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 16:52:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 16:52:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 16:52:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 16:52:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 16:52:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 16:52:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 16:52:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 16:52:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 16:52:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 16:52:50 |     INFO | root | Cycle #11 completed in 0.66 seconds
+2025-08-25 16:52:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 16:52:50 |     INFO | root | Sleeping for 59.31 seconds until next cycle
+2025-08-25 16:53:49 |     INFO | root | Starting cycle #12
+2025-08-25 16:53:49 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 16:53:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 16:53:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 16:53:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 16:53:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 16:53:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 16:53:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 16:53:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 16:53:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 16:53:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 16:53:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 16:53:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 16:53:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 16:53:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 16:53:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 16:53:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 16:53:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 16:53:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 16:53:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 16:53:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 16:53:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 16:53:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 16:53:50 |     INFO | root | Cycle #12 completed in 0.47 seconds
+2025-08-25 16:53:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 16:53:50 |     INFO | root | Sleeping for 59.48 seconds until next cycle
+2025-08-25 16:54:49 |     INFO | root | Starting cycle #13
+2025-08-25 16:54:49 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 16:54:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 16:54:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 16:54:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 16:54:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 16:54:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 16:54:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 16:54:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 16:54:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 16:54:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 16:54:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 16:54:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 16:54:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 16:54:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 16:54:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 16:54:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 16:54:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 16:54:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 16:54:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 16:54:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 16:54:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 16:54:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 16:54:50 |     INFO | root | Cycle #13 completed in 0.60 seconds
+2025-08-25 16:54:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 16:54:50 |     INFO | root | Sleeping for 59.36 seconds until next cycle
+2025-08-25 16:55:49 |     INFO | root | Starting cycle #14
+2025-08-25 16:55:49 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 16:55:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 16:55:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 16:55:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 16:55:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 16:55:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 16:55:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 16:55:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 16:55:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 16:55:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 16:55:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 16:55:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 16:55:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 16:55:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 16:55:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 16:55:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 16:55:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 16:55:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 16:55:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 16:55:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 16:55:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 16:55:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 16:55:50 |     INFO | root | Cycle #14 completed in 0.30 seconds
+2025-08-25 16:55:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 16:55:50 |     INFO | root | Sleeping for 59.67 seconds until next cycle
+2025-08-25 16:56:50 |     INFO | root | Starting cycle #15
+2025-08-25 16:56:50 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 16:56:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 16:56:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 16:56:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 16:56:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 16:56:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 16:56:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 16:56:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 16:56:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 16:56:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 16:56:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 16:56:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 16:56:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 16:56:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 16:56:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 16:56:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 16:56:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 16:56:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 16:56:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 16:56:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 16:56:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 16:56:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 16:56:50 |     INFO | root | Cycle #15 completed in 0.29 seconds
+2025-08-25 16:56:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 16:56:50 |     INFO | root | Sleeping for 59.68 seconds until next cycle
+2025-08-25 16:57:50 |     INFO | root | Starting cycle #16
+2025-08-25 16:57:50 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 16:57:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 16:57:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 16:57:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 16:57:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 16:57:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 16:57:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 16:57:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 16:57:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 16:57:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 16:57:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 16:57:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 16:57:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 16:57:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 16:57:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 16:57:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 16:57:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 16:57:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 16:57:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 16:57:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 16:57:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 16:57:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 16:57:50 |     INFO | root | Cycle #16 completed in 0.63 seconds
+2025-08-25 16:57:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 16:57:50 |     INFO | root | Sleeping for 59.34 seconds until next cycle
+2025-08-25 16:58:50 |     INFO | root | Starting cycle #17
+2025-08-25 16:58:50 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 16:58:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 16:58:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 16:58:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 16:58:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 16:58:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 16:58:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 16:58:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 16:58:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 16:58:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 16:58:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 16:58:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 16:58:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 16:58:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 16:58:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 16:58:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 16:58:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 16:58:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 16:58:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 16:58:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 16:58:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 16:58:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 16:58:50 |     INFO | root | Cycle #17 completed in 0.43 seconds
+2025-08-25 16:58:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 16:58:50 |     INFO | root | Sleeping for 59.54 seconds until next cycle
+2025-08-25 16:59:50 |     INFO | root | Starting cycle #18
+2025-08-25 16:59:50 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 16:59:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 16:59:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 16:59:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 16:59:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 16:59:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 16:59:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 16:59:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 16:59:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 16:59:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 16:59:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 16:59:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 16:59:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 16:59:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 16:59:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 16:59:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 16:59:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 16:59:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 16:59:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 16:59:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 16:59:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 16:59:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 16:59:50 |     INFO | root | Cycle #18 completed in 0.65 seconds
+2025-08-25 16:59:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 16:59:50 |     INFO | root | Sleeping for 59.35 seconds until next cycle
+2025-08-25 17:00:50 |     INFO | root | Starting cycle #19
+2025-08-25 17:00:50 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 17:00:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 17:00:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 17:00:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 17:00:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 17:00:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 17:00:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 17:00:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 17:00:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 17:00:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 17:00:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 17:00:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 17:00:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 17:00:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 17:00:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 17:00:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 17:00:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 17:00:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 17:00:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 17:00:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 17:00:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 17:00:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 17:00:50 |     INFO | root | Cycle #19 completed in 0.28 seconds
+2025-08-25 17:00:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 17:00:50 |     INFO | root | Sleeping for 59.67 seconds until next cycle
+2025-08-25 17:01:50 |     INFO | root | Starting cycle #20
+2025-08-25 17:01:50 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 17:01:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 17:01:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 17:01:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 17:01:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 17:01:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 17:01:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 17:01:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 17:01:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 17:01:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 17:01:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 17:01:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 17:01:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 17:01:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 17:01:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 17:01:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 17:01:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 17:01:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 17:01:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 17:01:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 17:01:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 17:01:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 17:01:50 |     INFO | root | Cycle #20 completed in 0.61 seconds
+2025-08-25 17:01:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 17:01:50 |     INFO | root | Sleeping for 59.36 seconds until next cycle
+2025-08-25 17:02:50 |     INFO | root | Starting cycle #21
+2025-08-25 17:02:50 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 17:02:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 17:02:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 17:02:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 17:02:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 17:02:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 17:02:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 17:02:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 17:02:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 17:02:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 17:02:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 17:02:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 17:02:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 17:02:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 17:02:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 17:02:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 17:02:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 17:02:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 17:02:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 17:02:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 17:02:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 17:02:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 17:02:50 |     INFO | root | Cycle #21 completed in 0.58 seconds
+2025-08-25 17:02:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 17:02:50 |     INFO | root | Sleeping for 59.33 seconds until next cycle
+2025-08-25 17:03:50 |     INFO | root | Starting cycle #22
+2025-08-25 17:03:50 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 17:03:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 17:03:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 17:03:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 17:03:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 17:03:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 17:03:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 17:03:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 17:03:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 17:03:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 17:03:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 17:03:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 17:03:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 17:03:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 17:03:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 17:03:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 17:03:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 17:03:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 17:03:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 17:03:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 17:03:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 17:03:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 17:03:50 |     INFO | root | Cycle #22 completed in 0.53 seconds
+2025-08-25 17:03:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 17:03:50 |     INFO | root | Sleeping for 59.44 seconds until next cycle
+2025-08-25 17:04:50 |     INFO | root | Starting cycle #23
+2025-08-25 17:04:50 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 17:04:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 17:04:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 17:04:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 17:04:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 17:04:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 17:04:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 17:04:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 17:04:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 17:04:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 17:04:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 17:04:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 17:04:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 17:04:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 17:04:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 17:04:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 17:04:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 17:04:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 17:04:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 17:04:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 17:04:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 17:04:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 17:04:50 |     INFO | root | Cycle #23 completed in 0.28 seconds
+2025-08-25 17:04:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 17:04:50 |     INFO | root | Sleeping for 59.69 seconds until next cycle
+2025-08-25 17:05:50 |     INFO | root | Starting cycle #24
+2025-08-25 17:05:50 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 17:05:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 17:05:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 17:05:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 17:05:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 17:05:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 17:05:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 17:05:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 17:05:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 17:05:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 17:05:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 17:05:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 17:05:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 17:05:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 17:05:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 17:05:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 17:05:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 17:05:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 17:05:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 17:05:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 17:05:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 17:05:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 17:05:50 |     INFO | root | Cycle #24 completed in 0.39 seconds
+2025-08-25 17:05:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 17:05:50 |     INFO | root | Sleeping for 59.57 seconds until next cycle
+2025-08-25 17:06:50 |     INFO | root | Starting cycle #25
+2025-08-25 17:06:50 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 17:06:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 17:06:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 17:06:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 17:06:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 17:06:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 17:06:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 17:06:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 17:06:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 17:06:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 17:06:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 17:06:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 17:06:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 17:06:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 17:06:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 17:06:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 17:06:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 17:06:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 17:06:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 17:06:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 17:06:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 17:06:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 17:06:50 |     INFO | root | Cycle #25 completed in 0.30 seconds
+2025-08-25 17:06:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 17:06:50 |     INFO | root | Sleeping for 59.67 seconds until next cycle
+2025-08-25 17:07:50 |     INFO | root | Starting cycle #26
+2025-08-25 17:07:50 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 17:07:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE467B01029 HTTP/1.1" 200 None
+2025-08-25 17:07:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE009A01021 HTTP/1.1" 200 None
+2025-08-25 17:07:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE154A01025 HTTP/1.1" 200 None
+2025-08-25 17:07:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE030A01027 HTTP/1.1" 200 None
+2025-08-25 17:07:50 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 17:07:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE090A01021 HTTP/1.1" 200 None
+2025-08-25 17:07:50 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 17:07:50 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 17:07:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE002A01018 HTTP/1.1" 200 None
+2025-08-25 17:07:50 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 17:07:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE040A01034 HTTP/1.1" 200 None
+2025-08-25 17:07:50 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 17:07:50 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 17:07:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE062A01020 HTTP/1.1" 200 None
+2025-08-25 17:07:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE397D01024 HTTP/1.1" 200 None
+2025-08-25 17:07:50 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 17:07:50 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 17:07:50 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 17:07:50 |    DEBUG | urllib3.connectionpool | https://api.upstox.com:443 "GET /v2/market-quote/quotes?instrument_key=NSE_EQ%7CINE296A01024 HTTP/1.1" 200 None
+2025-08-25 17:07:50 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 17:07:50 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 17:07:50 |     INFO | root | Cycle #26 completed in 0.50 seconds
+2025-08-25 17:07:50 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 17:07:50 |     INFO | root | Sleeping for 59.47 seconds until next cycle
+2025-08-25 17:08:39 |     INFO | root | Received signal 2, shutting down
+2025-08-25 17:08:39 |     INFO | root | Shutting down NSE500_SIGNAL_GENERATOR
+2025-08-25 22:08:35 |     INFO | root | Initializing NSE500_SIGNAL_GENERATOR v2.0.0
+2025-08-25 22:08:35 |     INFO | root | Database initialized: C:\Users\user\Desktop\upstox trading bot\data\nse500_signals.db
+2025-08-25 22:08:36 |     INFO | root | Connected to Upstox - User: SOURAV ROYCHOWDHURY
+2025-08-25 22:08:36 |  WARNING | root | ⚠️ DDPI is not enabled. You won't be able to place orders via API.
+2025-08-25 22:08:36 |     INFO | root | Signal generator initialized with 4 strategies
+2025-08-25 22:08:36 |     INFO | root | NSE500_SIGNAL_GENERATOR initialized
+2025-08-25 22:08:36 |     INFO | root | Starting NSE500_SIGNAL_GENERATOR
+2025-08-25 22:08:36 |     INFO | root | Starting cycle #1
+2025-08-25 22:08:36 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 22:08:37 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 22:08:37 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 22:08:37 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 22:08:37 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 22:08:37 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 22:08:37 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 22:08:37 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 22:08:38 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 22:08:38 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 22:08:38 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 22:08:38 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 22:08:38 |     INFO | root | Cycle #1 completed in 1.32 seconds
+2025-08-25 22:08:38 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 22:08:38 |     INFO | root | Sleeping for 58.59 seconds until next cycle
+2025-08-25 22:09:36 |     INFO | root | Starting cycle #2
+2025-08-25 22:09:36 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 22:09:37 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 22:09:37 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 22:09:37 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 22:09:37 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 22:09:37 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 22:09:37 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 22:09:37 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 22:09:37 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 22:09:37 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 22:09:37 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 22:09:37 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 22:09:37 |     INFO | root | Cycle #2 completed in 0.45 seconds
+2025-08-25 22:09:37 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 22:09:37 |     INFO | root | Sleeping for 59.43 seconds until next cycle
+2025-08-25 22:10:36 |     INFO | root | Starting cycle #3
+2025-08-25 22:10:36 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 22:10:37 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 22:10:37 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 22:10:37 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 22:10:37 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 22:10:37 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 22:10:37 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 22:10:37 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 22:10:37 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 22:10:37 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 22:10:37 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 22:10:37 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 22:10:37 |     INFO | root | Cycle #3 completed in 0.53 seconds
+2025-08-25 22:10:37 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 22:10:37 |     INFO | root | Sleeping for 59.44 seconds until next cycle
+2025-08-25 22:11:36 |     INFO | root | Starting cycle #4
+2025-08-25 22:11:36 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 22:11:37 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 22:11:37 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 22:11:37 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 22:11:37 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 22:11:37 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 22:11:37 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 22:11:37 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 22:11:37 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 22:11:37 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 22:11:37 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 22:11:37 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 22:11:37 |     INFO | root | Cycle #4 completed in 0.59 seconds
+2025-08-25 22:11:37 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 22:11:37 |     INFO | root | Sleeping for 59.38 seconds until next cycle
+2025-08-25 22:12:36 |     INFO | root | Starting cycle #5
+2025-08-25 22:12:36 |     INFO | root | Processing batch 1/1 (10 symbols)
+2025-08-25 22:12:37 |  WARNING | root | No market data for ITC, skipping
+2025-08-25 22:12:37 |  WARNING | root | No market data for TCS, skipping
+2025-08-25 22:12:37 |  WARNING | root | No market data for ICICIBANK, skipping
+2025-08-25 22:12:37 |  WARNING | root | No market data for RELIANCE, skipping
+2025-08-25 22:12:37 |  WARNING | root | No market data for BAJFINANCE, skipping
+2025-08-25 22:12:37 |  WARNING | root | No market data for HDFCBANK, skipping
+2025-08-25 22:12:37 |  WARNING | root | No market data for SBIN, skipping
+2025-08-25 22:12:37 |  WARNING | root | No market data for BHARTIARTL, skipping
+2025-08-25 22:12:37 |  WARNING | root | No market data for HINDUNILVR, skipping
+2025-08-25 22:12:37 |  WARNING | root | No market data for INFY, skipping
+2025-08-25 22:12:37 |     INFO | root | Batch completed - Signals: 0, Symbols: 10
+2025-08-25 22:12:37 |     INFO | root | Cycle #5 completed in 0.56 seconds
+2025-08-25 22:12:37 |     INFO | root | Processed 0 symbols, generated 0 signals, encountered 0 errors
+2025-08-25 22:12:37 |     INFO | root | Sleeping for 59.36 seconds until next cycle
+2025-08-25 22:12:57 |     INFO | root | Received signal 2, shutting down
+2025-08-25 22:12:57 |     INFO | root | Shutting down NSE500_SIGNAL_GENERATOR

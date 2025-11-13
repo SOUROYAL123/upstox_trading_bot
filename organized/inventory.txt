@@ -1,0 +1,19 @@
+ULTIMATE BOT FILE INVENTORY 
+User: SOUROYAL123 
+Date: 2025-08-24 12:07:37 UTC 
+=================================== 
+ 
+ROOT DIRECTORY (Active Files): 
+.env
+archive_20250823_092115
+backup_files_20250822_120406
+backup_files_20252208_124448
+cleanup_summary.txt
+complete_cleanup.bat
+file_analysis.txt
+quick_access.bat
+trading_journal
+ultimate_config_override_SOUROYAL123.py
+upstox_ultimate enterprise_hybrid_trading_bot.py
+upstox_ultimate_SOUROYAL123_20250823.db
+__pycache__

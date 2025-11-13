@@ -1,0 +1,18 @@
+{
+    "symbols": [
+        "NSE_EQ|INE002A01018",
+        "NSE_EQ|INE467B01029",
+        "NSE_EQ|INE009A01021",
+        "NSE_EQ|INE040A01034",
+        "NSE_EQ|INE090A01021"
+    ],
+    "trading": {
+        "paper_mode": false,
+        "max_positions": 5,
+        "position_size": 5000,
+        "stop_loss_percent": 2.0,
+        "take_profit_percent": 5.0,
+        "daily_loss_limit": 5000,
+        "trade_count_limit": 25
+    }
+}

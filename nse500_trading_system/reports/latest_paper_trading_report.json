@@ -1,0 +1,256 @@
+{
+    "generated_at": "2025-08-26T12:29:44.927157",
+    "user": "SOUROYAL123",
+    "summary": {
+        "initial_capital": 100000,
+        "current_cash": 39825.08996473567,
+        "invested_amount": 49834.329999999994,
+        "total_portfolio_value": 89659.41996473566,
+        "total_return": -10340.580035264342,
+        "return_percent": -10.340580035264342,
+        "active_positions": 5,
+        "total_trades": 15,
+        "winning_trades": 1,
+        "losing_trades": 4,
+        "win_rate": 6.666666666666667
+    },
+    "active_positions": {
+        "HDFCBANK": {
+            "quantity": 8,
+            "avg_price": 1282.22,
+            "invested": 10257.76,
+            "buy_time": "2025-08-26T12:25:22.369383",
+            "strategy": "SIMPLE",
+            "confidence": 0.92,
+            "stop_loss_price": 1205.2867999999999
+        },
+        "HINDUNILVR": {
+            "quantity": 6,
+            "avg_price": 1375.7,
+            "invested": 8254.2,
+            "buy_time": "2025-08-26T12:25:22.369383",
+            "strategy": "SIMPLE",
+            "confidence": 0.92,
+            "stop_loss_price": 1293.158
+        },
+        "TCS": {
+            "quantity": 12,
+            "avg_price": 1025.59,
+            "invested": 12307.079999999998,
+            "buy_time": "2025-08-26T12:28:22.384101",
+            "strategy": "SIMPLE",
+            "confidence": 0.8316,
+            "stop_loss_price": 964.0545999999998
+        },
+        "BHARTIARTL": {
+            "quantity": 19,
+            "avg_price": 560.07,
+            "invested": 10641.330000000002,
+            "buy_time": "2025-08-26T12:28:22.384101",
+            "strategy": "SIMPLE",
+            "confidence": 0.92,
+            "stop_loss_price": 526.4658000000001
+        },
+        "ICICIBANK": {
+            "quantity": 9,
+            "avg_price": 930.44,
+            "invested": 8373.960000000001,
+            "buy_time": "2025-08-26T12:29:22.387507",
+            "strategy": "SIMPLE",
+            "confidence": 0.9107999999999999,
+            "stop_loss_price": 874.6136
+        }
+    },
+    "trade_history": [
+        {
+            "timestamp": "2025-08-26T12:20:22.300188",
+            "symbol": "RELIANCE",
+            "action": "BUY",
+            "quantity": 22,
+            "price": 799.27,
+            "total_cost": 18017.999999999996,
+            "strategy": "SIMPLE",
+            "confidence": 0.92,
+            "cash_after": 81982.0
+        },
+        {
+            "timestamp": "2025-08-26T12:20:22.301189",
+            "symbol": "INFY",
+            "action": "BUY",
+            "quantity": 10,
+            "price": 1428.29,
+            "total_cost": 14771.516759999999,
+            "strategy": "SIMPLE",
+            "confidence": 0.9059999999999999,
+            "cash_after": 67210.48324
+        },
+        {
+            "timestamp": "2025-08-26T12:20:22.301189",
+            "symbol": "ITC",
+            "action": "BUY",
+            "quantity": 8,
+            "price": 1335.13,
+            "total_cost": 11822.19464150355,
+            "strategy": "SIMPLE",
+            "confidence": 0.8298,
+            "cash_after": 55388.28859849645
+        },
+        {
+            "timestamp": "2025-08-26T12:20:22.302189",
+            "symbol": "SBIN",
+            "action": "BUY",
+            "quantity": 6,
+            "price": 1448.74,
+            "total_cost": 9979.861839677089,
+            "strategy": "SIMPLE",
+            "confidence": 0.92,
+            "cash_after": 45408.42675881936
+        },
+        {
+            "timestamp": "2025-08-26T12:20:22.302189",
+            "symbol": "BAJFINANCE",
+            "action": "BUY",
+            "quantity": 7,
+            "price": 1136.33,
+            "total_cost": 8181.690333404072,
+            "strategy": "SIMPLE",
+            "confidence": 0.92,
+            "cash_after": 37226.73642541529
+        },
+        {
+            "timestamp": "2025-08-26T12:25:22.366414",
+            "symbol": "INFY",
+            "action": "SELL",
+            "quantity": 10,
+            "price": 873.2,
+            "buy_price": 1428.29,
+            "net_proceeds": 8723.268,
+            "pnl": -5573.914899999998,
+            "pnl_percent": -38.98610613703486,
+            "hold_duration_hours": 0.08335145138888889,
+            "strategy": "STOP_LOSS",
+            "confidence": 1.0,
+            "cash_after": 45950.00442541529
+        },
+        {
+            "timestamp": "2025-08-26T12:25:22.367411",
+            "symbol": "ITC",
+            "action": "SELL",
+            "quantity": 8,
+            "price": 544.77,
+            "buy_price": 1335.13,
+            "net_proceeds": 4353.80184,
+            "pnl": -6337.9192,
+            "pnl_percent": -59.278755742770485,
+            "hold_duration_hours": 0.08335172833333333,
+            "strategy": "STOP_LOSS",
+            "confidence": 1.0,
+            "cash_after": 50303.80626541529
+        },
+        {
+            "timestamp": "2025-08-26T12:25:22.368592",
+            "symbol": "SBIN",
+            "action": "SELL",
+            "quantity": 6,
+            "price": 1122.5,
+            "buy_price": 1448.74,
+            "net_proceeds": 6728.265,
+            "pnl": -1972.867439999999,
+            "pnl_percent": -22.673685909325144,
+            "hold_duration_hours": 0.08335177861111111,
+            "strategy": "STOP_LOSS",
+            "confidence": 1.0,
+            "cash_after": 57032.07126541529
+        },
+        {
+            "timestamp": "2025-08-26T12:25:22.369383",
+            "symbol": "BAJFINANCE",
+            "action": "SELL",
+            "quantity": 7,
+            "price": 750.32,
+            "buy_price": 1136.33,
+            "net_proceeds": 5246.987760000001,
+            "pnl": -2715.2765499999978,
+            "pnl_percent": -34.10181380929313,
+            "hold_duration_hours": 0.08335199833333333,
+            "strategy": "STOP_LOSS",
+            "confidence": 1.0,
+            "cash_after": 62279.05902541529
+        },
+        {
+            "timestamp": "2025-08-26T12:25:22.369383",
+            "symbol": "HDFCBANK",
+            "action": "BUY",
+            "quantity": 8,
+            "price": 1282.22,
+            "total_cost": 11221.440855199326,
+            "strategy": "SIMPLE",
+            "confidence": 0.92,
+            "cash_after": 51057.61817021597
+        },
+        {
+            "timestamp": "2025-08-26T12:25:22.369383",
+            "symbol": "HINDUNILVR",
+            "action": "BUY",
+            "quantity": 6,
+            "price": 1375.7,
+            "total_cost": 9199.561641909511,
+            "strategy": "SIMPLE",
+            "confidence": 0.92,
+            "cash_after": 41858.05652830646
+        },
+        {
+            "timestamp": "2025-08-26T12:26:22.363470",
+            "symbol": "RELIANCE",
+            "action": "SELL",
+            "quantity": 22,
+            "price": 1368.5,
+            "buy_price": 799.27,
+            "net_proceeds": 30076.893,
+            "pnl": 12475.369060000005,
+            "pnl_percent": 70.87664171878522,
+            "hold_duration_hours": 0.10001757833333334,
+            "strategy": "SIMPLE",
+            "confidence": 0.92,
+            "cash_after": 71934.94952830646
+        },
+        {
+            "timestamp": "2025-08-26T12:28:22.384101",
+            "symbol": "TCS",
+            "action": "BUY",
+            "quantity": 12,
+            "price": 1025.59,
+            "total_cost": 12680.666498491917,
+            "strategy": "SIMPLE",
+            "confidence": 0.8316,
+            "cash_after": 59254.28302981454
+        },
+        {
+            "timestamp": "2025-08-26T12:28:22.384101",
+            "symbol": "BHARTIARTL",
+            "action": "BUY",
+            "quantity": 19,
+            "price": 560.07,
+            "total_cost": 10676.436716311982,
+            "strategy": "SIMPLE",
+            "confidence": 0.92,
+            "cash_after": 48577.84631350256
+        },
+        {
+            "timestamp": "2025-08-26T12:29:22.387507",
+            "symbol": "ICICIBANK",
+            "action": "BUY",
+            "quantity": 9,
+            "price": 930.44,
+            "total_cost": 8752.75634876689,
+            "strategy": "SIMPLE",
+            "confidence": 0.9107999999999999,
+            "cash_after": 39825.08996473567
+        }
+    ],
+    "settings": {
+        "initial_capital": 100000,
+        "max_position_size": 0.18,
+        "stop_loss_percent": 0.06
+    }
+}

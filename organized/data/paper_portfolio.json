@@ -1,0 +1,97 @@
+{
+  "cash": 100000,
+  "holdings": {},
+  "trades": [],
+  "cash_balance": 99672.84,
+  "transactions": [
+    {
+      "date": "2025-08-22 09:27:53",
+      "type": "BUY",
+      "symbol": "NSE_EQ|INE062A01020",
+      "quantity": 2,
+      "price": 576.45,
+      "total": 1152.9
+    },
+    {
+      "timestamp": "2025-08-22T09:45:47.098544",
+      "symbol": "NSE_EQ|SBIN",
+      "side": "BUY",
+      "quantity": 38,
+      "price": 650.75,
+      "value": 24728.5,
+      "reason": "Momentum Strategy"
+    },
+    {
+      "timestamp": "2025-08-22T09:45:49.192865",
+      "symbol": "NSE_EQ|INFY",
+      "side": "BUY",
+      "quantity": 17,
+      "price": 1420.5,
+      "value": 24148.5,
+      "reason": "Momentum Strategy"
+    },
+    {
+      "timestamp": "2025-08-22T09:45:51.229381",
+      "symbol": "NSE_EQ|RELIANCE",
+      "side": "BUY",
+      "quantity": 10,
+      "price": 2450.6,
+      "value": 24506.0,
+      "reason": "Momentum Strategy"
+    },
+    {
+      "timestamp": "2025-08-22T09:45:52.933574",
+      "symbol": "NSE_EQ|TATASTEEL",
+      "side": "BUY",
+      "quantity": 190,
+      "price": 130.9,
+      "value": 24871.0,
+      "reason": "Momentum Strategy"
+    },
+    {
+      "timestamp": "2025-08-22T12:55:27.210858",
+      "symbol": "NSE_EQ|TATASTEEL",
+      "side": "SELL",
+      "quantity": 190,
+      "price": 129.47,
+      "value": 24599.3,
+      "reason": "Square Off"
+    },
+    {
+      "timestamp": "2025-08-22T13:02:36.120608",
+      "symbol": "NSE_EQ|SBIN",
+      "side": "SELL",
+      "quantity": 38,
+      "price": 640.63,
+      "value": 24343.94,
+      "reason": "Square Off"
+    },
+    {
+      "timestamp": "2025-08-22T13:09:20.181524",
+      "symbol": "NSE_EQ|INFY",
+      "side": "SELL",
+      "quantity": 17,
+      "price": 1400.32,
+      "value": 23805.44,
+      "reason": "Stop loss triggered (Price: 1400.32, SL: 1405.99)"
+    },
+    {
+      "timestamp": "2025-08-22T13:13:20.551598",
+      "symbol": "NSE_EQ|RELIANCE",
+      "side": "SELL",
+      "quantity": 10,
+      "price": 2507.77,
+      "value": 25077.7,
+      "reason": "Stop loss triggered (Price: 2507.77, SL: 2507.87)"
+    },
+    {
+      "timestamp": "2025-08-22T13:22:48.472805",
+      "symbol": "NSE_EQ|INE062A01020",
+      "side": "SELL",
+      "quantity": 2,
+      "price": 626.68,
+      "value": 1253.36,
+      "reason": "Square Off"
+    }
+  ]
+}
