@@ -1,3 +1,4 @@
 python-dotenv>=1.0.0
 requests>=2.31.0
+tzdata>=2024.1  # IANA timezone data; required on Windows for ZoneInfo("Asia/Kolkata")
 numpy>=1.24.0  # used by legacy scripts; enterprise_bot itself is pure-python
