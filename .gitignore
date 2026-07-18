@@ -1,0 +1,15 @@
+# secrets - never commit credentials (existing tracked .env files predate this;
+# rotate those keys and `git rm --cached` them)
+.env
+.env.*
+!.env.example
+
+# runtime artifacts
+*.db
+*.log
+__pycache__/
+*.pyc
+logs/
+
+# large data caches
+*.json.gz
